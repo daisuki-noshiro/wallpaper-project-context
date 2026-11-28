@@ -1,44 +1,33 @@
 {
-  "project_stage": "T07",
+  "project_stage": "T08",
   "statuses": {
     "adopted": 37,
-    "candidate": 15,
+    "candidate": 24,
     "frozen": 137,
-    "historical": 500,
+    "historical": 562,
     "retired": 8,
     "source": 1,
-    "temporary": 577,
-    "unknown": 1923
+    "temporary": 601,
+    "unknown": 1966
   },
-  "files_present": 3198,
-  "images_present": 2261,
+  "files_present": 3336,
+  "images_present": 2377,
   "verified": true,
-  "manifest_sha256": "9a40d2030b62109dc4e21741bc0445c9e476d895ad982e4bfbda259f0f69d0a3",
-  "coordination_task": "T07",
+  "manifest_sha256": "4a85f2cd4a96bd6f37c818506e9a8546d6bff2b04baafa39081377019d688bc4",
+  "coordination_task": "T08",
   "latest_review_indexes": [
-    "05_Review/review_T07_GPT.zip",
-    "05_Review/T07_report.md",
-    "05_Review/T07_verification.json"
+    "05_Review/T08_report.md",
+    "05_Review/T08_verification.json"
   ],
   "last_nonempty_diff": {
     "added": [
-      "02_Workspace/T07/Clothing/Analysis/Root_Grid.png"
+      "02_Workspace/T08/Diagnosis/Final_Whole_Review.png"
     ],
     "removed": [],
     "modified": [
-      "02_Workspace/T07/Renders/Clothing_Motion_Normal.mp4",
-      "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Cross.png",
-      "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Minus.png",
-      "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Plus.png",
-      "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Cross.png",
-      "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Minus.png",
-      "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Plus.png",
-      "02_Workspace/T07/Renders/layer_render.json",
-      "03_Preview/Details/T07/13_Motion_Clothing.png",
-      "03_Preview/Thumbnails/proof_13_Motion_Clothing.png",
-      "05_Review/T07_GPT/13_Motion_Clothing.png",
-      "05_Review/review_T07_GPT.zip",
-      "07_Tools/t07_clothing.py"
+      "07_Tools/t08_motion.py",
+      "07_Tools/t08_publish.py",
+      "07_Tools/t08_render.py"
     ]
   }
 }

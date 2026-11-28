@@ -1323,5 +1323,1433 @@
       1850,
       40
     ]
+  },
+  "02_Workspace/T08/Inputs/T08_Annotation.png": {
+    "status": "historical",
+    "basis": "用户定位批注，右下不含。图中框未作为许可蒙版。",
+    "dependencies": [
+      "00_Source/master_C.png",
+      "02_Workspace/T07/Candidates/base_animation_clean.png"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "crop": [
+      2580,
+      1120,
+      4220,
+      2760
+    ]
+  },
+  "02_Workspace/T08/Layer_Rules.json": {
+    "status": "candidate",
+    "basis": "运动、Alpha 与 T07 历史遮罩关系。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "02_Workspace/T07/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ]
+  },
+  "02_Workspace/T08/Candidates/Patches/cloth_and_sleeve.png": {
+    "status": "candidate",
+    "basis": "按运动露底和真实物体归属划定的局部承接。",
+    "dependencies": [
+      "00_Source/master_C.png",
+      "01_Assets/Base/base_no_bottle.png",
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "01_Assets/Clothing/03_skirt_main.png"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Candidates/Patches/left_lower_sea.png": {
+    "status": "candidate",
+    "basis": "按运动露底和真实物体归属划定的局部承接。",
+    "dependencies": [
+      "00_Source/master_C.png",
+      "01_Assets/Base/base_no_bottle.png",
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "01_Assets/Clothing/03_skirt_main.png"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Candidates/Patches/leg_backing.png": {
+    "status": "candidate",
+    "basis": "按运动露底和真实物体归属划定的局部承接。",
+    "dependencies": [
+      "00_Source/master_C.png",
+      "01_Assets/Base/base_no_bottle.png",
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "01_Assets/Clothing/03_skirt_main.png"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Candidates/Patches/right_and_open_sea.png": {
+    "status": "candidate",
+    "basis": "按运动露底和真实物体归属划定的局部承接。",
+    "dependencies": [
+      "00_Source/master_C.png",
+      "01_Assets/Base/base_no_bottle.png",
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "01_Assets/Clothing/03_skirt_main.png"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Candidates/Patches/skirt_hidden_under_bouquet.png": {
+    "status": "candidate",
+    "basis": "按运动露底和真实物体归属划定的局部承接。",
+    "dependencies": [
+      "00_Source/master_C.png",
+      "01_Assets/Base/base_no_bottle.png",
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "01_Assets/Clothing/03_skirt_main.png"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Candidates/Patches/waist_small_contacts.png": {
+    "status": "candidate",
+    "basis": "按运动露底和真实物体归属划定的局部承接。",
+    "dependencies": [
+      "00_Source/master_C.png",
+      "01_Assets/Base/base_no_bottle.png",
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "01_Assets/Clothing/03_skirt_main.png"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Candidates/base_animation_clean.png": {
+    "status": "candidate",
+    "basis": "T08 统一 B 暂不冻结。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "00_Source/master_C.png",
+      "01_Assets/Base/base_no_bottle.png",
+      "02_Workspace/T08/Candidates/Patches/cloth_and_sleeve.png",
+      "02_Workspace/T08/Candidates/Patches/left_lower_sea.png",
+      "02_Workspace/T08/Candidates/Patches/leg_backing.png",
+      "02_Workspace/T08/Candidates/Patches/right_and_open_sea.png",
+      "02_Workspace/T08/Candidates/Patches/waist_small_contacts.png"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Candidates/03_skirt_main.png": {
+    "status": "candidate",
+    "basis": "仅修改持花遮挡下的裙布，正式 K6 保留。",
+    "dependencies": [
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Candidates/Patches/skirt_hidden_under_bouquet.png"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Accessible_B_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Accessible_B_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Actual_B_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Actual_K6_Hidden_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Allowed_B_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Allowed_K6_Hidden_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Always_Opaque_B_Kept_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Always_Opaque_Safe_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Always_Opaque_Safe_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Bouquet_Release_On_Skirt_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Bouquet_Release_On_Skirt_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Bouquet_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Bouquet_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Bouquet_Source_Alpha_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/B_Source_Class_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Combined_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Combined_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/K6_Candidate_Alpha_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Offset_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Offset_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Opposed_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Opposed_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Reference_Leg_Side_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Reveal_Union_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Reveal_Union_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Same_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Same_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Skirt_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Skirt_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Unchanged_Risk_Diagnostic_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Accessible_B_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Accessible_B_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Always_Opaque_Safe_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Always_Opaque_Safe_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Bouquet_Release_On_Skirt_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Bouquet_Release_On_Skirt_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Bouquet_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Bouquet_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Combined_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Combined_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Offset_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Offset_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Opposed_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Opposed_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Reveal_Union_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Reveal_Union_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Same_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Same_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Skirt_Reveal_1x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Masks/Final/Skirt_Reveal_2x_5K.png": {
+    "status": "historical",
+    "basis": "形变、许可、实际编辑或安全覆盖证据。",
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Renders/Keyframes/01_Normal_Plus.png": {
+    "status": "historical",
+    "basis": "无损原尺寸真实回代。",
+    "dependencies": [
+      "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Renders/Keyframes/02_Normal_Minus.png": {
+    "status": "historical",
+    "basis": "无损原尺寸真实回代。",
+    "dependencies": [
+      "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Renders/Keyframes/03_Offset.png": {
+    "status": "historical",
+    "basis": "无损原尺寸真实回代。",
+    "dependencies": [
+      "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Renders/Keyframes/04_Opposed.png": {
+    "status": "historical",
+    "basis": "无损原尺寸真实回代。",
+    "dependencies": [
+      "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Renders/Keyframes/05_Pressure_Plus.png": {
+    "status": "historical",
+    "basis": "无损原尺寸真实回代。",
+    "dependencies": [
+      "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Renders/Keyframes/06_Pressure_Minus.png": {
+    "status": "historical",
+    "basis": "无损原尺寸真实回代。",
+    "dependencies": [
+      "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Renders/Keyframes/07_Bouquet_Only.png": {
+    "status": "historical",
+    "basis": "无损原尺寸真实回代。",
+    "dependencies": [
+      "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Renders/Keyframes/08_Skirt_Only.png": {
+    "status": "historical",
+    "basis": "无损原尺寸真实回代。",
+    "dependencies": [
+      "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T08/Renders/Keyframes/09_Conservative_Offset.png": {
+    "status": "historical",
+    "basis": "无损原尺寸真实回代。",
+    "dependencies": [
+      "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "02_Workspace/T08/Layer_Rules.json"
+    ],
+    "reviews": [
+      "05_Review/T08_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
   }
 }

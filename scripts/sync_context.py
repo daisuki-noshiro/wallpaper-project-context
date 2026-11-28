@@ -89,7 +89,10 @@ def emit(root,engine,m):
     if m.get("fixed_occlusion"):
         dependencies["fixed_occlusion"] = m["fixed_occlusion"]
     write(REPO/"assets/ASSET_DEPENDENCIES.json", dependencies)
-    write(REPO/"reviews/REVIEW_INDEX.json",{"project_stage":m["stage"],"items":all_reviews})
+    review_index={"project_stage":m["stage"],"items":all_reviews}
+    if m.get("gpt_delivery"):
+        review_index["gpt_delivery"]=m["gpt_delivery"]
+    write(REPO/"reviews/REVIEW_INDEX.json",review_index)
     dirs={}
     for path in rows:
         parts=path.split("/")

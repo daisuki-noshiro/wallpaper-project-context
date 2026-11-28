@@ -1,5 +1,5 @@
 {
-  "project_stage": "T07",
+  "project_stage": "T08",
   "items": [
     {
       "path": "05_Review/browser_verification.json",
@@ -356,6 +356,18 @@
       "updated_utc": "2026-11-28T13:20:37.152208+00:00"
     },
     {
+      "path": "05_Review/T08_report.md",
+      "sha256": "9c2e85b6bb7831b45578544b98fdd234b62a4f23f380cfeb36408c4880369de2",
+      "file_bytes": 4517,
+      "updated_utc": "2026-11-28T14:11:08.222418+00:00"
+    },
+    {
+      "path": "05_Review/T08_verification.json",
+      "sha256": "2e633d2bec8de219d5dc83a0367edfdc8cad3143e9b2cafecf2aa873a598732c",
+      "file_bytes": 26856,
+      "updated_utc": "2026-11-28T14:17:33.838074+00:00"
+    },
+    {
       "path": "05_Review/verification.json",
       "sha256": "67208f11efbb8f942075134caaa2e9d33a0bd3530bfcce13ffc30e2e8edef7bd",
       "file_bytes": 918,
@@ -367,5 +379,10 @@
       "file_bytes": 2385,
       "updated_utc": "2026-11-27T09:55:46.928351+00:00"
     }
-  ]
+  ],
+  "gpt_delivery": {
+    "path_from_collection": "P00_Delivery/review_T08_GPT.zip",
+    "exclusive": true,
+    "stage": "T08"
+  }
 }

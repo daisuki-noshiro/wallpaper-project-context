@@ -15,7 +15,7 @@ ChatGPT 从 [当前状态](context/CURRENT_STATE.md)、[当前任务](tasks/CURR
 ```powershell
 python -B scripts/sync_context.py
 python -B scripts/verify_assets.py --output ../P00_Delivery/verify_assets.json
-python -B scripts/export_review.py daily --task T06.3 --output ../P00_Delivery/T06_3_daily.zip
+python -B scripts/export_review.py gpt --task T08 --include-list ../Wallpaper_Project/02_Workspace/T08/Delivery_Required.json
 python -B scripts/export_review.py baseline --output ../P00_Delivery/P00_Baseline_Assets.zip
 python -B scripts/sync_context.py --audit-staged
 python -B scripts/sync_context.py --publish

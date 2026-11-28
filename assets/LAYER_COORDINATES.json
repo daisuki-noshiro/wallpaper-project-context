@@ -5208,6 +5208,1565 @@
         2884
       ]
     },
+    "Clothing-Skirt-Backing-T08": {
+      "path": "02_Workspace/T08/Candidates/03_skirt_main.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2686,
+        1258,
+        4154,
+        2575
+      ]
+    },
+    "Animation-Base-T08": {
+      "path": "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "T08-cloth_and_sleeve": {
+      "path": "02_Workspace/T08/Candidates/Patches/cloth_and_sleeve.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2695,
+        1649,
+        3561,
+        2522
+      ]
+    },
+    "T08-left_lower_sea": {
+      "path": "02_Workspace/T08/Candidates/Patches/left_lower_sea.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2665,
+        2045,
+        3161,
+        2601
+      ]
+    },
+    "T08-leg_backing": {
+      "path": "02_Workspace/T08/Candidates/Patches/leg_backing.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3359,
+        1917,
+        3982,
+        2884
+      ]
+    },
+    "T08-right_and_open_sea": {
+      "path": "02_Workspace/T08/Candidates/Patches/right_and_open_sea.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2783,
+        1508,
+        4157,
+        2884
+      ]
+    },
+    "T08-skirt_hidden_under_bouquet": {
+      "path": "02_Workspace/T08/Candidates/Patches/skirt_hidden_under_bouquet.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3210,
+        2486,
+        3335,
+        2523
+      ]
+    },
+    "T08-waist_small_contacts": {
+      "path": "02_Workspace/T08/Candidates/Patches/waist_small_contacts.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3258,
+        1151,
+        3751,
+        1452
+      ]
+    },
+    "local-81ee9bfd6c1b676296d4": {
+      "path": "02_Workspace/T08/Masks/Accessible_B_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-28922188c7b5641df060": {
+      "path": "02_Workspace/T08/Masks/Accessible_B_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-72e48ed54277412b096b": {
+      "path": "02_Workspace/T08/Masks/Actual_B_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-fdd32d60a3fb8d7cd21c": {
+      "path": "02_Workspace/T08/Masks/Actual_K6_Hidden_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-94783940a24e3d53835f": {
+      "path": "02_Workspace/T08/Masks/Allowed_B_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-d1fba927375921744cf1": {
+      "path": "02_Workspace/T08/Masks/Allowed_K6_Hidden_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-2be158fa927925d37264": {
+      "path": "02_Workspace/T08/Masks/Always_Opaque_B_Kept_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-17e701dcb7b5b025384d": {
+      "path": "02_Workspace/T08/Masks/Always_Opaque_Safe_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-73769ffdd4d7291b1d64": {
+      "path": "02_Workspace/T08/Masks/Always_Opaque_Safe_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-fbdae7c812fd5f913ede": {
+      "path": "02_Workspace/T08/Masks/B_Source_Class_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-d4595ca3a9440a30fa17": {
+      "path": "02_Workspace/T08/Masks/Bouquet_Release_On_Skirt_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-7b55f74ac43eeb42c263": {
+      "path": "02_Workspace/T08/Masks/Bouquet_Release_On_Skirt_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-a923b42307a9cbb74b6a": {
+      "path": "02_Workspace/T08/Masks/Bouquet_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-b948af34de9a08222123": {
+      "path": "02_Workspace/T08/Masks/Bouquet_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-524cf111dbc7f934e7fc": {
+      "path": "02_Workspace/T08/Masks/Bouquet_Source_Alpha_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-367f42c86bef7261c9dc": {
+      "path": "02_Workspace/T08/Masks/Combined_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-a71b8a2d5990f52ba0c1": {
+      "path": "02_Workspace/T08/Masks/Combined_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-5309e7335803a2b650b4": {
+      "path": "02_Workspace/T08/Masks/Final/Accessible_B_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-13628860f0b1f6970bad": {
+      "path": "02_Workspace/T08/Masks/Final/Accessible_B_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-fd381a2624838279f92a": {
+      "path": "02_Workspace/T08/Masks/Final/Always_Opaque_Safe_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-1f4f60cc026a3fb465f8": {
+      "path": "02_Workspace/T08/Masks/Final/Always_Opaque_Safe_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-7ce8a26f8ab0dbbecf59": {
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Release_On_Skirt_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-1a310eb5ced014b6fb1d": {
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Release_On_Skirt_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-f650bb9e6762c03c1302": {
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-ac25717925942092f5f7": {
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-343d6563e9bc57efa506": {
+      "path": "02_Workspace/T08/Masks/Final/Combined_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-72f250ecb536f3fc319f": {
+      "path": "02_Workspace/T08/Masks/Final/Combined_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-e2b06a982976c7a99443": {
+      "path": "02_Workspace/T08/Masks/Final/Offset_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-1be16504593f86ae72c3": {
+      "path": "02_Workspace/T08/Masks/Final/Offset_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-f9bdd62ec927bcad23f1": {
+      "path": "02_Workspace/T08/Masks/Final/Opposed_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-29e13047e36382c581ee": {
+      "path": "02_Workspace/T08/Masks/Final/Opposed_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-4bdc302cf1b938b4851b": {
+      "path": "02_Workspace/T08/Masks/Final/Reveal_Union_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-63656f3206512a095543": {
+      "path": "02_Workspace/T08/Masks/Final/Reveal_Union_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-96e9427bdf891243d520": {
+      "path": "02_Workspace/T08/Masks/Final/Same_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-55d3fa6bca337a6e4e0c": {
+      "path": "02_Workspace/T08/Masks/Final/Same_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-bbc576a209088339730d": {
+      "path": "02_Workspace/T08/Masks/Final/Skirt_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-bf0311d7fe65baa66699": {
+      "path": "02_Workspace/T08/Masks/Final/Skirt_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-1f21d3fd029bf8764f23": {
+      "path": "02_Workspace/T08/Masks/K6_Candidate_Alpha_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-2481abbd7ec38ba90996": {
+      "path": "02_Workspace/T08/Masks/Offset_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-fd31cf9a3a2d32efdc1f": {
+      "path": "02_Workspace/T08/Masks/Offset_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-b468e46970082de8c7c4": {
+      "path": "02_Workspace/T08/Masks/Opposed_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-9519a63f928fbcae8734": {
+      "path": "02_Workspace/T08/Masks/Opposed_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-d6a27063b63b8fd8dd34": {
+      "path": "02_Workspace/T08/Masks/Reference_Leg_Side_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-30d0f0e08bc84b48fa1c": {
+      "path": "02_Workspace/T08/Masks/Reveal_Union_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-92ab0f92bb9ce80c42a7": {
+      "path": "02_Workspace/T08/Masks/Reveal_Union_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-0e5e02f962c929d300ff": {
+      "path": "02_Workspace/T08/Masks/Same_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-baf0d58a7a3df68fe446": {
+      "path": "02_Workspace/T08/Masks/Same_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-968e4ada9b590af0405f": {
+      "path": "02_Workspace/T08/Masks/Skirt_Reveal_1x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-2792c863ce6c0e4b2d25": {
+      "path": "02_Workspace/T08/Masks/Skirt_Reveal_2x_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-4f54e0e32b5fdf5258f9": {
+      "path": "02_Workspace/T08/Masks/Unchanged_Risk_Diagnostic_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-baba250feb877f27cc36": {
+      "path": "02_Workspace/T08/Renders/Keyframes/01_Normal_Plus.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "local-6b4b673431f3dfb05d94": {
+      "path": "02_Workspace/T08/Renders/Keyframes/02_Normal_Minus.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "local-e592daa39a61355be97f": {
+      "path": "02_Workspace/T08/Renders/Keyframes/03_Offset.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "local-6ec58494eabd96347093": {
+      "path": "02_Workspace/T08/Renders/Keyframes/04_Opposed.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "local-5f6034f546b13ecda00b": {
+      "path": "02_Workspace/T08/Renders/Keyframes/05_Pressure_Plus.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "local-f2d8f3c8b306b30d1093": {
+      "path": "02_Workspace/T08/Renders/Keyframes/06_Pressure_Minus.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "local-23f91977ffdba39507b4": {
+      "path": "02_Workspace/T08/Renders/Keyframes/07_Bouquet_Only.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "local-737383d36a65052afd25": {
+      "path": "02_Workspace/T08/Renders/Keyframes/08_Skirt_Only.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "local-553a701cb1cd217d1373": {
+      "path": "02_Workspace/T08/Renders/Keyframes/09_Conservative_Offset.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
     "Clothing-03_upper_front_cloth": {
       "path": "06_Archive/T04_history/Retired_Existing/03_upper_front_cloth.png",
       "dimensions": [

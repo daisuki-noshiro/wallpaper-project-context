@@ -1,18 +1,18 @@
 {
-  "project_stage": "T07",
+  "project_stage": "T08",
   "scope": "project plus verified local Wallpaper Engine mount; file names are relative",
   "statuses": {
     "adopted": 37,
-    "candidate": 15,
+    "candidate": 24,
     "frozen": 137,
-    "historical": 500,
+    "historical": 562,
     "retired": 8,
     "source": 1,
-    "temporary": 577,
-    "unknown": 1923
+    "temporary": 601,
+    "unknown": 1966
   },
-  "files_present": 3198,
-  "images_present": 2261,
+  "files_present": 3336,
+  "images_present": 2377,
   "files": [
     {
       "asset_id": "Source-master_C",
@@ -50075,6 +50075,4905 @@
       "may_modify_in_place": null
     },
     {
+      "asset_id": "Clothing-Skirt-Backing-T08",
+      "name": "T08 K6 · 持花遮挡处隐藏补层",
+      "path": "02_Workspace/T08/Candidates/03_skirt_main.png",
+      "kind": "image",
+      "status": "candidate",
+      "status_basis": "仅修改持花遮挡下的裙布，正式 K6 保留。",
+      "phase": "T08",
+      "file_bytes": 1336577,
+      "sha256": "da0855664e15a8abda6cddac6a1f12d18ec164be03a798829e163fa0331296e2",
+      "updated_utc": "2026-11-28T14:03:25.111147+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        2686,
+        1258,
+        4154,
+        2575
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "manifest_status": "候选待审核",
+      "expected_sha256": "da0855664e15a8abda6cddac6a1f12d18ec164be03a798829e163fa0331296e2",
+      "expected_dimensions": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "category": "Clothing",
+      "source": "01_Assets/Clothing/03_skirt_main.png",
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。",
+      "known_issues": "仅授权的隐藏 54 像素，正式 K6 步骤未改。",
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "dependencies": [
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Candidates/Patches/skirt_hidden_under_bouquet.png"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "T08-cloth_and_sleeve",
+      "name": "布面与裸臂交界",
+      "path": "02_Workspace/T08/Candidates/Patches/cloth_and_sleeve.png",
+      "kind": "backing",
+      "status": "candidate",
+      "status_basis": "按运动露底和真实物体归属划定的局部承接。",
+      "phase": "T08",
+      "file_bytes": 72321,
+      "sha256": "b86350da8776b50e56a0ec38cf781eda970ff28c4964a3954899355c5d58a4fb",
+      "updated_utc": "2026-11-28T14:03:24.247767+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        2695,
+        1649,
+        3561,
+        2522
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "manifest_status": "候选待审核",
+      "expected_sha256": "b86350da8776b50e56a0ec38cf781eda970ff28c4964a3954899355c5d58a4fb",
+      "expected_dimensions": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "category": "Base",
+      "source": "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。",
+      "known_issues": "按实际修复蒙版限制，见逐区报告。",
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "T08-left_lower_sea",
+      "name": "左下海面",
+      "path": "02_Workspace/T08/Candidates/Patches/left_lower_sea.png",
+      "kind": "backing",
+      "status": "candidate",
+      "status_basis": "按运动露底和真实物体归属划定的局部承接。",
+      "phase": "T08",
+      "file_bytes": 99764,
+      "sha256": "5d854aed274861fad7b8c0893a4f129546e6b3306ada6a4e8c00a5f9bad91a56",
+      "updated_utc": "2026-11-28T14:03:23.651262+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        2665,
+        2045,
+        3161,
+        2601
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "manifest_status": "候选待审核",
+      "expected_sha256": "5d854aed274861fad7b8c0893a4f129546e6b3306ada6a4e8c00a5f9bad91a56",
+      "expected_dimensions": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "category": "Base",
+      "source": "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。",
+      "known_issues": "按实际修复蒙版限制，见逐区报告。",
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "T08-leg_backing",
+      "name": "腿侧承接",
+      "path": "02_Workspace/T08/Candidates/Patches/leg_backing.png",
+      "kind": "backing",
+      "status": "candidate",
+      "status_basis": "按运动露底和真实物体归属划定的局部承接。",
+      "phase": "T08",
+      "file_bytes": 100520,
+      "sha256": "61556cbbcfc216a9a2e8a162915839e51587f8bfe0070f2173bcb909512f1e7e",
+      "updated_utc": "2026-11-28T14:03:23.953353+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        3359,
+        1917,
+        3982,
+        2884
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "manifest_status": "候选待审核",
+      "expected_sha256": "61556cbbcfc216a9a2e8a162915839e51587f8bfe0070f2173bcb909512f1e7e",
+      "expected_dimensions": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "category": "Base",
+      "source": "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。",
+      "known_issues": "按实际修复蒙版限制，见逐区报告。",
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "T08-right_and_open_sea",
+      "name": "右缘与开放海面",
+      "path": "02_Workspace/T08/Candidates/Patches/right_and_open_sea.png",
+      "kind": "backing",
+      "status": "candidate",
+      "status_basis": "按运动露底和真实物体归属划定的局部承接。",
+      "phase": "T08",
+      "file_bytes": 111581,
+      "sha256": "d34dc83e8137cd70dd9a1c3774f3f1d898818f8a42c67d59b0bece0b54f054b0",
+      "updated_utc": "2026-11-28T14:03:23.389927+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        2783,
+        1508,
+        4157,
+        2884
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "manifest_status": "候选待审核",
+      "expected_sha256": "d34dc83e8137cd70dd9a1c3774f3f1d898818f8a42c67d59b0bece0b54f054b0",
+      "expected_dimensions": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "category": "Base",
+      "source": "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。",
+      "known_issues": "按实际修复蒙版限制，见逐区报告。",
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "T08-skirt_hidden_under_bouquet",
+      "name": "K6 隐藏裙料",
+      "path": "02_Workspace/T08/Candidates/Patches/skirt_hidden_under_bouquet.png",
+      "kind": "backing",
+      "status": "candidate",
+      "status_basis": "按运动露底和真实物体归属划定的局部承接。",
+      "phase": "T08",
+      "file_bytes": 57561,
+      "sha256": "86867930eacebd3df765953a925165ad266d96bb73c537b8323d02a8d2b2fba8",
+      "updated_utc": "2026-11-28T14:03:24.594311+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        3210,
+        2486,
+        3335,
+        2523
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "manifest_status": "候选待审核",
+      "expected_sha256": "86867930eacebd3df765953a925165ad266d96bb73c537b8323d02a8d2b2fba8",
+      "expected_dimensions": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "category": "Base",
+      "source": "01_Assets/Clothing/03_skirt_main.png",
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。",
+      "known_issues": "按实际修复蒙版限制，见逐区报告。",
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "T08-waist_small_contacts",
+      "name": "裙根及飘带接点",
+      "path": "02_Workspace/T08/Candidates/Patches/waist_small_contacts.png",
+      "kind": "backing",
+      "status": "candidate",
+      "status_basis": "按运动露底和真实物体归属划定的局部承接。",
+      "phase": "T08",
+      "file_bytes": 62001,
+      "sha256": "49917feaa412d2f7d2044385bc7085ca35c99dd5618d12a37691e16a150e8cc9",
+      "updated_utc": "2026-11-28T14:03:24.409120+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        3258,
+        1151,
+        3751,
+        1452
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "manifest_status": "候选待审核",
+      "expected_sha256": "49917feaa412d2f7d2044385bc7085ca35c99dd5618d12a37691e16a150e8cc9",
+      "expected_dimensions": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "category": "Base",
+      "source": "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。",
+      "known_issues": "按实际修复蒙版限制，见逐区报告。",
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "Animation-Base-T08",
+      "name": "T08 B · 运动承接",
+      "path": "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "kind": "image",
+      "status": "candidate",
+      "status_basis": "T08 统一 B 暂不冻结。",
+      "phase": "T08",
+      "file_bytes": 13478303,
+      "sha256": "001623ca904f2d2cbb471a2fd02d5d2bcf09ce406c2332e34ed1fe4385487e64",
+      "updated_utc": "2026-11-28T14:03:28.614080+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "manifest_status": "候选待审核",
+      "expected_sha256": "001623ca904f2d2cbb471a2fd02d5d2bcf09ce406c2332e34ed1fe4385487e64",
+      "expected_dimensions": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "category": "Base",
+      "source": "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。",
+      "known_issues": "左海面、腿侧和持花边缘见正常/压力证据，候选暂不冻结。",
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T08/Candidates/Patches/cloth_and_sleeve.png",
+        "02_Workspace/T08/Candidates/Patches/left_lower_sea.png",
+        "02_Workspace/T08/Candidates/Patches/leg_backing.png",
+        "02_Workspace/T08/Candidates/Patches/right_and_open_sea.png",
+        "02_Workspace/T08/Candidates/Patches/waist_small_contacts.png"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-3afe63f68672799d9c3f",
+      "name": "Delivery_Required.json",
+      "path": "02_Workspace/T08/Delivery_Required.json",
+      "kind": "record",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 1563,
+      "sha256": "9f306ec877d4f1c86b9d55600c222c009c407573fb8f3694584f8c5d022231ab",
+      "updated_utc": "2026-11-28T14:17:33.841075+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-f4081388c4ccaf3beda7",
+      "name": "Arm_Edge_Close.png",
+      "path": "02_Workspace/T08/Diagnosis/Arm_Edge_Close.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 207418,
+      "sha256": "e84a197bfe28d513097115106d7109683ae77689795fcbbeb8d80fa337d4c044",
+      "updated_utc": "2026-11-28T13:57:20.001893+00:00",
+      "present": true,
+      "dimensions": [
+        1328,
+        758
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-d2bc5e3f2479b213f0bf",
+      "name": "Arm_Final.png",
+      "path": "02_Workspace/T08/Diagnosis/Arm_Final.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 208947,
+      "sha256": "fc9d1a8e3966567e9de998a5ebb92508cfbdb42f2299984191aed767be6d2a97",
+      "updated_utc": "2026-11-28T14:01:00.647986+00:00",
+      "present": true,
+      "dimensions": [
+        1328,
+        578
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-9a8ca9c468eb7d9f5079",
+      "name": "Arm_Rev3.png",
+      "path": "02_Workspace/T08/Diagnosis/Arm_Rev3.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 198629,
+      "sha256": "6f34341af33a3f06a15178161d8014f51cfb996fa61ad2a0065c2d07cf52b712",
+      "updated_utc": "2026-11-28T14:05:22.686609+00:00",
+      "present": true,
+      "dimensions": [
+        1328,
+        578
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-8d6c5b16b9da884b8fb6",
+      "name": "Before_Bouquet.png",
+      "path": "02_Workspace/T08/Diagnosis/Before_Bouquet.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 4207634,
+      "sha256": "ebae22897b8ac3c25b745ebaeb85307e1a7456da2f38d20db7fc28c679d95f46",
+      "updated_utc": "2026-11-28T13:50:41.543791+00:00",
+      "present": true,
+      "dimensions": [
+        1850,
+        2344
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        1850,
+        2344
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-807bd06e65849f0e76d9",
+      "name": "Before_Offset.png",
+      "path": "02_Workspace/T08/Diagnosis/Before_Offset.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 4110103,
+      "sha256": "291eaeef6b8241a734256c8b514472af3657bb716c808b55b71e232fe98af66b",
+      "updated_utc": "2026-11-28T13:50:44.547837+00:00",
+      "present": true,
+      "dimensions": [
+        1850,
+        2344
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        1850,
+        2344
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-7ff5359a1c76b7f19db2",
+      "name": "Before_Opposed.png",
+      "path": "02_Workspace/T08/Diagnosis/Before_Opposed.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 4128381,
+      "sha256": "9534cf25084c30ad4a62513d768fb70c4a0768dbdc4c6891f319df262eb08e2f",
+      "updated_utc": "2026-11-28T13:50:43.120726+00:00",
+      "present": true,
+      "dimensions": [
+        1850,
+        2344
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        1850,
+        2344
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-d31a4624c062d0a10da2",
+      "name": "Before_Skirt.png",
+      "path": "02_Workspace/T08/Diagnosis/Before_Skirt.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 4174739,
+      "sha256": "596cd15bd967eff8b9efd04ba945f4787c25fe82991bb45348accb5b85bc1f91",
+      "updated_utc": "2026-11-28T13:50:40.387714+00:00",
+      "present": true,
+      "dimensions": [
+        1850,
+        2344
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        1850,
+        2344
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-df20a70556499dfd95fa",
+      "name": "Before_Static.png",
+      "path": "02_Workspace/T08/Diagnosis/Before_Static.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 4252518,
+      "sha256": "a61cc69ae86354cfbc39afa25e17f0b5ce2a830d636d6fde75b2bb745e5fe234",
+      "updated_utc": "2026-11-28T13:50:38.997104+00:00",
+      "present": true,
+      "dimensions": [
+        1850,
+        2344
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        1850,
+        2344
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-e0722b9b4dc3693fc0f0",
+      "name": "Final_Whole_Review.png",
+      "path": "02_Workspace/T08/Diagnosis/Final_Whole_Review.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 455779,
+      "sha256": "10b88b4c0ff07b8a7c0ffa14610226959971ad25d8e7bc8a262d91617e19f711",
+      "updated_utc": "2026-11-28T14:18:41.571559+00:00",
+      "present": true,
+      "dimensions": [
+        1382,
+        340
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-d339d3812b4a9f0dad11",
+      "name": "Left_Join_Final.png",
+      "path": "02_Workspace/T08/Diagnosis/Left_Join_Final.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 402051,
+      "sha256": "94fbd4f3364e7539cdb33b57d229f7fc4468cc3cda83ad57cf766063700baa12",
+      "updated_utc": "2026-11-28T13:58:08.450639+00:00",
+      "present": true,
+      "dimensions": [
+        1304,
+        653
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-2fadfe84164f0db620ff",
+      "name": "Leg_Rev3.png",
+      "path": "02_Workspace/T08/Diagnosis/Leg_Rev3.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 147516,
+      "sha256": "d9499a16171bb0f14540685d161e5d26bddec924ad1f52562feee61fd770f529",
+      "updated_utc": "2026-11-28T14:05:22.802389+00:00",
+      "present": true,
+      "dimensions": [
+        1496,
+        538
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-432d322cbbaef3afdbf7",
+      "name": "Leg_Risk_2x.png",
+      "path": "02_Workspace/T08/Diagnosis/Leg_Risk_2x.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 169046,
+      "sha256": "36f255fc66d1ac99c3b22c23172a10277159e3d7e44bbe61035fdd403ab8a2f1",
+      "updated_utc": "2026-11-28T14:01:57.016219+00:00",
+      "present": true,
+      "dimensions": [
+        600,
+        720
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        600,
+        720
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-77a53391dea9a3881917",
+      "name": "Residual_Risk.png",
+      "path": "02_Workspace/T08/Diagnosis/Residual_Risk.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 563777,
+      "sha256": "839b4b1b003ce97d3cd710648c2a44f91124a91b0583b1b077bb07389d58cef0",
+      "updated_utc": "2026-11-28T14:00:59.025446+00:00",
+      "present": true,
+      "dimensions": [
+        1152,
+        712
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-cde5071f13c9363fee9d",
+      "name": "Trial_Arm.png",
+      "path": "02_Workspace/T08/Diagnosis/Trial_Arm.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 351765,
+      "sha256": "aacf7e8448579c1a2f71d0339dcbe69128cadb251a67bbd42643b4456cf592d3",
+      "updated_utc": "2026-11-28T13:56:04.476937+00:00",
+      "present": true,
+      "dimensions": [
+        1301,
+        582
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-c71461a0abbfdf50634c",
+      "name": "Trial_Fingers.png",
+      "path": "02_Workspace/T08/Diagnosis/Trial_Fingers.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 262852,
+      "sha256": "4c2458809f9bc4bc14f6a61d3e26e95c87ced7c3856aeb1dcc50804df2a15a0a",
+      "updated_utc": "2026-11-28T13:56:04.501036+00:00",
+      "present": true,
+      "dimensions": [
+        1301,
+        582
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-f3c070faaad309245665",
+      "name": "Trial_Flower.png",
+      "path": "02_Workspace/T08/Diagnosis/Trial_Flower.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 393423,
+      "sha256": "514c211467fd65f67becfbc7aea90a767536f799b5ec212a78c070cc4f366f1d",
+      "updated_utc": "2026-11-28T13:56:04.534229+00:00",
+      "present": true,
+      "dimensions": [
+        1301,
+        582
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-918f1f7f5b29c0213f15",
+      "name": "Trial_Left.png",
+      "path": "02_Workspace/T08/Diagnosis/Trial_Left.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 412451,
+      "sha256": "b4e173e0ecf4d201dec26a1341dcd9953397d88fc103ffbd388303185aaaed65",
+      "updated_utc": "2026-11-28T13:56:04.442382+00:00",
+      "present": true,
+      "dimensions": [
+        1301,
+        582
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-906de8ba00c6d439f6ce",
+      "name": "Trial_Right.png",
+      "path": "02_Workspace/T08/Diagnosis/Trial_Right.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 282930,
+      "sha256": "b96550b947f7f869848d0cd8565ac7427a1a17d5e06de8e5221f586d45f3b959",
+      "updated_utc": "2026-11-28T13:56:04.399494+00:00",
+      "present": true,
+      "dimensions": [
+        1301,
+        582
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-559b01a7a99b22c157af",
+      "name": "final_motion_coverage.json",
+      "path": "02_Workspace/T08/Diagnosis/final_motion_coverage.json",
+      "kind": "record",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 591,
+      "sha256": "62b35c6687d5dc119dd70e38d5efa7c9bcd20da1e9dfbfd97739c01b622531db",
+      "updated_utc": "2026-11-28T14:11:33.286904+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-4cde8ddb23a3f42694d2",
+      "name": "motion_scope.json",
+      "path": "02_Workspace/T08/Diagnosis/motion_scope.json",
+      "kind": "record",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 2143,
+      "sha256": "829317cf38678ea9b5f3925bde322e3327066969bf7d0f3b217bc23319018245",
+      "updated_utc": "2026-11-28T13:50:44.584835+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-e72757741dfd3aeb8e2f",
+      "name": "plant_grid.png",
+      "path": "02_Workspace/T08/Diagnosis/plant_grid.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 407405,
+      "sha256": "023cb272d25b4db829a94040764faf5bba914b2cb9e0da2ffdd4cdecc67c7f71",
+      "updated_utc": "2026-11-28T13:53:09.400588+00:00",
+      "present": true,
+      "dimensions": [
+        992,
+        602
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-74d85afb68fdb04ce2ec",
+      "name": "retouch.json",
+      "path": "02_Workspace/T08/Diagnosis/retouch.json",
+      "kind": "record",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 1254,
+      "sha256": "b36b8bdc67c06245cc361b639d9c179b7b5c24edcad78c4399ead50c2fbe16a7",
+      "updated_utc": "2026-11-28T14:03:28.625790+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-3c6e9dfaa69e96dbd81a",
+      "name": "right_grid.png",
+      "path": "02_Workspace/T08/Diagnosis/right_grid.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 320075,
+      "sha256": "c08fea4945ddb1cc7204aa3d3b4b301fb4a80d7978ea3ade3eb632a93fc83612",
+      "updated_utc": "2026-11-28T13:53:08.899841+00:00",
+      "present": true,
+      "dimensions": [
+        992,
+        602
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-c26ee995ff64bb67a0ce",
+      "name": "upper_grid.png",
+      "path": "02_Workspace/T08/Diagnosis/upper_grid.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 251329,
+      "sha256": "02b575c1e6edd4a6c765895b363f9c680f4402b08595c69f2ae9e6df95526520",
+      "updated_utc": "2026-11-28T13:53:09.869298+00:00",
+      "present": true,
+      "dimensions": [
+        992,
+        602
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-1d9ab0119047b03a1eb7",
+      "name": "Bouquet_Ownership_Grid.png",
+      "path": "02_Workspace/T08/Inputs/Bouquet_Ownership_Grid.png",
+      "kind": "image",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 624935,
+      "sha256": "b9f9bbd0d0e310bd1d32f15a7fcc88edc4c81f250f8986d69b572b29c0a6571b",
+      "updated_utc": "2026-11-28T13:47:38.383250+00:00",
+      "present": true,
+      "dimensions": [
+        785,
+        737
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-c41610f570d4c95959b2",
+      "name": "T08_Annotation.png",
+      "path": "02_Workspace/T08/Inputs/T08_Annotation.png",
+      "kind": "image",
+      "status": "historical",
+      "status_basis": "用户定位批注，右下不含。图中框未作为许可蒙版。",
+      "phase": "T08",
+      "file_bytes": 3487965,
+      "sha256": "dda80ae216dfe6a8201c90fbc02e1e6307aee416896622bc1b2a47265fc9ecea",
+      "updated_utc": "2026-11-28T13:47:38.033380+00:00",
+      "present": true,
+      "dimensions": [
+        3440,
+        2220
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "00_Source/master_C.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "crop": [
+        2580,
+        1120,
+        4220,
+        2760
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "canvas": null,
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-07f2b536de0647766786",
+      "name": "baseline_hashes.json",
+      "path": "02_Workspace/T08/Inputs/baseline_hashes.json",
+      "kind": "record",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 19410,
+      "sha256": "c9eb7ea35a53b734732d9aa94ad56f1f1340bc01d282fa4a2bba23019ba0f42c",
+      "updated_utc": "2026-11-28T13:49:16.128112+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-6580fa22998dbfe7f1b9",
+      "name": "Layer_Rules.json",
+      "path": "02_Workspace/T08/Layer_Rules.json",
+      "kind": "record",
+      "status": "candidate",
+      "status_basis": "运动、Alpha 与 T07 历史遮罩关系。",
+      "phase": "T08",
+      "file_bytes": 5434,
+      "sha256": "b5a1c3365cb47d57f710733e2c4dabb1b03d47f632e2b6db892bd4f5368d6140",
+      "updated_utc": "2026-11-28T14:17:27.454454+00:00",
+      "present": true,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-81ee9bfd6c1b676296d4",
+      "name": "Accessible_B_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Accessible_B_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 104005,
+      "sha256": "4910c522b60b3da64637246f21dd5712458893041597cbcae103e80e6180f8be",
+      "updated_utc": "2026-11-28T13:49:55.885609+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-28922188c7b5641df060",
+      "name": "Accessible_B_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Accessible_B_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 108826,
+      "sha256": "fdb4f1885ca2e31d6ce34bba0daf4aeb82cc8e3c5f606e7069a0699378a2e927",
+      "updated_utc": "2026-11-28T13:50:36.845465+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-72e48ed54277412b096b",
+      "name": "Actual_B_5K.png",
+      "path": "02_Workspace/T08/Masks/Actual_B_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 38866,
+      "sha256": "bea57363d830c2e63d700826de925387f3e4df50a5c09539f9bb4570998b2707",
+      "updated_utc": "2026-11-28T14:03:22.545917+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-fdd32d60a3fb8d7cd21c",
+      "name": "Actual_K6_Hidden_5K.png",
+      "path": "02_Workspace/T08/Masks/Actual_K6_Hidden_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 14504,
+      "sha256": "a52eb382ac636455267a9eccd2067a8de215ccbb752cc4b8ed8d8de109b20f05",
+      "updated_utc": "2026-11-28T14:03:22.711994+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-94783940a24e3d53835f",
+      "name": "Allowed_B_5K.png",
+      "path": "02_Workspace/T08/Masks/Allowed_B_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 38668,
+      "sha256": "df25641cc72a810ca53adbcbfd2dbf76276b79b9c3cb396d47d614c607a87707",
+      "updated_utc": "2026-11-28T14:03:22.410065+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-d1fba927375921744cf1",
+      "name": "Allowed_K6_Hidden_5K.png",
+      "path": "02_Workspace/T08/Masks/Allowed_K6_Hidden_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 14512,
+      "sha256": "f995639a7b4b329afecedb2d7aa9e23488c2d3d616c7f265b10266bffc2a150d",
+      "updated_utc": "2026-11-28T14:03:22.677691+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-2be158fa927925d37264",
+      "name": "Always_Opaque_B_Kept_5K.png",
+      "path": "02_Workspace/T08/Masks/Always_Opaque_B_Kept_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 39714,
+      "sha256": "e06f8881a48ae4e715ee9eb243b43a756ad8f5f1799e05c4157e4694a278c1a4",
+      "updated_utc": "2026-11-28T14:03:22.943567+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-17e701dcb7b5b025384d",
+      "name": "Always_Opaque_Safe_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Always_Opaque_Safe_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 39714,
+      "sha256": "e06f8881a48ae4e715ee9eb243b43a756ad8f5f1799e05c4157e4694a278c1a4",
+      "updated_utc": "2026-11-28T13:49:55.999005+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-73769ffdd4d7291b1d64",
+      "name": "Always_Opaque_Safe_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Always_Opaque_Safe_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 39179,
+      "sha256": "931069862ab876ae394d6d05ad68d963c8513d407d0786a81a38388bee85ae5f",
+      "updated_utc": "2026-11-28T13:50:36.998954+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-fbdae7c812fd5f913ede",
+      "name": "B_Source_Class_5K.png",
+      "path": "02_Workspace/T08/Masks/B_Source_Class_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 39438,
+      "sha256": "0e7fa161c8e0460392c3c7acd08178e0d4e642ccc3881c85f1c64be26045c75f",
+      "updated_utc": "2026-11-28T14:03:22.624502+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-d4595ca3a9440a30fa17",
+      "name": "Bouquet_Release_On_Skirt_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Bouquet_Release_On_Skirt_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 78129,
+      "sha256": "f819d5b37a00608768a0a22257a811e1f90e69ea5a4370ff9ef382d01c7f25f1",
+      "updated_utc": "2026-11-28T13:49:56.150347+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-7b55f74ac43eeb42c263",
+      "name": "Bouquet_Release_On_Skirt_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Bouquet_Release_On_Skirt_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 87008,
+      "sha256": "87ccc1e6b296db0d90c380f9f9e2d22fdca2962db86051e3f9dfaa99c34422b8",
+      "updated_utc": "2026-11-28T13:50:37.129840+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-a923b42307a9cbb74b6a",
+      "name": "Bouquet_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Bouquet_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 56392,
+      "sha256": "ee68710282a9c81064e97a6343bdf53384773b413d0db1a56669249fd1faa491",
+      "updated_utc": "2026-11-28T13:49:26.656964+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-b948af34de9a08222123",
+      "name": "Bouquet_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Bouquet_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 62462,
+      "sha256": "6c1df12f0930aff8649d149aacee17ad1543809b909550cc567a6412fd562d9c",
+      "updated_utc": "2026-11-28T13:50:06.727168+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-524cf111dbc7f934e7fc",
+      "name": "Bouquet_Source_Alpha_5K.png",
+      "path": "02_Workspace/T08/Masks/Bouquet_Source_Alpha_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 53145,
+      "sha256": "fc4cafe9b003a7e7d29fd610d563c48a0726322e926a0bbe730937a2404f7797",
+      "updated_utc": "2026-11-28T14:03:23.068818+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-367f42c86bef7261c9dc",
+      "name": "Combined_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Combined_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 104035,
+      "sha256": "bced02a4bf09767b9346eaf45c7340babc0faf19957ca616d84bebc948344f7b",
+      "updated_utc": "2026-11-28T13:49:55.604918+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-a71b8a2d5990f52ba0c1",
+      "name": "Combined_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Combined_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 116319,
+      "sha256": "c894ff1d2c11fafa28a3b414eb3c09d56619cf1fd00054eaa375b155eb085f8b",
+      "updated_utc": "2026-11-28T13:50:36.543116+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-5309e7335803a2b650b4",
+      "name": "Accessible_B_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Accessible_B_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 103972,
+      "sha256": "abbb1e239011b2a90abf7982ee7235ea3e6fd5f87e8a1094734b56dc0afa6ddb",
+      "updated_utc": "2026-11-28T14:10:55.130473+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-13628860f0b1f6970bad",
+      "name": "Accessible_B_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Accessible_B_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 108842,
+      "sha256": "6a451d24725f464a8694afd1e101cd2688727411e27157f7b858a59c016d9d71",
+      "updated_utc": "2026-11-28T14:11:32.899501+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-fd381a2624838279f92a",
+      "name": "Always_Opaque_Safe_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Always_Opaque_Safe_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 39719,
+      "sha256": "51048b1fc3d5250a403173585262f0c6322e5ddf05da3585d5a1795d6702c2a1",
+      "updated_utc": "2026-11-28T14:10:55.223578+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-1f4f60cc026a3fb465f8",
+      "name": "Always_Opaque_Safe_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Always_Opaque_Safe_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 39186,
+      "sha256": "8dde6472e3b76e2e07a02b917ddd6a9878018f8a046cd9da5ad6959ead28bc72",
+      "updated_utc": "2026-11-28T14:11:33.011641+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-7ce8a26f8ab0dbbecf59",
+      "name": "Bouquet_Release_On_Skirt_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Release_On_Skirt_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 78129,
+      "sha256": "f819d5b37a00608768a0a22257a811e1f90e69ea5a4370ff9ef382d01c7f25f1",
+      "updated_utc": "2026-11-28T14:10:55.297919+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-1a310eb5ced014b6fb1d",
+      "name": "Bouquet_Release_On_Skirt_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Release_On_Skirt_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 87008,
+      "sha256": "87ccc1e6b296db0d90c380f9f9e2d22fdca2962db86051e3f9dfaa99c34422b8",
+      "updated_utc": "2026-11-28T14:11:33.135944+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-f650bb9e6762c03c1302",
+      "name": "Bouquet_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 56337,
+      "sha256": "24794ded9867d7d8bd6acfa3e40437ef84799cc1860af2d3084f75f3db65a235",
+      "updated_utc": "2026-11-28T14:10:26.643009+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-ac25717925942092f5f7",
+      "name": "Bouquet_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 62472,
+      "sha256": "7a96853936545fec2e3a5d3b13c02e1883320afe342c887ba56e2f077e94d363",
+      "updated_utc": "2026-11-28T14:11:05.516716+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-343d6563e9bc57efa506",
+      "name": "Combined_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Combined_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 104059,
+      "sha256": "2137c9b46c423b3cd825402074a55e6e5e783d097862559882fa6e7acb2d9af4",
+      "updated_utc": "2026-11-28T14:10:54.806607+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-72f250ecb536f3fc319f",
+      "name": "Combined_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Combined_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 116338,
+      "sha256": "7a1bc90cdf1bfd57fec0a28b51fdd14ee0d21dbb567346e1980500a766a1c5c9",
+      "updated_utc": "2026-11-28T14:11:32.659282+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-e2b06a982976c7a99443",
+      "name": "Offset_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Offset_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 75549,
+      "sha256": "0c774e3a780b1cee6b155ef3114ba33cfb10cdcc775753e4bd31ad36cfd3049e",
+      "updated_utc": "2026-11-28T14:10:47.739868+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-1be16504593f86ae72c3",
+      "name": "Offset_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Offset_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 84108,
+      "sha256": "23fe4225a124a413b118ea8d011c3f41a5eab2334f850f438efb32bb2f216ec4",
+      "updated_utc": "2026-11-28T14:11:25.434847+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-f9bdd62ec927bcad23f1",
+      "name": "Opposed_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Opposed_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 75428,
+      "sha256": "19240de6e241e09cddcacd07ffd117cc771f0b8c270497f15ed4f518c3ae0015",
+      "updated_utc": "2026-11-28T14:10:40.430049+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-29e13047e36382c581ee",
+      "name": "Opposed_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Opposed_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 83842,
+      "sha256": "340ccdb05e0ff199ea15f62a67fc9c8aca1951dc3801dec25ecf07482d21380d",
+      "updated_utc": "2026-11-28T14:11:18.788711+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-4bdc302cf1b938b4851b",
+      "name": "Reveal_Union_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Reveal_Union_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 103702,
+      "sha256": "d5d17e3bb59a0f0488d6ffa0d7880a110f62e3e055b23124dd42fcd10335bf23",
+      "updated_utc": "2026-11-28T14:10:54.947952+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-63656f3206512a095543",
+      "name": "Reveal_Union_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Reveal_Union_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 115628,
+      "sha256": "0db8ece366ed7ababd5d5278a58b46df116da891f31e908a46f75e5eefa3e352",
+      "updated_utc": "2026-11-28T14:11:32.781698+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-96e9427bdf891243d520",
+      "name": "Same_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Same_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 75455,
+      "sha256": "ca5df54c5d76b55422665c187418e1ea11e23b8855f18ab7d52a3931300e4543",
+      "updated_utc": "2026-11-28T14:10:33.639476+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-55d3fa6bca337a6e4e0c",
+      "name": "Same_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Same_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 84000,
+      "sha256": "b2a83fc239119f1da448ac33eb50f6fab36f99a28345268e1296f730d1d0c160",
+      "updated_utc": "2026-11-28T14:11:12.120586+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-bbc576a209088339730d",
+      "name": "Skirt_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Skirt_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 35079,
+      "sha256": "b691c8bb5ec60678fdefdaa4c06a204f6f4fe8105558f15edee87a601d72fc27",
+      "updated_utc": "2026-11-28T14:10:21.488683+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-bf0311d7fe65baa66699",
+      "name": "Skirt_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Final/Skirt_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 37393,
+      "sha256": "3852ab967ffad8553892f23744767bf7be4bbb05d05664fae4bdebebe5aa50fc",
+      "updated_utc": "2026-11-28T14:11:00.622361+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-1f21d3fd029bf8764f23",
+      "name": "K6_Candidate_Alpha_5K.png",
+      "path": "02_Workspace/T08/Masks/K6_Candidate_Alpha_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 29773,
+      "sha256": "e55a9aa1300be7037fcaa3663cd742672be882ddeefcca469aa2847769ffda0d",
+      "updated_utc": "2026-11-28T14:03:23.010977+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-2481abbd7ec38ba90996",
+      "name": "Offset_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Offset_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 75556,
+      "sha256": "72cb6ce0739bcd6da1c7dd3e8ae02eda66d03452ec038973be0f41078961da86",
+      "updated_utc": "2026-11-28T13:49:47.981080+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-fd31cf9a3a2d32efdc1f",
+      "name": "Offset_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Offset_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 84132,
+      "sha256": "c8b0b60a427147f19764ed5b991348aac3cbb7dbc63c4d56d0a4de0a6489f357",
+      "updated_utc": "2026-11-28T13:50:28.522863+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-b468e46970082de8c7c4",
+      "name": "Opposed_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Opposed_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 75432,
+      "sha256": "01bf3e406b2b81298c866abb67e508b44c3fbf3f3b39f5260aa64e841af7cc29",
+      "updated_utc": "2026-11-28T13:49:40.925974+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-9519a63f928fbcae8734",
+      "name": "Opposed_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Opposed_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 83868,
+      "sha256": "0a91812b8b51eed4cb0017cf5b130fb6846065930d560a5de2d2409ada104795",
+      "updated_utc": "2026-11-28T13:50:21.111489+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-d6a27063b63b8fd8dd34",
+      "name": "Reference_Leg_Side_5K.png",
+      "path": "02_Workspace/T08/Masks/Reference_Leg_Side_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 19784,
+      "sha256": "bb07aee0cb885dcf8e4fdcb63d8b4c558064af2c5690d1edcebbdfdb6c1f85d0",
+      "updated_utc": "2026-11-28T14:03:22.821187+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-30d0f0e08bc84b48fa1c",
+      "name": "Reveal_Union_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Reveal_Union_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 103701,
+      "sha256": "ec78826970d9d022b4ade8ac4e0533eed5b95efeeba36ad5a3dd13c3537ab5e2",
+      "updated_utc": "2026-11-28T13:49:55.734296+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-92ab0f92bb9ce80c42a7",
+      "name": "Reveal_Union_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Reveal_Union_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 115642,
+      "sha256": "8d00b7b67308b7f6ada8f736ab7384bb2ba0efc5687aa6384d84f1f397c557f9",
+      "updated_utc": "2026-11-28T13:50:36.712309+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-0e5e02f962c929d300ff",
+      "name": "Same_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Same_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 75451,
+      "sha256": "02224f25ab3f253b69a553f58bc6b0428d30a84c1167cadb799aca651f65420c",
+      "updated_utc": "2026-11-28T13:49:33.834587+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-baf0d58a7a3df68fe446",
+      "name": "Same_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Same_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 84020,
+      "sha256": "b5f6309aa3c8fb59f6d56163c5cc81d4120f97267b992f33a423838d4399774c",
+      "updated_utc": "2026-11-28T13:50:13.985476+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-968e4ada9b590af0405f",
+      "name": "Skirt_Reveal_1x_5K.png",
+      "path": "02_Workspace/T08/Masks/Skirt_Reveal_1x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 35086,
+      "sha256": "afe7d25628c7aa67dd0e488ba7bd2f36fdc4cc9bee074d52b117f8bdec2be436",
+      "updated_utc": "2026-11-28T13:49:21.603147+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-2792c863ce6c0e4b2d25",
+      "name": "Skirt_Reveal_2x_5K.png",
+      "path": "02_Workspace/T08/Masks/Skirt_Reveal_2x_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 37372,
+      "sha256": "6a8d75803fd416b8d5f87730f324501a0e87968edb1e1ea5db139f107b9598ed",
+      "updated_utc": "2026-11-28T13:50:01.618823+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-4f54e0e32b5fdf5258f9",
+      "name": "Unchanged_Risk_Diagnostic_5K.png",
+      "path": "02_Workspace/T08/Masks/Unchanged_Risk_Diagnostic_5K.png",
+      "kind": "mask",
+      "status": "historical",
+      "status_basis": "形变、许可、实际编辑或安全覆盖证据。",
+      "phase": "T08",
+      "file_bytes": 17065,
+      "sha256": "eac2ea290bfa994bdfacb6d62c9d5904806fa7512f4549b2cc4a125802fba252",
+      "updated_utc": "2026-11-28T14:03:22.758772+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "L",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-3418c492cb87241a8b1a",
+      "name": "calls.json",
+      "path": "02_Workspace/T08/Model/calls.json",
+      "kind": "model_evidence",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 268,
+      "sha256": "6208a6d5cb50910487e313c7ec51178c72e1a630095168ef1a3947efccd27ba5",
+      "updated_utc": "2026-11-28T14:17:27.467328+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-baba250feb877f27cc36",
+      "name": "01_Normal_Plus.png",
+      "path": "02_Workspace/T08/Renders/Keyframes/01_Normal_Plus.png",
+      "kind": "render",
+      "status": "historical",
+      "status_basis": "无损原尺寸真实回代。",
+      "phase": "T08",
+      "file_bytes": 13694044,
+      "sha256": "866926faab3512598673ee112dfd7e9baafd7a0fe603e725f789217d0500b6ec",
+      "updated_utc": "2026-11-28T14:12:49.286261+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-6b4b673431f3dfb05d94",
+      "name": "02_Normal_Minus.png",
+      "path": "02_Workspace/T08/Renders/Keyframes/02_Normal_Minus.png",
+      "kind": "render",
+      "status": "historical",
+      "status_basis": "无损原尺寸真实回代。",
+      "phase": "T08",
+      "file_bytes": 13697370,
+      "sha256": "fb502e4d8174566522cca698faf7c0b0d9ca4b1872841072d678db9992592c0c",
+      "updated_utc": "2026-11-28T14:12:53.642555+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-e592daa39a61355be97f",
+      "name": "03_Offset.png",
+      "path": "02_Workspace/T08/Renders/Keyframes/03_Offset.png",
+      "kind": "render",
+      "status": "historical",
+      "status_basis": "无损原尺寸真实回代。",
+      "phase": "T08",
+      "file_bytes": 13703297,
+      "sha256": "62edbba8eb2a23a9521cb60cc047e0f87852b4320772d1129717dd82848dc9b8",
+      "updated_utc": "2026-11-28T14:12:57.123285+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-6ec58494eabd96347093",
+      "name": "04_Opposed.png",
+      "path": "02_Workspace/T08/Renders/Keyframes/04_Opposed.png",
+      "kind": "render",
+      "status": "historical",
+      "status_basis": "无损原尺寸真实回代。",
+      "phase": "T08",
+      "file_bytes": 13718047,
+      "sha256": "8f770149a3a59d9d7400a12173128b69aaf24c47a5857606e4fefdc9ca316208",
+      "updated_utc": "2026-11-28T14:13:00.665033+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-5f6034f546b13ecda00b",
+      "name": "05_Pressure_Plus.png",
+      "path": "02_Workspace/T08/Renders/Keyframes/05_Pressure_Plus.png",
+      "kind": "render",
+      "status": "historical",
+      "status_basis": "无损原尺寸真实回代。",
+      "phase": "T08",
+      "file_bytes": 13669112,
+      "sha256": "a70e08fe433e36222d4548ddb68fb8666be0b86a3650ef39c4ea0069c19e032c",
+      "updated_utc": "2026-11-28T14:13:04.930305+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-f2d8f3c8b306b30d1093",
+      "name": "06_Pressure_Minus.png",
+      "path": "02_Workspace/T08/Renders/Keyframes/06_Pressure_Minus.png",
+      "kind": "render",
+      "status": "historical",
+      "status_basis": "无损原尺寸真实回代。",
+      "phase": "T08",
+      "file_bytes": 13671622,
+      "sha256": "d32b91b368cc6a2e28a8f49d09c6784fa1e733e1f0b0ac4fb8e4295c0aa907e2",
+      "updated_utc": "2026-11-28T14:13:09.234100+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-23f91977ffdba39507b4",
+      "name": "07_Bouquet_Only.png",
+      "path": "02_Workspace/T08/Renders/Keyframes/07_Bouquet_Only.png",
+      "kind": "render",
+      "status": "historical",
+      "status_basis": "无损原尺寸真实回代。",
+      "phase": "T08",
+      "file_bytes": 13793838,
+      "sha256": "bd6050feb772877c19939acf4a5c1186b484c13b0b0a0ce80608eda008a9e5f8",
+      "updated_utc": "2026-11-28T14:13:12.753333+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-737383d36a65052afd25",
+      "name": "08_Skirt_Only.png",
+      "path": "02_Workspace/T08/Renders/Keyframes/08_Skirt_Only.png",
+      "kind": "render",
+      "status": "historical",
+      "status_basis": "无损原尺寸真实回代。",
+      "phase": "T08",
+      "file_bytes": 13772872,
+      "sha256": "6c57f5d266e2c8d08757da53fa6811252a5aa462ab464bc10c906c2621781b97",
+      "updated_utc": "2026-11-28T14:13:16.543469+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-553a701cb1cd217d1373",
+      "name": "09_Conservative_Offset.png",
+      "path": "02_Workspace/T08/Renders/Keyframes/09_Conservative_Offset.png",
+      "kind": "render",
+      "status": "historical",
+      "status_basis": "无损原尺寸真实回代。",
+      "phase": "T08",
+      "file_bytes": 13666468,
+      "sha256": "22a25f8ed6b067da8aee17e9a611992341d0b4b1eaa18f5a532e4dbbf95c3472",
+      "updated_utc": "2026-11-28T14:13:20.951900+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "previews": [],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-52517df35dc3f4ac6b28",
+      "name": "Motion_Metadata.json",
+      "path": "02_Workspace/T08/Renders/Motion_Metadata.json",
+      "kind": "render",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 2578,
+      "sha256": "59217ea0d42c9cb0932c68e6927da332385eff4ebe2fd2b1479f6a1d597c56a8",
+      "updated_utc": "2026-11-28T14:13:20.951900+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-113ac62e023da55ed5d7",
+      "name": "Static_T08_5K.png",
+      "path": "02_Workspace/T08/Renders/Static_T08_5K.png",
+      "kind": "render",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 13847903,
+      "sha256": "2141739c6fc41fafdd7133ba0fb307cb78ff3276ca8e10ff2175892a97e5843e",
+      "updated_utc": "2026-11-28T14:07:42.659880+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-add784145033392fb126",
+      "name": "Static_T08_With_Bottle_5K.png",
+      "path": "02_Workspace/T08/Renders/Static_T08_With_Bottle_5K.png",
+      "kind": "render",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 10579818,
+      "sha256": "636ac93bbe27b5f2f5fc06b7a28b5191c3b1632da734cebb4eb1cbf336bba85d",
+      "updated_utc": "2026-11-28T14:07:46.084574+00:00",
+      "present": true,
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-e3da407f7b4109f5f8b1",
+      "name": "T08_Bouquet.mp4",
+      "path": "02_Workspace/T08/Renders/T08_Bouquet.mp4",
+      "kind": "motion",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 1019041,
+      "sha256": "6df18ee106e4930a7af5b389113d1d01789769a98dced033785af86e33075c5b",
+      "updated_utc": "2026-11-28T14:08:31.407670+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-2c95f3b42b262cb6809b",
+      "name": "T08_Combined.mp4",
+      "path": "02_Workspace/T08/Renders/T08_Combined.mp4",
+      "kind": "motion",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 1660496,
+      "sha256": "a800e9ec398a722b07d838bb3065d09906a096bed3ae19b19b68cc44ef20986f",
+      "updated_utc": "2026-11-28T14:10:44.493125+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-cf68787a104f9bab8c33",
+      "name": "T08_Conservative.mp4",
+      "path": "02_Workspace/T08/Renders/T08_Conservative.mp4",
+      "kind": "motion",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 1577127,
+      "sha256": "d545ff849c7d7870ab62fd2d450a905f1a1eca592a06719025b762cf12d6b97c",
+      "updated_utc": "2026-11-28T14:12:44.616049+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-ec3b748bbdb57bb180b8",
+      "name": "T08_Offset.mp4",
+      "path": "02_Workspace/T08/Renders/T08_Offset.mp4",
+      "kind": "motion",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 1244294,
+      "sha256": "d5d9a8a2ec9d6a5d2531f8066a646d1901ea1e0ca72a8dfe64fbae5cf1a7aa08",
+      "updated_utc": "2026-11-28T14:09:41.421487+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-3d8c084005aacb040d05",
+      "name": "T08_Opposed.mp4",
+      "path": "02_Workspace/T08/Renders/T08_Opposed.mp4",
+      "kind": "motion",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 1255312,
+      "sha256": "ad38734dae0d0092f86555992ceda2964e1a3dd0028840ee983990a501d113a6",
+      "updated_utc": "2026-11-28T14:09:17.345983+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-0f81e1f1fd6037950a1e",
+      "name": "T08_Pressure.mp4",
+      "path": "02_Workspace/T08/Renders/T08_Pressure.mp4",
+      "kind": "motion",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 1873071,
+      "sha256": "1d1ce518fc258375b75d9d6b3048189deab10d9159755af01484f6506675cbe3",
+      "updated_utc": "2026-11-28T14:11:42.984710+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-bbd31355c302b79506de",
+      "name": "T08_Same.mp4",
+      "path": "02_Workspace/T08/Renders/T08_Same.mp4",
+      "kind": "motion",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 1222817,
+      "sha256": "80b8f800a08893a66bb24c0728769e1c3b6899c5d413311b54e7137ad220343b",
+      "updated_utc": "2026-11-28T14:08:54.319036+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-333097e82eec62f499a1",
+      "name": "T08_Skirt.mp4",
+      "path": "02_Workspace/T08/Renders/T08_Skirt.mp4",
+      "kind": "motion",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": "T08",
+      "file_bytes": 941279,
+      "sha256": "5a1019b252c8e546441b778477dd7f4ae664d83a4c97bb9d9b7b51fa65241409",
+      "updated_utc": "2026-11-28T14:08:08.863096+00:00",
+      "present": true,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
       "asset_id": "local-edeeffe2a5f88ceb8067",
       "name": "Asset_Overview.png",
       "path": "03_Preview/Asset_Overview.png",
@@ -50082,13 +54981,13 @@
       "status": "temporary",
       "status_basis": "generated browsing or review derivative; owned by source assets",
       "phase": null,
-      "file_bytes": 452691,
-      "sha256": "dd3f893920ffb83d5d8c7e8f384e0f1dafc1ec6040bc346cd9bc4bcfe67daaec",
-      "updated_utc": "2026-11-28T13:20:36.301757+00:00",
+      "file_bytes": 565693,
+      "sha256": "4c918637c646551300fd49773dce566aa4e6cea613705f6ab69978b7cb1a65df",
+      "updated_utc": "2026-11-28T14:17:32.779705+00:00",
       "present": true,
       "dimensions": [
         1140,
-        1175
+        1410
       ],
       "mode": "RGB",
       "has_alpha": false,
@@ -50178,9 +55077,9 @@
       "status": "temporary",
       "status_basis": "generated browsing or review derivative; owned by source assets",
       "phase": null,
-      "file_bytes": 13833189,
-      "sha256": "8a06df7006485a5f317958627fe2668d3488ca75263965fe5bdfd581e912d3ec",
-      "updated_utc": "2026-11-28T13:20:33.412222+00:00",
+      "file_bytes": 13847903,
+      "sha256": "2141739c6fc41fafdd7133ba0fb307cb78ff3276ca8e10ff2175892a97e5843e",
+      "updated_utc": "2026-11-28T14:17:27.452434+00:00",
       "present": true,
       "dimensions": [
         5120,
@@ -56405,6 +61304,278 @@
       "may_modify_in_place": null
     },
     {
+      "asset_id": "local-fb3b99814712efd5c49a",
+      "name": "00_Overview.png",
+      "path": "03_Preview/Details/T08/00_Overview.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": "T08",
+      "file_bytes": 671775,
+      "sha256": "7240db1867181f36ebe5fa78d54008c76dc6bbcea168e9bdfbac2076dab0c328",
+      "updated_utc": "2026-11-28T14:13:37.622214+00:00",
+      "present": true,
+      "dimensions": [
+        2732,
+        672
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-0967ca984b5c44f22cc7",
+      "name": "01_Right_Hem.png",
+      "path": "03_Preview/Details/T08/01_Right_Hem.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": "T08",
+      "file_bytes": 774151,
+      "sha256": "802a1630d3d19327efcafba50387d594414e679eb9eaa521c42a52e34f58186e",
+      "updated_utc": "2026-11-28T14:13:23.850921+00:00",
+      "present": true,
+      "dimensions": [
+        1848,
+        1317
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-5ff82874b47776f0af24",
+      "name": "02_Lower_Sea.png",
+      "path": "03_Preview/Details/T08/02_Lower_Sea.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": "T08",
+      "file_bytes": 1450477,
+      "sha256": "791b261f1865d46b3124717589eaf46d25dc78ce5891cf5e47ae5d653fcf9252",
+      "updated_utc": "2026-11-28T14:13:26.675753+00:00",
+      "present": true,
+      "dimensions": [
+        2248,
+        1347
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-441170410d52e0380289",
+      "name": "03_Leg.png",
+      "path": "03_Preview/Details/T08/03_Leg.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": "T08",
+      "file_bytes": 406763,
+      "sha256": "7ba96b6332f5a4d7dbff0606a8c6c8b74f336963e456e6c83d433fa79e6970bb",
+      "updated_utc": "2026-11-28T14:13:29.554897+00:00",
+      "present": true,
+      "dimensions": [
+        1688,
+        1037
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-27efe424aef33164b168",
+      "name": "04_Arm_Bouquet.png",
+      "path": "03_Preview/Details/T08/04_Arm_Bouquet.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": "T08",
+      "file_bytes": 3863896,
+      "sha256": "db5fc7bde2e26ae14faff88c461da6709c20b896c5ac60d340a56a5c492e7725",
+      "updated_utc": "2026-11-28T14:13:33.008994+00:00",
+      "present": true,
+      "dimensions": [
+        4388,
+        1737
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-4b93f2e3890288a611ec",
+      "name": "05_Waist_Roots.png",
+      "path": "03_Preview/Details/T08/05_Waist_Roots.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": "T08",
+      "file_bytes": 628217,
+      "sha256": "3da16ef7f9b463a6b6ecfb63ea22eae0ef397d78afa6573be53b49507a106c90",
+      "updated_utc": "2026-11-28T14:13:35.896352+00:00",
+      "present": true,
+      "dimensions": [
+        2296,
+        973
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-2dad5de693a7d61d2d22",
+      "name": "06_Reveal_And_Safe.png",
+      "path": "03_Preview/Details/T08/06_Reveal_And_Safe.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": "T08",
+      "file_bytes": 1956375,
+      "sha256": "e6a9b97174892ba0b653b84fc0d59f96f38501766a5073250e29616276e68e96",
+      "updated_utc": "2026-11-28T14:13:39.898249+00:00",
+      "present": true,
+      "dimensions": [
+        1832,
+        2068
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-0945500a15e631664aca",
+      "name": "07_Pose_Contact_Sheet.png",
+      "path": "03_Preview/Details/T08/07_Pose_Contact_Sheet.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": "T08",
+      "file_bytes": 2278546,
+      "sha256": "adb5bbb8081fc4d02dbd6d0a07726b6746ba686426743e79ff615df1736b243b",
+      "updated_utc": "2026-11-28T14:13:42.575712+00:00",
+      "present": true,
+      "dimensions": [
+        2192,
+        1295
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": "T08",
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [
+        "05_Review/T08_report.md"
+      ],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
       "asset_id": "local-ac7c76de3129faaf2852",
       "name": "Uncertain_B.png",
       "path": "03_Preview/Details/Uncertain_B.png",
@@ -56510,7 +61681,7 @@
       "phase": null,
       "file_bytes": 7718,
       "sha256": "5dc951bd67d749a4f3404c5a60cda74d3f1eae8c65294cd95c473b45523b96e4",
-      "updated_utc": "2026-11-28T13:20:33.731852+00:00",
+      "updated_utc": "2026-11-28T14:17:27.920274+00:00",
       "present": true,
       "dimensions": [
         98,
@@ -56590,7 +61761,7 @@
       "phase": null,
       "file_bytes": 92127,
       "sha256": "d8f220fb4eaeb50a9180c97a5723fc3482a2fc469e3e1368cb36983f8753b55a",
-      "updated_utc": "2026-11-28T13:20:34.690738+00:00",
+      "updated_utc": "2026-11-28T14:17:29.562398+00:00",
       "present": true,
       "dimensions": [
         291,
@@ -56830,7 +62001,7 @@
       "phase": null,
       "file_bytes": 7775,
       "sha256": "fe95340bd60effbf41d729bf83c627e312e809d94cd7720f33d398548494fe0c",
-      "updated_utc": "2026-11-28T13:20:35.789354+00:00",
+      "updated_utc": "2026-11-28T14:17:31.395134+00:00",
       "present": true,
       "dimensions": [
         98,
@@ -56861,6 +62032,46 @@
       "may_modify_in_place": null
     },
     {
+      "asset_id": "local-a8af3737fb17c3e7e560",
+      "name": "Animation-Base-T08.png",
+      "path": "03_Preview/Thumbnails/Animation-Base-T08.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 160331,
+      "sha256": "0d112a2dc096397cc15ea61135457c71f6e3cbe0d742ca98662e183b50d0eb11",
+      "updated_utc": "2026-11-28T14:17:32.183333+00:00",
+      "present": true,
+      "dimensions": [
+        440,
+        248
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        440,
+        248
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
       "asset_id": "local-9c2847bfa55bd0f07026",
       "name": "Base-04_ribbon_long_clean_patch.png",
       "path": "03_Preview/Thumbnails/Base-04_ribbon_long_clean_patch.png",
@@ -56870,7 +62081,7 @@
       "phase": null,
       "file_bytes": 14829,
       "sha256": "86ac9667da5f6aed59353423be6aae1264d618a5089940876dc803bf1486e06d",
-      "updated_utc": "2026-11-28T13:20:34.006163+00:00",
+      "updated_utc": "2026-11-28T14:17:28.364461+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -56990,7 +62201,7 @@
       "phase": null,
       "file_bytes": 144170,
       "sha256": "6c0e9607153d89b8922f4ad1b0c50850f654b50fe08f4cbd6a53c54cb3a98537",
-      "updated_utc": "2026-11-28T13:20:34.120641+00:00",
+      "updated_utc": "2026-11-28T14:17:28.534183+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -57022,7 +62233,7 @@
       "phase": null,
       "file_bytes": 165522,
       "sha256": "2f4627bb7deb0ece847f3f1e66257f547a8432f0e0a9c80f54541dcbe98e5057",
-      "updated_utc": "2026-11-28T13:20:35.305510+00:00",
+      "updated_utc": "2026-11-28T14:17:30.509820+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -57222,7 +62433,7 @@
       "phase": null,
       "file_bytes": 165682,
       "sha256": "b2fb452f22dc01cc6f8bfb15555568699a6840854f237721d3f282ca17402493",
-      "updated_utc": "2026-11-28T13:20:35.662307+00:00",
+      "updated_utc": "2026-11-28T14:17:31.155209+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -57262,7 +62473,7 @@
       "phase": null,
       "file_bytes": 37557,
       "sha256": "51182ce57118fafced530aefb2b70bdb3f22998d29ff1170c84cf59020ce007c",
-      "updated_utc": "2026-11-28T13:20:36.248665+00:00",
+      "updated_utc": "2026-11-28T14:17:31.620136+00:00",
       "present": true,
       "dimensions": [
         230,
@@ -57302,7 +62513,7 @@
       "phase": null,
       "file_bytes": 13097,
       "sha256": "081e4b3ef6421ae211d7ea291485e88ce42d7016fb576bf36aea7101a6ff1f3f",
-      "updated_utc": "2026-11-28T13:20:36.169231+00:00",
+      "updated_utc": "2026-11-28T14:17:31.444839+00:00",
       "present": true,
       "dimensions": [
         115,
@@ -57382,7 +62593,7 @@
       "phase": null,
       "file_bytes": 143610,
       "sha256": "b7d5f62e7137581c4eb35cf8ba5895f6fd1b219ca11f49b8ce7a9841b952f4d7",
-      "updated_utc": "2026-11-28T13:20:34.429622+00:00",
+      "updated_utc": "2026-11-28T14:17:29.063758+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -57454,7 +62665,7 @@
       "phase": null,
       "file_bytes": 91388,
       "sha256": "c59f0639080a7fc735113d4f363e63827a42e805cb6fdd84a8a692329c84b2db",
-      "updated_utc": "2026-11-28T13:20:35.704519+00:00",
+      "updated_utc": "2026-11-28T14:17:31.225743+00:00",
       "present": true,
       "dimensions": [
         329,
@@ -57574,7 +62785,7 @@
       "phase": null,
       "file_bytes": 31878,
       "sha256": "0eb2edd00936843f15c30c3dde8337b816d2d307b1c68a89129f0a8b0230d1e4",
-      "updated_utc": "2026-11-28T13:20:33.980944+00:00",
+      "updated_utc": "2026-11-28T14:17:28.310368+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -57654,7 +62865,7 @@
       "phase": null,
       "file_bytes": 50677,
       "sha256": "0ffced266892c5572ad062b0c9642806a1b08aa544c3e2ad94af68ed5c6f3cca",
-      "updated_utc": "2026-11-28T13:20:34.837590+00:00",
+      "updated_utc": "2026-11-28T14:17:29.790413+00:00",
       "present": true,
       "dimensions": [
         194,
@@ -57734,7 +62945,7 @@
       "phase": null,
       "file_bytes": 44892,
       "sha256": "637ae6b6346055f782a7a68dd8f93f1143c2ce697de0190ae79d52900b217cff",
-      "updated_utc": "2026-11-28T13:20:34.910259+00:00",
+      "updated_utc": "2026-11-28T14:17:29.939019+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -57774,7 +62985,7 @@
       "phase": null,
       "file_bytes": 100003,
       "sha256": "b051633d8fb56e938f054e9e48edc13f6b8cd7a48c6c6c6973fde80b6e5f2cf8",
-      "updated_utc": "2026-11-28T13:20:34.629579+00:00",
+      "updated_utc": "2026-11-28T14:17:29.454609+00:00",
       "present": true,
       "dimensions": [
         334,
@@ -57934,7 +63145,7 @@
       "phase": null,
       "file_bytes": 74743,
       "sha256": "563a0cacdb5aa158cb877090029d374f2848df3961e663d79ec0cdc47264f65b",
-      "updated_utc": "2026-11-28T13:20:34.522778+00:00",
+      "updated_utc": "2026-11-28T14:17:29.261680+00:00",
       "present": true,
       "dimensions": [
         286,
@@ -58054,7 +63265,7 @@
       "phase": null,
       "file_bytes": 33736,
       "sha256": "434df6207db6f11525348ce00f97ca06ae869344218d00f1848f511ad16bc889",
-      "updated_utc": "2026-11-28T13:20:34.550238+00:00",
+      "updated_utc": "2026-11-28T14:17:29.308919+00:00",
       "present": true,
       "dimensions": [
         311,
@@ -58174,7 +63385,7 @@
       "phase": null,
       "file_bytes": 19058,
       "sha256": "92a34c3a0d69846982265f17d5baa3f3ab24cdbc20b491fc03e4211c9aed0874",
-      "updated_utc": "2026-11-28T13:20:33.835066+00:00",
+      "updated_utc": "2026-11-28T14:17:28.080683+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -58214,7 +63425,7 @@
       "phase": null,
       "file_bytes": 22296,
       "sha256": "6ba643f14ad9a53f8e92448d64b04e0346519849fad6e550220b17b6e9bcea85",
-      "updated_utc": "2026-11-28T13:20:33.853467+00:00",
+      "updated_utc": "2026-11-28T14:17:28.105963+00:00",
       "present": true,
       "dimensions": [
         272,
@@ -58254,7 +63465,7 @@
       "phase": null,
       "file_bytes": 10483,
       "sha256": "fd4440494f54fc141ceb4f0d80b6b07dc2350ed940d1115d8d421bcd5fb9e076",
-      "updated_utc": "2026-11-28T13:20:33.871788+00:00",
+      "updated_utc": "2026-11-28T14:17:28.131438+00:00",
       "present": true,
       "dimensions": [
         253,
@@ -58267,6 +63478,46 @@
         0,
         253,
         157
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-0633e1c499de4c6a51b9",
+      "name": "Clothing-Skirt-Backing-T08.png",
+      "path": "03_Preview/Thumbnails/Clothing-Skirt-Backing-T08.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 100051,
+      "sha256": "9dcde6283862d5bea2860e27c9bf8de2014cae9b7d83c30aea7769c5654ed68d",
+      "updated_utc": "2026-11-28T14:17:32.306253+00:00",
+      "present": true,
+      "dimensions": [
+        334,
+        300
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        334,
+        300
       ],
       "alpha_extrema": [
         0,
@@ -58334,7 +63585,7 @@
       "phase": null,
       "file_bytes": 46020,
       "sha256": "4b477d381e2fbc1b8d71d829f85ecf7ced619c6bbbf88302d966f0c80eaa22cc",
-      "updated_utc": "2026-11-28T13:20:34.475545+00:00",
+      "updated_utc": "2026-11-28T14:17:29.164636+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -58374,7 +63625,7 @@
       "phase": null,
       "file_bytes": 5910,
       "sha256": "3cdebf454fc278d20f0dbe8a537d9c0cec3fc9c74f1b590ad3d68213f60aa1a0",
-      "updated_utc": "2026-11-28T13:20:34.445266+00:00",
+      "updated_utc": "2026-11-28T14:17:29.091547+00:00",
       "present": true,
       "dimensions": [
         360,
@@ -58406,7 +63657,7 @@
       "phase": null,
       "file_bytes": 1132,
       "sha256": "a2132b9713d461e6f2d49829eda887e183a263fa22314cedf82fa6dbaabd9c03",
-      "updated_utc": "2026-11-28T13:20:34.446772+00:00",
+      "updated_utc": "2026-11-28T14:17:29.093543+00:00",
       "present": true,
       "dimensions": [
         360,
@@ -58438,7 +63689,7 @@
       "phase": null,
       "file_bytes": 1341,
       "sha256": "6c06ff18bd349e959432ec5510a1ed8cb5cfe5972058dceca8acb8be739c0885",
-      "updated_utc": "2026-11-28T13:20:34.441267+00:00",
+      "updated_utc": "2026-11-28T14:17:29.088317+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -58470,7 +63721,7 @@
       "phase": null,
       "file_bytes": 8921,
       "sha256": "91b5c3572a7d07385a5b957ec591dc72dea5456e0418bf085ae46657f31c1af0",
-      "updated_utc": "2026-11-28T13:20:34.461454+00:00",
+      "updated_utc": "2026-11-28T14:17:29.140447+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -58502,7 +63753,7 @@
       "phase": null,
       "file_bytes": 12182,
       "sha256": "297f05edbe9a53c47c903e7257d196f8e9dba8dc4cfe6d17ea4e5a153236dce1",
-      "updated_utc": "2026-11-28T13:20:33.697886+00:00",
+      "updated_utc": "2026-11-28T14:17:27.867432+00:00",
       "present": true,
       "dimensions": [
         77,
@@ -58542,7 +63793,7 @@
       "phase": null,
       "file_bytes": 11963,
       "sha256": "ae7c83ca23f45bf89c5ca34254d705e374fe27c2c9a6ff3f56f0e4a69d8b973c",
-      "updated_utc": "2026-11-28T13:20:33.715656+00:00",
+      "updated_utc": "2026-11-28T14:17:27.895147+00:00",
       "present": true,
       "dimensions": [
         80,
@@ -58582,7 +63833,7 @@
       "phase": null,
       "file_bytes": 9323,
       "sha256": "8760e8417b141bb15c8e89dfc2129db31d908af2d9a943b3e5d00977ef7b208a",
-      "updated_utc": "2026-11-28T13:20:33.748654+00:00",
+      "updated_utc": "2026-11-28T14:17:27.945823+00:00",
       "present": true,
       "dimensions": [
         130,
@@ -58662,7 +63913,7 @@
       "phase": null,
       "file_bytes": 118299,
       "sha256": "b99bc4112eefc93eeb09bf3694214249d120d5bb8d3c45b0ec7bcb1927c340fc",
-      "updated_utc": "2026-11-28T13:20:33.796907+00:00",
+      "updated_utc": "2026-11-28T14:17:28.022317+00:00",
       "present": true,
       "dimensions": [
         289,
@@ -58742,7 +63993,7 @@
       "phase": null,
       "file_bytes": 18170,
       "sha256": "3a5bffe897b0d8f0403c14865baf83376095081faea2ac8aa955be429c815b43",
-      "updated_utc": "2026-11-28T13:20:33.814217+00:00",
+      "updated_utc": "2026-11-28T14:17:28.055076+00:00",
       "present": true,
       "dimensions": [
         148,
@@ -58822,7 +64073,7 @@
       "phase": null,
       "file_bytes": 9889,
       "sha256": "672f24a0d977fbe356e2b4ac8917cb5a07123077bb504a49617fe044874a8c38",
-      "updated_utc": "2026-11-28T13:20:35.770849+00:00",
+      "updated_utc": "2026-11-28T14:17:31.348319+00:00",
       "present": true,
       "dimensions": [
         113,
@@ -58942,7 +64193,7 @@
       "phase": null,
       "file_bytes": 122307,
       "sha256": "4e069622ca924d8e06cdfa00a6c02930e2a6811c0bf88975d0640b60d9f9ad36",
-      "updated_utc": "2026-11-28T13:20:35.753633+00:00",
+      "updated_utc": "2026-11-28T14:17:31.320240+00:00",
       "present": true,
       "dimensions": [
         289,
@@ -58982,7 +64233,7 @@
       "phase": null,
       "file_bytes": 162272,
       "sha256": "a30de9d4a194422dea74326540d0c6c1360f771e75e0145d5ca9412252c1f302",
-      "updated_utc": "2026-11-28T13:20:33.678290+00:00",
+      "updated_utc": "2026-11-28T14:17:27.835808+00:00",
       "present": true,
       "dimensions": [
         440,
@@ -59000,6 +64251,278 @@
         255,
         255
       ],
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-4e7b4a357381cbf93fc0",
+      "name": "T08-cloth_and_sleeve.png",
+      "path": "03_Preview/Thumbnails/T08-cloth_and_sleeve.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 8118,
+      "sha256": "df9c3ec8d0de35357cb47d0e9328a2d2b56a51e83dc62c73e7af151582c76d71",
+      "updated_utc": "2026-11-28T14:17:32.358394+00:00",
+      "present": true,
+      "dimensions": [
+        298,
+        300
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        298,
+        300
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-6cb5547586e194c915de",
+      "name": "T08-left_lower_sea.png",
+      "path": "03_Preview/Thumbnails/T08-left_lower_sea.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 28177,
+      "sha256": "6d36bcfac8eb6f3422b3ee2e2249fb1d825f084f7125906d34aaa5e309a49087",
+      "updated_utc": "2026-11-28T14:17:32.408021+00:00",
+      "present": true,
+      "dimensions": [
+        268,
+        300
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        268,
+        300
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-ab66807f40b5a2a1a771",
+      "name": "T08-leg_backing.png",
+      "path": "03_Preview/Thumbnails/T08-leg_backing.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 25405,
+      "sha256": "989129227d3b3fa02ae92b82cb59345bbabe456802f8555c7fa62d5987321f53",
+      "updated_utc": "2026-11-28T14:17:32.474943+00:00",
+      "present": true,
+      "dimensions": [
+        193,
+        300
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        193,
+        300
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-39aa159be7536c04e92f",
+      "name": "T08-right_and_open_sea.png",
+      "path": "03_Preview/Thumbnails/T08-right_and_open_sea.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 15093,
+      "sha256": "9e29ce2f891617086982d1bb6ab98c5b336d4b992e04d14651888d67cb0eba40",
+      "updated_utc": "2026-11-28T14:17:32.557952+00:00",
+      "present": true,
+      "dimensions": [
+        300,
+        300
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        300,
+        300
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-fe65b144d63b741690d4",
+      "name": "T08-skirt_hidden_under_bouquet.png",
+      "path": "03_Preview/Thumbnails/T08-skirt_hidden_under_bouquet.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 232,
+      "sha256": "9ae37b742e00465019ccaad9a8eff1cb9e2d71c0034e96e9d38ce1fdc7cd298a",
+      "updated_utc": "2026-11-28T14:17:32.585535+00:00",
+      "present": true,
+      "dimensions": [
+        125,
+        37
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        125,
+        37
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-779c512c992f100b9b90",
+      "name": "T08-waist_small_contacts.png",
+      "path": "03_Preview/Thumbnails/T08-waist_small_contacts.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 11790,
+      "sha256": "4ffe2978580731a7fc27169035acd3b7f3d9d2006c038dc3e12a7ebf31e45251",
+      "updated_utc": "2026-11-28T14:17:32.624821+00:00",
+      "present": true,
+      "dimensions": [
+        440,
+        269
+      ],
+      "mode": "RGBA",
+      "has_alpha": true,
+      "alpha_bbox": [
+        0,
+        0,
+        440,
+        269
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-5427e2a944d27540445e",
+      "name": "proof_00_Overview.png",
+      "path": "03_Preview/Thumbnails/proof_00_Overview.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 109154,
+      "sha256": "d0b3f16281b8dd380be76c5b2219c3fbccae3fc26bc81d37e7b89e1d75a5f883",
+      "updated_utc": "2026-11-28T14:17:33.379826+00:00",
+      "present": true,
+      "dimensions": [
+        600,
+        148
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
       "frames": 1,
       "version": null,
       "source": null,
@@ -59059,6 +64582,38 @@
       "dimensions": [
         600,
         254
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-86ece2cc4995a8ccb30d",
+      "name": "proof_01_Right_Hem.png",
+      "path": "03_Preview/Thumbnails/proof_01_Right_Hem.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 159905,
+      "sha256": "b638b6c571567503d06f80bef87c998f27dc16bbfba37bd77db7de7dbb2f8986",
+      "updated_utc": "2026-11-28T14:17:32.872889+00:00",
+      "present": true,
+      "dimensions": [
+        463,
+        330
       ],
       "mode": "RGB",
       "has_alpha": false,
@@ -59269,6 +64824,38 @@
       "may_modify_in_place": null
     },
     {
+      "asset_id": "local-8c73e8597327d89ba868",
+      "name": "proof_02_Lower_Sea.png",
+      "path": "03_Preview/Thumbnails/proof_02_Lower_Sea.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 236781,
+      "sha256": "f1bf4873bb200675be6cd70954764d75b5f7f0bd056954ada75e321177569ca1",
+      "updated_utc": "2026-11-28T14:17:32.993508+00:00",
+      "present": true,
+      "dimensions": [
+        551,
+        330
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
       "asset_id": "local-52365203740ceec5fa7c",
       "name": "proof_02_Upper_Eye_A1_A3.png",
       "path": "03_Preview/Thumbnails/proof_02_Upper_Eye_A1_A3.png",
@@ -59397,6 +64984,38 @@
       "may_modify_in_place": null
     },
     {
+      "asset_id": "local-68dc5b4fc685d59d3341",
+      "name": "proof_03_Leg.png",
+      "path": "03_Preview/Thumbnails/proof_03_Leg.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 142376,
+      "sha256": "01b13309532e29205ec6e28f1382ec19a7340c7c36de963abedb9abad1cb4a26",
+      "updated_utc": "2026-11-28T14:17:33.080193+00:00",
+      "present": true,
+      "dimensions": [
+        537,
+        330
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
       "asset_id": "local-d23df9e0eb591af66312",
       "name": "proof_03_Middle_Lower_Eye_B1_B4.png",
       "path": "03_Preview/Thumbnails/proof_03_Middle_Lower_Eye_B1_B4.png",
@@ -59475,6 +65094,38 @@
       "dimensions": [
         507,
         330
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-290641bed16a5a1bce06",
+      "name": "proof_04_Arm_Bouquet.png",
+      "path": "03_Preview/Thumbnails/proof_04_Arm_Bouquet.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 241027,
+      "sha256": "830e6a43f3e1dddfaff1ac913fbbea83006917092a311757e7536a614f20367c",
+      "updated_utc": "2026-11-28T14:17:33.251936+00:00",
+      "present": true,
+      "dimensions": [
+        600,
+        238
       ],
       "mode": "RGB",
       "has_alpha": false,
@@ -59845,6 +65496,38 @@
       "may_modify_in_place": null
     },
     {
+      "asset_id": "local-53754535511ac56e73fa",
+      "name": "proof_05_Waist_Roots.png",
+      "path": "03_Preview/Thumbnails/proof_05_Waist_Roots.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 148889,
+      "sha256": "4621665d8208a2c27e210c7e1ad5d6d8580dfd7b73932ea90985485a688c6c01",
+      "updated_utc": "2026-11-28T14:17:33.324746+00:00",
+      "present": true,
+      "dimensions": [
+        600,
+        254
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
       "asset_id": "local-b7900636ca7b5799dd88",
       "name": "proof_06_Asset_Alpha_Comparison.png",
       "path": "03_Preview/Thumbnails/proof_06_Asset_Alpha_Comparison.png",
@@ -59973,6 +65656,38 @@
       "may_modify_in_place": null
     },
     {
+      "asset_id": "local-9554407347185308764f",
+      "name": "proof_06_Reveal_And_Safe.png",
+      "path": "03_Preview/Thumbnails/proof_06_Reveal_And_Safe.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 164719,
+      "sha256": "7c27d3a4a6138adff82b16565bfc01f757c34d3c50e11d09280e3bf0784b074d",
+      "updated_utc": "2026-11-28T14:17:33.451251+00:00",
+      "present": true,
+      "dimensions": [
+        292,
+        330
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
       "asset_id": "local-7f5ea21ff3de41152804",
       "name": "proof_07_B3.png",
       "path": "03_Preview/Thumbnails/proof_07_B3.png",
@@ -60050,6 +65765,38 @@
       "present": true,
       "dimensions": [
         527,
+        330
+      ],
+      "mode": "RGB",
+      "has_alpha": false,
+      "alpha_bbox": null,
+      "alpha_extrema": null,
+      "frames": 1,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-7b7aac09dce2f7ba087a",
+      "name": "proof_07_Pose_Contact_Sheet.png",
+      "path": "03_Preview/Thumbnails/proof_07_Pose_Contact_Sheet.png",
+      "kind": "preview",
+      "status": "temporary",
+      "status_basis": "generated browsing or review derivative; owned by source assets",
+      "phase": null,
+      "file_bytes": 264047,
+      "sha256": "4b179db68e28dfe5d0b69e8627a31591431e5d81451d0c0b8fb7d244525b8e6a",
+      "updated_utc": "2026-11-28T14:17:33.558665+00:00",
+      "present": true,
+      "dimensions": [
+        559,
         330
       ],
       "mode": "RGB",
@@ -63420,9 +69167,9 @@
       "status": "temporary",
       "status_basis": "generated browsing or review derivative; owned by source assets",
       "phase": null,
-      "file_bytes": 46206,
-      "sha256": "d46102829588007cf05c12a2557afc085f7c034f967fc0d6d9aedb328bb1a613",
-      "updated_utc": "2026-11-28T13:20:37.074671+00:00",
+      "file_bytes": 49706,
+      "sha256": "b4096cbeeac5cf6d5a899510155ee435087efc34e332e77158b41493d334ed28",
+      "updated_utc": "2026-11-28T14:17:33.615253+00:00",
       "present": true,
       "version": null,
       "source": null,
@@ -66617,6 +72364,52 @@
       "file_bytes": 15539,
       "sha256": "a12d4180043a8a1b7760a46f48a2582237d2b37cad54d259198d4ec012f6336d",
       "updated_utc": "2026-11-28T13:20:37.152208+00:00",
+      "present": true,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-fb559592f738898d4048",
+      "name": "T08_report.md",
+      "path": "05_Review/T08_report.md",
+      "kind": "review",
+      "status": "historical",
+      "status_basis": "locally retained review evidence; approval checked separately",
+      "phase": null,
+      "file_bytes": 4517,
+      "sha256": "9c2e85b6bb7831b45578544b98fdd234b62a4f23f380cfeb36408c4880369de2",
+      "updated_utc": "2026-11-28T14:11:08.222418+00:00",
+      "present": true,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": false
+    },
+    {
+      "asset_id": "local-fc890f710f8886e5cab0",
+      "name": "T08_verification.json",
+      "path": "05_Review/T08_verification.json",
+      "kind": "review",
+      "status": "historical",
+      "status_basis": "locally retained review evidence; approval checked separately",
+      "phase": null,
+      "file_bytes": 26856,
+      "sha256": "2e633d2bec8de219d5dc83a0367edfdc8cad3143e9b2cafecf2aa873a598732c",
+      "updated_utc": "2026-11-28T14:17:33.838074+00:00",
       "present": true,
       "version": null,
       "source": null,
@@ -76773,6 +82566,98 @@
       "file_bytes": 16381,
       "sha256": "aa2c2592de9369ac441b666532dc76fc8d0e69ed3b1f39650c10fb54b4880f5a",
       "updated_utc": "2026-11-28T11:19:21.845635+00:00",
+      "present": true,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-9c236f9666e54cfd8c67",
+      "name": "t08_motion.py",
+      "path": "07_Tools/t08_motion.py",
+      "kind": "tool",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": null,
+      "file_bytes": 9113,
+      "sha256": "dc7708a027f448e7816b9f02ca2e4adf6bf3e8dd8d80121c4e91dacb0ff5aa68",
+      "updated_utc": "2026-11-28T14:19:51.677689+00:00",
+      "present": true,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-a821ac30d446fbf4e8a4",
+      "name": "t08_publish.py",
+      "path": "07_Tools/t08_publish.py",
+      "kind": "tool",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": null,
+      "file_bytes": 10783,
+      "sha256": "c65321edb77f3f68466dd82b83f200dfcf7103a4db8dec142ffee0b7414371a2",
+      "updated_utc": "2026-11-28T14:19:51.679682+00:00",
+      "present": true,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-94c85375a30bc61fee4e",
+      "name": "t08_render.py",
+      "path": "07_Tools/t08_render.py",
+      "kind": "tool",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": null,
+      "file_bytes": 5960,
+      "sha256": "e107902fe4ff18b508660f85d8dc981e59dbe23140bf6846fdf8533ce24a0c9f",
+      "updated_utc": "2026-11-28T14:19:51.678682+00:00",
+      "present": true,
+      "version": null,
+      "source": null,
+      "stack": null,
+      "known_issues": null,
+      "reviews": [],
+      "previews": [],
+      "dependencies": [],
+      "canvas": null,
+      "crop": null,
+      "may_modify_in_place": null
+    },
+    {
+      "asset_id": "local-168ba6e4236dbe58c091",
+      "name": "t08_restore.py",
+      "path": "07_Tools/t08_restore.py",
+      "kind": "tool",
+      "status": "unknown",
+      "status_basis": "found locally; individual acceptance unresolved",
+      "phase": null,
+      "file_bytes": 13624,
+      "sha256": "3572313ea3ee01fca143384377ea280658149048798ec3347e6c4838d7d4f05a",
+      "updated_utc": "2026-11-28T14:02:36.256972+00:00",
       "present": true,
       "version": null,
       "source": null,
@@ -105628,9 +111513,9 @@
       "status": "unknown",
       "status_basis": "found locally; individual acceptance unresolved",
       "phase": null,
-      "file_bytes": 1038,
-      "sha256": "3937471246761126cecc87c77d474815543aff3477256e8a7c5de8d31062b87a",
-      "updated_utc": "2026-11-28T11:18:49.714304+00:00",
+      "file_bytes": 991,
+      "sha256": "bd09a03cd0bfc33b2497d437e5c932d8774f14f2670d265dbfacbced6cf9cafb",
+      "updated_utc": "2026-11-28T14:11:08.928777+00:00",
       "present": true,
       "version": null,
       "source": null,
@@ -106494,9 +112379,9 @@
       "status": "unknown",
       "status_basis": "found locally; individual acceptance unresolved",
       "phase": null,
-      "file_bytes": 198697,
-      "sha256": "9a40d2030b62109dc4e21741bc0445c9e476d895ad982e4bfbda259f0f69d0a3",
-      "updated_utc": "2026-11-28T13:20:33.406810+00:00",
+      "file_bytes": 206973,
+      "sha256": "4a85f2cd4a96bd6f37c818506e9a8546d6bff2b04baafa39081377019d688bc4",
+      "updated_utc": "2026-11-28T14:17:27.470870+00:00",
       "present": true,
       "version": null,
       "source": null,

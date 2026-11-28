@@ -1367,6 +1367,685 @@
       ],
       "stack": null
     },
+    "Clothing-Skirt-Backing-T08": {
+      "path": "02_Workspace/T08/Candidates/03_skirt_main.png",
+      "dependencies": [
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Candidates/Patches/skirt_hidden_under_bouquet.png"
+      ],
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。"
+    },
+    "Animation-Base-T08": {
+      "path": "02_Workspace/T08/Candidates/base_animation_clean.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T08/Candidates/Patches/cloth_and_sleeve.png",
+        "02_Workspace/T08/Candidates/Patches/left_lower_sea.png",
+        "02_Workspace/T08/Candidates/Patches/leg_backing.png",
+        "02_Workspace/T08/Candidates/Patches/right_and_open_sea.png",
+        "02_Workspace/T08/Candidates/Patches/waist_small_contacts.png"
+      ],
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。"
+    },
+    "T08-cloth_and_sleeve": {
+      "path": "02_Workspace/T08/Candidates/Patches/cloth_and_sleeve.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。"
+    },
+    "T08-left_lower_sea": {
+      "path": "02_Workspace/T08/Candidates/Patches/left_lower_sea.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。"
+    },
+    "T08-leg_backing": {
+      "path": "02_Workspace/T08/Candidates/Patches/leg_backing.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。"
+    },
+    "T08-right_and_open_sea": {
+      "path": "02_Workspace/T08/Candidates/Patches/right_and_open_sea.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。"
+    },
+    "T08-skirt_hidden_under_bouquet": {
+      "path": "02_Workspace/T08/Candidates/Patches/skirt_hidden_under_bouquet.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。"
+    },
+    "T08-waist_small_contacts": {
+      "path": "02_Workspace/T08/Candidates/Patches/waist_small_contacts.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "stack": "T08 露底承接，裙摆位于联合持花层下，固定遮罩只用于头部。"
+    },
+    "local-c41610f570d4c95959b2": {
+      "path": "02_Workspace/T08/Inputs/T08_Annotation.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "02_Workspace/T07/Candidates/base_animation_clean.png"
+      ],
+      "stack": null
+    },
+    "local-6580fa22998dbfe7f1b9": {
+      "path": "02_Workspace/T08/Layer_Rules.json",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-81ee9bfd6c1b676296d4": {
+      "path": "02_Workspace/T08/Masks/Accessible_B_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-28922188c7b5641df060": {
+      "path": "02_Workspace/T08/Masks/Accessible_B_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-72e48ed54277412b096b": {
+      "path": "02_Workspace/T08/Masks/Actual_B_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-fdd32d60a3fb8d7cd21c": {
+      "path": "02_Workspace/T08/Masks/Actual_K6_Hidden_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-94783940a24e3d53835f": {
+      "path": "02_Workspace/T08/Masks/Allowed_B_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-d1fba927375921744cf1": {
+      "path": "02_Workspace/T08/Masks/Allowed_K6_Hidden_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-2be158fa927925d37264": {
+      "path": "02_Workspace/T08/Masks/Always_Opaque_B_Kept_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-17e701dcb7b5b025384d": {
+      "path": "02_Workspace/T08/Masks/Always_Opaque_Safe_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-73769ffdd4d7291b1d64": {
+      "path": "02_Workspace/T08/Masks/Always_Opaque_Safe_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-fbdae7c812fd5f913ede": {
+      "path": "02_Workspace/T08/Masks/B_Source_Class_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-d4595ca3a9440a30fa17": {
+      "path": "02_Workspace/T08/Masks/Bouquet_Release_On_Skirt_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-7b55f74ac43eeb42c263": {
+      "path": "02_Workspace/T08/Masks/Bouquet_Release_On_Skirt_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-a923b42307a9cbb74b6a": {
+      "path": "02_Workspace/T08/Masks/Bouquet_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-b948af34de9a08222123": {
+      "path": "02_Workspace/T08/Masks/Bouquet_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-524cf111dbc7f934e7fc": {
+      "path": "02_Workspace/T08/Masks/Bouquet_Source_Alpha_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-367f42c86bef7261c9dc": {
+      "path": "02_Workspace/T08/Masks/Combined_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-a71b8a2d5990f52ba0c1": {
+      "path": "02_Workspace/T08/Masks/Combined_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-5309e7335803a2b650b4": {
+      "path": "02_Workspace/T08/Masks/Final/Accessible_B_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-13628860f0b1f6970bad": {
+      "path": "02_Workspace/T08/Masks/Final/Accessible_B_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-fd381a2624838279f92a": {
+      "path": "02_Workspace/T08/Masks/Final/Always_Opaque_Safe_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-1f4f60cc026a3fb465f8": {
+      "path": "02_Workspace/T08/Masks/Final/Always_Opaque_Safe_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-7ce8a26f8ab0dbbecf59": {
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Release_On_Skirt_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-1a310eb5ced014b6fb1d": {
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Release_On_Skirt_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-f650bb9e6762c03c1302": {
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-ac25717925942092f5f7": {
+      "path": "02_Workspace/T08/Masks/Final/Bouquet_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-343d6563e9bc57efa506": {
+      "path": "02_Workspace/T08/Masks/Final/Combined_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-72f250ecb536f3fc319f": {
+      "path": "02_Workspace/T08/Masks/Final/Combined_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-e2b06a982976c7a99443": {
+      "path": "02_Workspace/T08/Masks/Final/Offset_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-1be16504593f86ae72c3": {
+      "path": "02_Workspace/T08/Masks/Final/Offset_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-f9bdd62ec927bcad23f1": {
+      "path": "02_Workspace/T08/Masks/Final/Opposed_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-29e13047e36382c581ee": {
+      "path": "02_Workspace/T08/Masks/Final/Opposed_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-4bdc302cf1b938b4851b": {
+      "path": "02_Workspace/T08/Masks/Final/Reveal_Union_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-63656f3206512a095543": {
+      "path": "02_Workspace/T08/Masks/Final/Reveal_Union_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-96e9427bdf891243d520": {
+      "path": "02_Workspace/T08/Masks/Final/Same_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-55d3fa6bca337a6e4e0c": {
+      "path": "02_Workspace/T08/Masks/Final/Same_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-bbc576a209088339730d": {
+      "path": "02_Workspace/T08/Masks/Final/Skirt_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-bf0311d7fe65baa66699": {
+      "path": "02_Workspace/T08/Masks/Final/Skirt_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-1f21d3fd029bf8764f23": {
+      "path": "02_Workspace/T08/Masks/K6_Candidate_Alpha_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-2481abbd7ec38ba90996": {
+      "path": "02_Workspace/T08/Masks/Offset_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-fd31cf9a3a2d32efdc1f": {
+      "path": "02_Workspace/T08/Masks/Offset_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-b468e46970082de8c7c4": {
+      "path": "02_Workspace/T08/Masks/Opposed_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-9519a63f928fbcae8734": {
+      "path": "02_Workspace/T08/Masks/Opposed_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-d6a27063b63b8fd8dd34": {
+      "path": "02_Workspace/T08/Masks/Reference_Leg_Side_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-30d0f0e08bc84b48fa1c": {
+      "path": "02_Workspace/T08/Masks/Reveal_Union_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-92ab0f92bb9ce80c42a7": {
+      "path": "02_Workspace/T08/Masks/Reveal_Union_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-0e5e02f962c929d300ff": {
+      "path": "02_Workspace/T08/Masks/Same_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-baf0d58a7a3df68fe446": {
+      "path": "02_Workspace/T08/Masks/Same_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-968e4ada9b590af0405f": {
+      "path": "02_Workspace/T08/Masks/Skirt_Reveal_1x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-2792c863ce6c0e4b2d25": {
+      "path": "02_Workspace/T08/Masks/Skirt_Reveal_2x_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-4f54e0e32b5fdf5258f9": {
+      "path": "02_Workspace/T08/Masks/Unchanged_Risk_Diagnostic_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-baba250feb877f27cc36": {
+      "path": "02_Workspace/T08/Renders/Keyframes/01_Normal_Plus.png",
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-6b4b673431f3dfb05d94": {
+      "path": "02_Workspace/T08/Renders/Keyframes/02_Normal_Minus.png",
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-e592daa39a61355be97f": {
+      "path": "02_Workspace/T08/Renders/Keyframes/03_Offset.png",
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-6ec58494eabd96347093": {
+      "path": "02_Workspace/T08/Renders/Keyframes/04_Opposed.png",
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-5f6034f546b13ecda00b": {
+      "path": "02_Workspace/T08/Renders/Keyframes/05_Pressure_Plus.png",
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-f2d8f3c8b306b30d1093": {
+      "path": "02_Workspace/T08/Renders/Keyframes/06_Pressure_Minus.png",
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-23f91977ffdba39507b4": {
+      "path": "02_Workspace/T08/Renders/Keyframes/07_Bouquet_Only.png",
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-737383d36a65052afd25": {
+      "path": "02_Workspace/T08/Renders/Keyframes/08_Skirt_Only.png",
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-553a701cb1cd217d1373": {
+      "path": "02_Workspace/T08/Renders/Keyframes/09_Conservative_Offset.png",
+      "dependencies": [
+        "02_Workspace/T08/Candidates/base_animation_clean.png",
+        "02_Workspace/T08/Layer_Rules.json"
+      ],
+      "stack": null
+    },
     "Clothing-03_upper_front_cloth": {
       "path": "06_Archive/T04_history/Retired_Existing/03_upper_front_cloth.png",
       "dependencies": [],
@@ -1603,15 +2282,27 @@
       "depth": "compose onto B under all five gated sprites, or use already baked T07 B exactly once"
     },
     "eyes": "B currently provides the visible fixed eyes. Future blink replaces that eye source; do not double composite.",
-    "optional_clothing_guard": {
-      "path": "02_Workspace/T07/Masks/Clothing_Arm_Occlusion_5K.png",
-      "depth": "apply inverse continuous Alpha in scene coordinates to each clothing sprite while original foreground is still retained on B"
-    },
     "T06_5_reproduction": {
       "unmasked_difference": 1126,
       "eyes": 377,
       "other_fixed": 749,
       "gated_difference": 0
+    },
+    "historical_t07_clothing_guard": {
+      "path": "02_Workspace/T07/Masks/Clothing_Arm_Occlusion_5K.png",
+      "depth": "apply inverse continuous Alpha in scene coordinates to each clothing sprite while original foreground is still retained on B"
+    },
+    "moving_bouquet_t08": {
+      "path": "01_Assets/Accessories/arm_bouquet_group.png",
+      "scene_stack_top_after": [
+        "K6",
+        "K1",
+        "K2",
+        "K3",
+        "K5",
+        "K4"
+      ],
+      "rule": "Deform the unified arm, fingers and bouquet once above clothing. Use the warped continuous Alpha. Do not sample the historical fixed bouquet gate. Opaque protected B pixels are kept only where normal reveal masks verify no exposure."
     }
   }
 }

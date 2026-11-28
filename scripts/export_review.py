@@ -1,14 +1,23 @@
-"""Export exact original file bytes to a local ZIP for daily or baseline review."""
+"""Export one verified GPT delivery per task, or an explicit archival baseline."""
+import hashlib
 import json
+import shutil
+import subprocess
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile
 
-from common import REPO, cli, configuration, digest, from_ref, read, write
+from PIL import Image
+
+from common import MEDIA, REPO, cli, configuration, digest, from_ref, read, write
 from scan_assets import TASK, REG
 
 INDEXES = ("assets/ASSET_REGISTRY.json","assets/LAYER_COORDINATES.json",
            "assets/ASSET_DEPENDENCIES.json","reviews/REVIEW_INDEX.json",
-           "context/CURRENT_STATE.md","context/LAYER_RELATIONS.md","context/SYNC_STATE.json")
+           "context/CURRENT_STATE.md","context/LAYER_RELATIONS.md","context/SYNC_STATE.json",
+           "assets/ANNOTATIONS.json","context/KNOWN_ISSUES.md")
+SECTIONS = ("Review","Materials","Masks","Motion","AI","Context")
+VIDEO = {".mp4",".webm",".mov"}
 
 def choices(records,m,task,baseline,required=()):
     rows=[r for r in records if r["present"] and not r["path"].startswith("@engine/")]
@@ -76,7 +85,6 @@ def run(root,engine,m,task,out,baseline,required=()):
         archive.writestr("SHA256SUMS.txt","".join(f'{r["sha256"]}  {n}\n' for n,r in sorted(inventory.items())))
         archive.writestr("CONTENTS.json",json.dumps(inventory,ensure_ascii=False,indent=2))
     with ZipFile(temp) as check:
-        import hashlib
         for entry,info in inventory.items():
             with check.open(entry) as member:
                 if hashlib.file_digest(member,"sha256").hexdigest()!=info["sha256"]:
@@ -87,11 +95,124 @@ def run(root,engine,m,task,out,baseline,required=()):
     write(out.with_suffix(".contents.json"),{"package":out.name,"bytes":out.stat().st_size,"sha256":digest(out),
                                             "file_count":len(inventory),"files":inventory})
 
+def categorized(project_name, task):
+    p=Path(project_name)
+    parts=p.parts
+    suffix=p.suffix.lower()
+    if project_name==f"05_Review/{task}_verification.json":
+        return "verification.json"
+    if suffix in VIDEO or suffix==".gif" or "Keyframes" in parts or "Motion" in parts:
+        section="Motion"
+    elif "Masks" in parts or p.stem.lower().endswith("_alpha"):
+        section="Masks"
+    elif "Model" in parts or "AI" in parts:
+        section="AI"
+    elif project_name in {"PROJECT_STATUS.md","manifest.json"} or suffix==".json" and "Renders" not in parts:
+        section="Context"
+    elif project_name.startswith(("03_Preview/","05_Review/")) or "Renders" in parts or "Annotation" in p.stem:
+        section="Review"
+    else:
+        section="Materials"
+    if parts[:2]==("02_Workspace",task):
+        tail=parts[3:] if parts[2] in {"Masks","AI","Model","Renders","Motion","Annotations"} else parts[2:]
+    elif parts[:3]==("03_Preview","Details",task):
+        tail=parts[3:]
+    elif parts[0]=="05_Review":
+        tail=parts[1:]
+    else:
+        tail=parts
+    return section+"/"+"/".join(tail)
+
+def verify_gpt(path, inventory):
+    with ZipFile(path) as archive, TemporaryDirectory(prefix="p00_gpt_verify_") as folder:
+        dirs=[s+"/" for s in SECTIONS]
+        expected=set(dirs)|set(inventory)|{"SHA256SUMS.txt","CONTENTS.json"}
+        assert len(archive.namelist())==len(expected) and set(archive.namelist())==expected
+        assert archive.testzip() is None
+        archive.extractall(folder)
+        verify_root=Path(folder)
+        assert read(verify_root/"CONTENTS.json")==inventory
+        sums="".join(f'{r["sha256"]}  {n}\n' for n,r in sorted(inventory.items()))
+        assert (verify_root/"SHA256SUMS.txt").read_text(encoding="utf-8")==sums
+        decoder=shutil.which("ffmpeg")
+        for name,info in inventory.items():
+            f=verify_root/name
+            assert f.stat().st_size==info["bytes"] and digest(f)==info["sha256"], name
+            if f.suffix.lower() in MEDIA:
+                with Image.open(f) as im:
+                    if f.suffix.lower()==".png":
+                        assert im.format=="PNG",name
+                    im.verify()
+                with Image.open(f) as im:
+                    im.load()
+            elif f.suffix.lower() in VIDEO:
+                if not decoder:
+                    raise RuntimeError("FFmpeg is required to verify a delivery containing video")
+                subprocess.run([decoder,"-nostdin","-v","error","-xerror","-i",str(f),
+                                "-map","0:v:0","-f","null","-"],check=True)
+
+def export_gpt(root,engine,m,task,required):
+    rows=read(REG)["files"]
+    table={r["path"]:r for r in rows if r["present"] and not r["path"].startswith("@engine/")}
+    essentials={"00_Source/master_C.png","01_Assets/Base/base_no_bottle.png","PROJECT_STATUS.md",
+                "manifest.json",f"05_Review/{task}_report.md",f"05_Review/{task}_verification.json"}
+    picked=set(required)|essentials
+    picked.update(r["path"] for r in table.values() if r["phase"]==task
+                  and r["path"].startswith((f"02_Workspace/{task}/Candidates/",f"02_Workspace/{task}/Masks/",
+                     f"02_Workspace/{task}/Renders/",f"03_Preview/Details/{task}/")))
+    sources={}
+    for name in sorted(picked):
+        if name not in table:
+            raise ValueError("Required GPT delivery file must be indexed and present: "+name)
+        # Previously generated ZIPs may appear within indexed working folders.
+        if Path(name).suffix.lower() in {".zip",".7z",".rar",".tar",".gz"}:
+            raise ValueError("Archive cannot be nested in a GPT delivery: "+name)
+        p=from_ref(root,engine,name)
+        r=table[name]
+        dest=categorized(name,task)
+        if dest in sources:
+            raise ValueError("Two project files map to "+dest)
+        if digest(p)!=r["sha256"]:
+            raise ValueError("Indexed bytes changed: "+name)
+        sources[dest]=(p,{"bytes":r["file_bytes"],"sha256":r["sha256"],"source_path":name,
+                          **{field:r[field] for field in ("asset_id","version","canvas","dimensions","offset","crop","has_alpha")
+                             if field in r}})
+    for name in INDEXES:
+        p=REPO/name
+        sources["Context/Knowledge/"+name]=(p,{"bytes":p.stat().st_size,"sha256":digest(p),"source_path":name})
+    dest=root.parent/"P00_Delivery"/f"review_{task}_GPT.zip"
+    dest.parent.mkdir(exist_ok=True)
+    temp=dest.with_suffix(".zip.pending")
+    inventory={}
+    canonical={}
+    order=lambda n: (n!="verification.json",n.startswith("Review/"),n)
+    try:
+        with ZipFile(temp,"w",compression=ZIP_DEFLATED,compresslevel=3,allowZip64=False) as archive:
+            for name in SECTIONS:
+                archive.mkdir(name)
+            for name in sorted(sources,key=order):
+                source,row=sources[name]
+                h=row["sha256"]
+                if h in canonical:
+                    inventory[canonical[h]].setdefault("other_project_paths",[]).append(row["source_path"])
+                    continue
+                canonical[h]=name
+                inventory[name]=row
+                archive.write(source,name)
+            archive.writestr("SHA256SUMS.txt","".join(f'{r["sha256"]}  {n}\n' for n,r in sorted(inventory.items())))
+            archive.writestr("CONTENTS.json",json.dumps(inventory,ensure_ascii=False,indent=2))
+        verify_gpt(temp,inventory)
+        temp.replace(dest)
+    finally:
+        temp.unlink(missing_ok=True)
+    print(dest)
+    print(f"{len(inventory)} validated payload files, SHA-256 {digest(dest)}")
+
 if __name__=="__main__":
     p=cli(__doc__)
-    p.add_argument("mode",choices=["daily","baseline"])
+    p.add_argument("mode",choices=["gpt","baseline"])
     p.add_argument("--task",help="Task such as T06_3 or T06.3")
-    p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--output",type=Path,help="Explicit archival baseline destination. GPT uses the canonical path.")
     p.add_argument("--include-list",type=Path,help="JSON array of required project-relative original files")
     a=p.parse_args()
     root,engine,m=configuration(a.config)
@@ -100,4 +221,11 @@ if __name__=="__main__":
     required=read(a.include_list) if a.include_list else []
     if not isinstance(required,list) or not all(isinstance(path,str) for path in required):
         p.error("--include-list must contain a JSON array of project-relative file paths")
-    run(root,engine,m,task,a.output,a.mode=="baseline",required)
+    if a.mode=="gpt":
+        if a.output:
+            p.error("GPT delivery always uses the canonical P00_Delivery destination")
+        export_gpt(root,engine,m,task,required)
+    else:
+        if a.output is None:
+            p.error("An explicit archive path is required for an archival baseline export")
+        run(root,engine,m,task,a.output,True,required)
