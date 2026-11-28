@@ -898,6 +898,39 @@
       ],
       "stack": null
     },
+    "Hair-inner-E1-T06_4": {
+      "path": "02_Workspace/T06_4/Candidates/02_hair_inner_e1.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Hair/02_hair_nape.png",
+        "01_Assets/Accessories/02_ear_accessory.png"
+      ],
+      "stack": "远侧 → E1 → 颈后 → 耳饰 → 主发，E1 仅候选回代使用。"
+    },
+    "Hair-main-T06_4": {
+      "path": "02_Workspace/T06_4/Candidates/02_hair_main.png",
+      "dependencies": [
+        "02_Workspace/T06_3/Candidates/02_hair_main.png",
+        "00_Source/master_C.png"
+      ],
+      "stack": "远侧 → E1 → 颈后 → 耳饰 → 主发，E1 仅候选回代使用。"
+    },
+    "Base-base_animation_clean-T06_4": {
+      "path": "02_Workspace/T06_4/Candidates/base_animation_clean.png",
+      "dependencies": [
+        "02_Workspace/T06_3/Candidates/base_animation_clean.png"
+      ],
+      "stack": "远侧 → E1 → 颈后 → 耳饰 → 主发，E1 仅候选回代使用。"
+    },
+    "local-f05be231bba72d64a344": {
+      "path": "02_Workspace/T06_4/Renders/Head_Motion_Normal.gif",
+      "dependencies": [
+        "02_Workspace/T06_4/Candidates/base_animation_clean.png",
+        "02_Workspace/T06_4/Candidates/02_hair_main.png",
+        "02_Workspace/T06_4/Candidates/02_hair_inner_e1.png"
+      ],
+      "stack": null
+    },
     "Clothing-03_upper_front_cloth": {
       "path": "06_Archive/T04_history/Retired_Existing/03_upper_front_cloth.png",
       "dependencies": [],

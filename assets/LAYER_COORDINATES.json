@@ -4104,6 +4104,109 @@
       ],
       "alpha_bbox": null
     },
+    "Hair-inner-E1-T06_4": {
+      "path": "02_Workspace/T06_4/Candidates/02_hair_inner_e1.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2378,
+        632,
+        2480,
+        703
+      ]
+    },
+    "Hair-main-T06_4": {
+      "path": "02_Workspace/T06_4/Candidates/02_hair_main.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        1921,
+        101,
+        2662,
+        870
+      ]
+    },
+    "Base-base_animation_clean-T06_4": {
+      "path": "02_Workspace/T06_4/Candidates/base_animation_clean.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "local-f05be231bba72d64a344": {
+      "path": "02_Workspace/T06_4/Renders/Head_Motion_Normal.gif",
+      "dimensions": [
+        507,
+        585
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        2240,
+        200
+      ],
+      "crop": [
+        2240,
+        200,
+        2747,
+        785
+      ],
+      "alpha_bbox": null
+    },
     "Clothing-03_upper_front_cloth": {
       "path": "06_Archive/T04_history/Retired_Existing/03_upper_front_cloth.png",
       "dimensions": [

@@ -1,5 +1,5 @@
 {
-  "project_stage": "T06_3",
+  "project_stage": "T06_4",
   "items": [
     {
       "path": "05_Review/browser_verification.json",
@@ -78,6 +78,12 @@
       "sha256": "70da73b7919391b3602e10c7260eb62515f1fe2820c9488201dc443dc9cf04e9",
       "file_bytes": 8648901,
       "updated_utc": "2026-11-28T08:20:20.010066+00:00"
+    },
+    {
+      "path": "05_Review/review_T06_4_GPT.zip",
+      "sha256": "5e4b8a2d3698ae187b2c88cf4c206c965f0fa32030572fb1808ac0486634d650",
+      "file_bytes": 6034492,
+      "updated_utc": "2026-11-28T09:42:10.737864+00:00"
     },
     {
       "path": "05_Review/T00_T01_report.md",
@@ -264,6 +270,24 @@
       "sha256": "52fe21705e83021cd54db7c0b9e446ea819707a76102e1c26fb108a657b47897",
       "file_bytes": 9056,
       "updated_utc": "2026-11-28T08:20:19.627691+00:00"
+    },
+    {
+      "path": "05_Review/T06_4_package_verification.json",
+      "sha256": "80f944bb143c7190278f7593779f6732d7f592b923f537fbae97071a7d1d18e1",
+      "file_bytes": 667,
+      "updated_utc": "2026-11-28T09:42:10.914134+00:00"
+    },
+    {
+      "path": "05_Review/T06_4_report.md",
+      "sha256": "db5f35054c6d127ec37ad9e6366ee20892967daca44c1676703fdf6b2aab211b",
+      "file_bytes": 5735,
+      "updated_utc": "2026-11-28T09:42:02.940767+00:00"
+    },
+    {
+      "path": "05_Review/T06_4_verification.json",
+      "sha256": "7eae97d0d3b8ca83d37098ee421fd8e7ede0a84e73f73f871aff391802a43c7b",
+      "file_bytes": 11060,
+      "updated_utc": "2026-11-28T09:42:10.383900+00:00"
     },
     {
       "path": "05_Review/T06_browser_verification.json",

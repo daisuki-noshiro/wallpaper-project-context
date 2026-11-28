@@ -417,5 +417,64 @@
       1919,
       186
     ]
+  },
+  "02_Workspace/T06_4/Candidates/base_animation_clean.png": {
+    "status": "candidate",
+    "basis": "T06.4 专项反馈，等待共同审核",
+    "dependencies": [
+      "02_Workspace/T06_3/Candidates/base_animation_clean.png"
+    ],
+    "reviews": [
+      "05_Review/T06_4_report.md"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_4/08_Static_Recomposition.png"
+    ]
+  },
+  "02_Workspace/T06_4/Candidates/02_hair_main.png": {
+    "status": "candidate",
+    "basis": "T06.4 专项反馈，等待共同审核",
+    "dependencies": [
+      "02_Workspace/T06_3/Candidates/02_hair_main.png",
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T06_4_report.md"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_4/04_Cheek_F5.png"
+    ]
+  },
+  "02_Workspace/T06_4/Candidates/02_hair_inner_e1.png": {
+    "status": "candidate",
+    "basis": "T06.4 专项反馈，等待共同审核",
+    "dependencies": [
+      "00_Source/master_C.png",
+      "01_Assets/Hair/02_hair_nape.png",
+      "01_Assets/Accessories/02_ear_accessory.png"
+    ],
+    "reviews": [
+      "05_Review/T06_4_report.md"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_4/05_E1_Coverage_Proof.png"
+    ]
+  },
+  "02_Workspace/T06_4/Renders/Head_Motion_Normal.gif": {
+    "status": "temporary",
+    "basis": "T06.4 轻摆试片",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      2240,
+      200
+    ],
+    "dependencies": [
+      "02_Workspace/T06_4/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_4/Candidates/02_hair_main.png",
+      "02_Workspace/T06_4/Candidates/02_hair_inner_e1.png"
+    ]
   }
 }

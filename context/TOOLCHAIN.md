@@ -12,4 +12,6 @@ P00 已本地加载 Python 3.13.5、Pillow 12.1.0、OpenCV 5.1.0、NumPy 2.4.1�
 
 这些金额是历史实扣。调用前从当前接口查询参数、分辨率、价格和蒙版定义。既有调用和 schema 位置为本地 `02_Workspace/<任务>/Model`，保留原始记录在本地。
 
+T06.4 重新核对 WaveSpeed schema。FLUX 的 `size` 为 `宽*高`，官方页面给出的轴范围为 256–1536，白编辑、黑保护。1536×1024 上下文以 2× 处理小范围额头残影。上部有可采用结果，含新灰蓝斑点的下部被淘汰。SAM3 在 520×365 的 E1 图中取得有用的发束轮廓，但误收耳饰少量边缘。F5 返回漏下束末梢且夹选皮肤，需按 C 重新限定。三次实扣分别为 $0.005、$0.005、$0.035。
+
 本地入口包括 `07_Tools/rebuild_preview.py`、`07_Tools/t063_head.py`、`07_Tools/t063_review.py`、`07_Tools/t063_publish.py`、`Tools/compile_foam.py`、`Tools/verify_compiled_foam.py`、`Tools/compile_static_texture.py`、`Tools/render_shore_preview.py`。
