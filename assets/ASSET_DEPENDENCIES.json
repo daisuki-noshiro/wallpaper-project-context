@@ -1144,6 +1144,229 @@
       ],
       "stack": null
     },
+    "Base-animation-T07": {
+      "path": "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "dependencies": [
+        "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+        "02_Workspace/T07/Candidates/Patches/ear_root_fixed.png",
+        "02_Workspace/T07/Candidates/Patches/clothing_backing.png"
+      ],
+      "stack": "T06.5 B → H1 固定承接 → 服装承接 → 实际移动独立素材"
+    },
+    "Base-clothing-T07": {
+      "path": "02_Workspace/T07/Candidates/Patches/clothing_backing.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_upper_front_cloth.png",
+        "01_Assets/Clothing/03_waist_ribbon.png",
+        "01_Assets/Clothing/05_ribbon_loop_main.png",
+        "01_Assets/Clothing/04_ribbon_long_main.png",
+        "01_Assets/Clothing/05_ribbon_sub_01.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "02_Workspace/T06/Candidates/Patches/ribbons_local_backing.png",
+        "02_Workspace/T06/Candidates/Patches/skirt_under_visible_grip.png"
+      ],
+      "stack": "T06.5 B → H1 固定承接 → 服装承接 → 实际移动独立素材"
+    },
+    "Base-ear-root-T07": {
+      "path": "02_Workspace/T07/Candidates/Patches/ear_root_fixed.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+        "02_Workspace/T07/Head/ear_root_paths.json",
+        "02_Workspace/T07/Masks/H1_Actual_5K.png"
+      ],
+      "stack": "T06.5 B → H1 固定承接 → 服装承接 → 实际移动独立素材"
+    },
+    "local-f40dee63032b6e409f76": {
+      "path": "02_Workspace/T07/Clothing/Model/K1_Raw.png",
+      "dependencies": [
+        "02_Workspace/T07/Inputs/K1/B.png",
+        "02_Workspace/T07/Inputs/K1/WhiteEdits.png"
+      ],
+      "stack": null
+    },
+    "local-7a74c27eb51011bf3ce5": {
+      "path": "02_Workspace/T07/Clothing/Model/K6_Raw.png",
+      "dependencies": [
+        "02_Workspace/T07/Inputs/K6/B.png",
+        "02_Workspace/T07/Inputs/K6/WhiteEdits.png"
+      ],
+      "stack": null
+    },
+    "local-a4a8c85d12ec977764a0": {
+      "path": "02_Workspace/T07/Clothing/Model/K6_Right_Raw.jpg",
+      "dependencies": [
+        "02_Workspace/T07/Inputs/K6_Right/B.png",
+        "02_Workspace/T07/Inputs/K6_Right/WhiteEdits.png"
+      ],
+      "stack": null
+    },
+    "local-2c43c1ca57fed16ec815": {
+      "path": "02_Workspace/T07/Clothing/Model/K6_Sea_Raw.jpg",
+      "dependencies": [
+        "02_Workspace/T07/Inputs/K6_Sea/B.png",
+        "02_Workspace/T07/Inputs/K6_Sea/WhiteEdits.png"
+      ],
+      "stack": null
+    },
+    "local-86df80d4a2a72e939d73": {
+      "path": "02_Workspace/T07/Clothing/Model/Ties_Raw.jpg",
+      "dependencies": [
+        "02_Workspace/T07/Inputs/Ties/B.png",
+        "02_Workspace/T07/Inputs/Ties/WhiteEdits.png"
+      ],
+      "stack": null
+    },
+    "local-079d9f4003102f6a880e": {
+      "path": "02_Workspace/T07/Clothing/Model/Ties_Refine_Raw.jpg",
+      "dependencies": [
+        "02_Workspace/T07/Inputs/Ties_Refine/B.png",
+        "02_Workspace/T07/Inputs/Ties_Refine/WhiteEdits.png"
+      ],
+      "stack": null
+    },
+    "local-08c0ade77a4f350f6c01": {
+      "path": "02_Workspace/T07/Head/ear_root_paths.json",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "02_Workspace/T06_5/Candidates/base_animation_clean.png"
+      ],
+      "stack": null
+    },
+    "local-0507289517a3dff6e272": {
+      "path": "02_Workspace/T07/Inputs/Annotations/coordinates.json",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Base/base_no_bottle.png",
+        "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+        "01_Assets/Clothing/03_upper_front_cloth.png",
+        "01_Assets/Clothing/03_waist_ribbon.png",
+        "01_Assets/Clothing/05_ribbon_loop_main.png",
+        "01_Assets/Clothing/04_ribbon_long_main.png",
+        "01_Assets/Clothing/05_ribbon_sub_01.png",
+        "01_Assets/Clothing/03_skirt_main.png"
+      ],
+      "stack": null
+    },
+    "local-e82744bfd743e311da44": {
+      "path": "02_Workspace/T07/Masks/Clothing_Arm_Occlusion_5K.png",
+      "dependencies": [
+        "01_Assets/Accessories/arm_bouquet_group.png",
+        "01_Assets/Accessories/bouquet_hand_visible.png"
+      ],
+      "stack": null
+    },
+    "local-e36c1e6426a3e89f78e9": {
+      "path": "02_Workspace/T07/Masks/Eye_Pixels_5K.png",
+      "dependencies": [
+        "02_Workspace/T06_5/Masks/Eye_Pixels_5K.png"
+      ],
+      "stack": null
+    },
+    "local-a2b5a42bde42edc210be": {
+      "path": "02_Workspace/T07/Masks/Far_Wrist_Gate_5K.png",
+      "dependencies": [
+        "07_Tools/t064_review.py"
+      ],
+      "stack": null
+    },
+    "local-9c6e8da4e327a9f0b2aa": {
+      "path": "02_Workspace/T07/Masks/Fixed_Features_5K.png",
+      "dependencies": [
+        "02_Workspace/T06_5/Masks/Fixed_Features_5K.png"
+      ],
+      "stack": null
+    },
+    "local-487000bb20b188fac130": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Cross.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-78b2051bcec59bd59449": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Minus.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-3d6cf4e102fbd07a37ef": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Plus.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-3506ae70378a34d2d3ed": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Cross.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-4dc3312c00fdce161955": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Minus.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-94d38e37eda8d1543511": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Plus.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-2818245f30d2d4522b63": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Head_Minus.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-72165f62e1518135d9b3": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Head_Plus.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-203add31b5e8b05003f9": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Head_Rest.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "stack": null
+    },
+    "local-5f94e0d342a941d43817": {
+      "path": "02_Workspace/T07/Renders/Static_T07_Combined_5K.png",
+      "dependencies": [
+        "02_Workspace/T07/Candidates/base_animation_clean.png",
+        "02_Workspace/T06_5/Candidates/02_hair_main.png",
+        "01_Assets/Clothing/03_upper_front_cloth.png",
+        "01_Assets/Clothing/03_waist_ribbon.png",
+        "01_Assets/Clothing/05_ribbon_loop_main.png",
+        "01_Assets/Clothing/04_ribbon_long_main.png",
+        "01_Assets/Clothing/05_ribbon_sub_01.png",
+        "01_Assets/Clothing/03_skirt_main.png",
+        "02_Workspace/T07/Layer_Rules.json"
+      ],
+      "stack": null
+    },
     "Clothing-03_upper_front_cloth": {
       "path": "06_Archive/T04_history/Retired_Existing/03_upper_front_cloth.png",
       "dependencies": [],
@@ -1325,6 +1548,70 @@
       "dependencies": [],
       "stack": null,
       "compatibility_for": "Environment-water_ripple_mask"
+    }
+  },
+  "fixed_occlusion": {
+    "canvas": [
+      5120,
+      2884
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "head_order_back_to_front": [
+      "Far",
+      "Inner",
+      "Nape",
+      "Ear",
+      "Main"
+    ],
+    "gates": [
+      {
+        "path": "02_Workspace/T07/Masks/Eye_Pixels_5K.png",
+        "operation": "zero sprite alpha where mask > 0",
+        "applies_to": [
+          "Far",
+          "Inner",
+          "Nape",
+          "Ear",
+          "Main"
+        ]
+      },
+      {
+        "path": "02_Workspace/T07/Masks/Fixed_Features_5K.png",
+        "operation": "zero sprite alpha where mask > 0",
+        "applies_to": [
+          "Far",
+          "Inner",
+          "Nape",
+          "Ear",
+          "Main"
+        ]
+      },
+      {
+        "path": "02_Workspace/T07/Masks/Far_Wrist_Gate_5K.png",
+        "operation": "zero sprite alpha where mask > 0",
+        "applies_to": [
+          "Far"
+        ]
+      }
+    ],
+    "sampling": "sample gates in absolute original scene coordinates after sprite deformation; never transform with sprite",
+    "ear_root_fixed": {
+      "path": "02_Workspace/T07/Candidates/Patches/ear_root_fixed.png",
+      "depth": "compose onto B under all five gated sprites, or use already baked T07 B exactly once"
+    },
+    "eyes": "B currently provides the visible fixed eyes. Future blink replaces that eye source; do not double composite.",
+    "optional_clothing_guard": {
+      "path": "02_Workspace/T07/Masks/Clothing_Arm_Occlusion_5K.png",
+      "depth": "apply inverse continuous Alpha in scene coordinates to each clothing sprite while original foreground is still retained on B"
+    },
+    "T06_5_reproduction": {
+      "unmasked_difference": 1126,
+      "eyes": 377,
+      "other_fixed": 749,
+      "gated_difference": 0
     }
   }
 }

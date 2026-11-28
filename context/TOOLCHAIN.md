@@ -17,3 +17,10 @@ T06.4 重新核对 WaveSpeed schema。FLUX 的 `size` 为 `宽*高`，官方页�
 本地入口包括 `07_Tools/rebuild_preview.py`、`07_Tools/t063_head.py`、`07_Tools/t063_review.py`、`07_Tools/t063_publish.py`、`Tools/compile_foam.py`、`Tools/verify_compiled_foam.py`、`Tools/compile_static_texture.py`、`Tools/render_shore_preview.py`。
 
 T06.5 使用四次单目标 SAM3、四次 FLUX 和一次 Nano Banana 2.1，实扣 0.2194 美元。上、下贴脸束分别分割，SAM 轮廓只帮助确定归属。按真实定根变形的反投影限制 D3 隐边，第二次 FLUX 使用初版反相露底定位，筛选出连续暗色。Nano 2K 1:1 多参考用于 D1，尽管保持裁切，耗费 0.0594 美元且重画过多，未采用。记录含输入和逐笔账单。审查原尺寸图片后再筛选回贴。
+
+## T07 验证记录
+
+- 固定耳根无需重新生成。用原画人工校正的三段三次 Bézier 描述耳缘，用静止覆盖与旧墨迹遮罩确定回贴。首先清旧轮廓，再恢复 C 实际可见的静止像素。隐藏窄缘据原画相邻承接。
+- Nano Banana 2.1 Edit 的 2K 多图图片在锁定区配准后可给 K1 胸片下布面、K6 左下水纹提供参考。报价 0.054 美元，实扣 0.0612 美元每次。
+- FLUX Fill Dev 的 `mask_image` 为白编辑黑保护。本轮蒙版修正了腰根重复描线。返回图像为 JPEG，有请求尺寸被取整情况，按 5K 原请求裁切范围重新配准，并记录原返回尺寸。大蒙版要求同时理解腿、裙和水时出现假手，改为仅海面后可在受限范围得到少量可用海面。单次实扣 0.035 美元。
+- T07 两次 Nano 加四次 FLUX 实扣共 0.2624 美元。所有调用的本地素材、原始结果、实际参数、账单与采用区域随原始素材包交付。

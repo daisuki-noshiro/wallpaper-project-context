@@ -1,5 +1,5 @@
 {
-  "project_stage": "T06_5",
+  "project_stage": "T07",
   "items": [
     {
       "path": "05_Review/browser_verification.json",
@@ -90,6 +90,12 @@
       "sha256": "4c22268774713d029c9e2cd6073666f64411787acca8cbc6c9983bc1dd2ec5da",
       "file_bytes": 7451610,
       "updated_utc": "2026-11-28T10:39:17.517852+00:00"
+    },
+    {
+      "path": "05_Review/review_T07_GPT.zip",
+      "sha256": "b14c7d36c41397e1b1a523a8192a090daa6b22ec18322cea8e4d1b4e5b257e5c",
+      "file_bytes": 13925223,
+      "updated_utc": "2026-11-28T13:20:37.718597+00:00"
     },
     {
       "path": "05_Review/T00_T01_report.md",
@@ -336,6 +342,18 @@
       "sha256": "a1e4f370430af5335158b6c613f9763df027a808a40f78eb9001f2ccf1c6e28f",
       "file_bytes": 542,
       "updated_utc": "2026-11-28T03:47:50.305525+00:00"
+    },
+    {
+      "path": "05_Review/T07_report.md",
+      "sha256": "d8b50f7c8dda6e2674a1f67c91dc5edb3d23c5e64e484c5bd6a1ad1db7b88931",
+      "file_bytes": 5618,
+      "updated_utc": "2026-11-28T11:18:49.117488+00:00"
+    },
+    {
+      "path": "05_Review/T07_verification.json",
+      "sha256": "a12d4180043a8a1b7760a46f48a2582237d2b37cad54d259198d4ec012f6336d",
+      "file_bytes": 15539,
+      "updated_utc": "2026-11-28T13:20:37.152208+00:00"
     },
     {
       "path": "05_Review/verification.json",

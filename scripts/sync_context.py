@@ -85,7 +85,10 @@ def emit(root,engine,m):
                  if r["path"].startswith("05_Review/") and r["path"].count("/")==1]
     write(REG,snapshot)
     write(REPO/"assets/LAYER_COORDINATES.json",{"origin":"top-left; right/bottom excluded", "items":coords})
-    write(REPO/"assets/ASSET_DEPENDENCIES.json",{"back_to_front":m["occlusion_back_to_front"],"items":dep})
+    dependencies = {"back_to_front": m["occlusion_back_to_front"], "items": dep}
+    if m.get("fixed_occlusion"):
+        dependencies["fixed_occlusion"] = m["fixed_occlusion"]
+    write(REPO/"assets/ASSET_DEPENDENCIES.json", dependencies)
     write(REPO/"reviews/REVIEW_INDEX.json",{"project_stage":m["stage"],"items":all_reviews})
     dirs={}
     for path in rows:

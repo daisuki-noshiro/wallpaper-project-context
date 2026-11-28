@@ -4769,6 +4769,445 @@
         900
       ]
     },
+    "Base-animation-T07": {
+      "path": "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "Base-clothing-T07": {
+      "path": "02_Workspace/T07/Candidates/Patches/clothing_backing.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2665,
+        646,
+        4161,
+        2596
+      ]
+    },
+    "Base-ear-root-T07": {
+      "path": "02_Workspace/T07/Candidates/Patches/ear_root_fixed.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2327,
+        594,
+        2442,
+        663
+      ]
+    },
+    "local-e82744bfd743e311da44": {
+      "path": "02_Workspace/T07/Masks/Clothing_Arm_Occlusion_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-e36c1e6426a3e89f78e9": {
+      "path": "02_Workspace/T07/Masks/Eye_Pixels_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-a2b5a42bde42edc210be": {
+      "path": "02_Workspace/T07/Masks/Far_Wrist_Gate_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-9c6e8da4e327a9f0b2aa": {
+      "path": "02_Workspace/T07/Masks/Fixed_Features_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    },
+    "local-487000bb20b188fac130": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Cross.png",
+      "dimensions": [
+        1690,
+        2104
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        2580,
+        536
+      ],
+      "crop": [
+        2580,
+        536,
+        4270,
+        2640
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1690,
+        2104
+      ]
+    },
+    "local-78b2051bcec59bd59449": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Minus.png",
+      "dimensions": [
+        1690,
+        2104
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        2580,
+        536
+      ],
+      "crop": [
+        2580,
+        536,
+        4270,
+        2640
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1690,
+        2104
+      ]
+    },
+    "local-3d6cf4e102fbd07a37ef": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Plus.png",
+      "dimensions": [
+        1690,
+        2104
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        2580,
+        536
+      ],
+      "crop": [
+        2580,
+        536,
+        4270,
+        2640
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1690,
+        2104
+      ]
+    },
+    "local-3506ae70378a34d2d3ed": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Cross.png",
+      "dimensions": [
+        1690,
+        2104
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        2580,
+        536
+      ],
+      "crop": [
+        2580,
+        536,
+        4270,
+        2640
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1690,
+        2104
+      ]
+    },
+    "local-4dc3312c00fdce161955": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Minus.png",
+      "dimensions": [
+        1690,
+        2104
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        2580,
+        536
+      ],
+      "crop": [
+        2580,
+        536,
+        4270,
+        2640
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1690,
+        2104
+      ]
+    },
+    "local-94d38e37eda8d1543511": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Plus.png",
+      "dimensions": [
+        1690,
+        2104
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        2580,
+        536
+      ],
+      "crop": [
+        2580,
+        536,
+        4270,
+        2640
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1690,
+        2104
+      ]
+    },
+    "local-2818245f30d2d4522b63": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Head_Minus.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-72165f62e1518135d9b3": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Head_Plus.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-203add31b5e8b05003f9": {
+      "path": "02_Workspace/T07/Renders/Keyframes/Head_Rest.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-5f94e0d342a941d43817": {
+      "path": "02_Workspace/T07/Renders/Static_T07_Combined_5K.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
     "Clothing-03_upper_front_cloth": {
       "path": "06_Archive/T04_history/Retired_Existing/03_upper_front_cloth.png",
       "dimensions": [

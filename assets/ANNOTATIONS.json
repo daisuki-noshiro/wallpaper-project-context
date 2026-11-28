@@ -847,5 +847,481 @@
       "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
       "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
     ]
+  },
+  "02_Workspace/T07/Masks/Eye_Pixels_5K.png": {
+    "status": "adopted",
+    "basis": "Scene-locked head gate; see Layer_Rules.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Masks/Eye_Pixels_5K.png"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T07/Masks/Fixed_Features_5K.png": {
+    "status": "adopted",
+    "basis": "Scene-locked head gate; see Layer_Rules.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Masks/Fixed_Features_5K.png"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T07/Masks/Far_Wrist_Gate_5K.png": {
+    "status": "adopted",
+    "basis": "Scene-locked head gate; see Layer_Rules.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "07_Tools/t064_review.py"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T07/Masks/Clothing_Arm_Occlusion_5K.png": {
+    "status": "candidate",
+    "basis": "Scene-locked continuous alpha for retained bouquet.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "01_Assets/Accessories/arm_bouquet_group.png",
+      "01_Assets/Accessories/bouquet_hand_visible.png"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T07/Candidates/Patches/ear_root_fixed.png": {
+    "status": "candidate",
+    "basis": "Original stationary ear contour and local backing.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "00_Source/master_C.png",
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T07/Head/ear_root_paths.json",
+      "02_Workspace/T07/Masks/H1_Actual_5K.png"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T07/Candidates/Patches/clothing_backing.png": {
+    "status": "candidate",
+    "basis": "K1–K5 backing and partial K6 sea restoration.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "00_Source/master_C.png",
+      "01_Assets/Base/base_no_bottle.png",
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_upper_front_cloth.png",
+      "01_Assets/Clothing/03_waist_ribbon.png",
+      "01_Assets/Clothing/05_ribbon_loop_main.png",
+      "01_Assets/Clothing/04_ribbon_long_main.png",
+      "01_Assets/Clothing/05_ribbon_sub_01.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "02_Workspace/T06/Candidates/Patches/ribbons_local_backing.png",
+      "02_Workspace/T06/Candidates/Patches/skirt_under_visible_grip.png"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T07/Candidates/base_animation_clean.png": {
+    "status": "candidate",
+    "basis": "Verified disjoint edit composition; K6 is partial.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T07/Candidates/Patches/ear_root_fixed.png",
+      "02_Workspace/T07/Candidates/Patches/clothing_backing.png"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T07/Inputs/Annotations/coordinates.json": {
+    "status": "historical",
+    "basis": "User-provided H1 and K1 to K6 coordinates.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "00_Source/master_C.png",
+      "01_Assets/Base/base_no_bottle.png",
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "01_Assets/Clothing/03_upper_front_cloth.png",
+      "01_Assets/Clothing/03_waist_ribbon.png",
+      "01_Assets/Clothing/05_ribbon_loop_main.png",
+      "01_Assets/Clothing/04_ribbon_long_main.png",
+      "01_Assets/Clothing/05_ribbon_sub_01.png",
+      "01_Assets/Clothing/03_skirt_main.png"
+    ]
+  },
+  "02_Workspace/T07/Head/ear_root_paths.json": {
+    "status": "historical",
+    "basis": "Manual cubic Bézier traces of target and prior ear roots.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "00_Source/master_C.png",
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png"
+    ],
+    "crop": [
+      2327,
+      594,
+      2442,
+      665
+    ]
+  },
+  "02_Workspace/T07/Renders/Static_T07_Combined_5K.png": {
+    "status": "historical",
+    "basis": "True native static review composite.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "01_Assets/Clothing/03_upper_front_cloth.png",
+      "01_Assets/Clothing/03_waist_ribbon.png",
+      "01_Assets/Clothing/05_ribbon_loop_main.png",
+      "01_Assets/Clothing/04_ribbon_long_main.png",
+      "01_Assets/Clothing/05_ribbon_sub_01.png",
+      "01_Assets/Clothing/03_skirt_main.png",
+      "02_Workspace/T07/Layer_Rules.json"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "02_Workspace/T07/Clothing/Model/K1_Raw.png": {
+    "status": "historical",
+    "basis": "Original WaveSpeed trial; adoption is limited to verified local masks.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Inputs/K1/B.png",
+      "02_Workspace/T07/Inputs/K1/WhiteEdits.png"
+    ],
+    "crop": [
+      2576,
+      544,
+      3536,
+      1504
+    ]
+  },
+  "02_Workspace/T07/Clothing/Model/K6_Raw.png": {
+    "status": "historical",
+    "basis": "Original WaveSpeed trial; adoption is limited to verified local masks.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Inputs/K6/B.png",
+      "02_Workspace/T07/Inputs/K6/WhiteEdits.png"
+    ],
+    "crop": [
+      2580,
+      1120,
+      4220,
+      2760
+    ]
+  },
+  "02_Workspace/T07/Clothing/Model/K6_Right_Raw.jpg": {
+    "status": "retired",
+    "basis": "Original WaveSpeed trial; adoption is limited to verified local masks.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Inputs/K6_Right/B.png",
+      "02_Workspace/T07/Inputs/K6_Right/WhiteEdits.png"
+    ],
+    "crop": [
+      3224,
+      1224,
+      4280,
+      2136
+    ]
+  },
+  "02_Workspace/T07/Clothing/Model/K6_Sea_Raw.jpg": {
+    "status": "historical",
+    "basis": "Original WaveSpeed trial; adoption is limited to verified local masks.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Inputs/K6_Sea/B.png",
+      "02_Workspace/T07/Inputs/K6_Sea/WhiteEdits.png"
+    ],
+    "crop": [
+      3616,
+      1376,
+      4496,
+      2192
+    ]
+  },
+  "02_Workspace/T07/Clothing/Model/Ties_Raw.jpg": {
+    "status": "retired",
+    "basis": "Original WaveSpeed trial; adoption is limited to verified local masks.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Inputs/Ties/B.png",
+      "02_Workspace/T07/Inputs/Ties/WhiteEdits.png"
+    ],
+    "crop": [
+      3152,
+      1088,
+      4048,
+      1792
+    ]
+  },
+  "02_Workspace/T07/Clothing/Model/Ties_Refine_Raw.jpg": {
+    "status": "historical",
+    "basis": "Original WaveSpeed trial; adoption is limited to verified local masks.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Inputs/Ties_Refine/B.png",
+      "02_Workspace/T07/Inputs/Ties_Refine/WhiteEdits.png"
+    ],
+    "crop": [
+      3064,
+      1064,
+      3832,
+      1784
+    ]
+  },
+  "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Cross.png": {
+    "status": "historical",
+    "basis": "Lossless motion test keyframe in project coordinates.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "02_Workspace/T07/Layer_Rules.json"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      2580,
+      536
+    ]
+  },
+  "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Minus.png": {
+    "status": "historical",
+    "basis": "Lossless motion test keyframe in project coordinates.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "02_Workspace/T07/Layer_Rules.json"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      2580,
+      536
+    ]
+  },
+  "02_Workspace/T07/Renders/Keyframes/Clothing_Normal_Plus.png": {
+    "status": "historical",
+    "basis": "Lossless motion test keyframe in project coordinates.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "02_Workspace/T07/Layer_Rules.json"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      2580,
+      536
+    ]
+  },
+  "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Cross.png": {
+    "status": "historical",
+    "basis": "Lossless motion test keyframe in project coordinates.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "02_Workspace/T07/Layer_Rules.json"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      2580,
+      536
+    ]
+  },
+  "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Minus.png": {
+    "status": "historical",
+    "basis": "Lossless motion test keyframe in project coordinates.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "02_Workspace/T07/Layer_Rules.json"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      2580,
+      536
+    ]
+  },
+  "02_Workspace/T07/Renders/Keyframes/Clothing_Pressure_Plus.png": {
+    "status": "historical",
+    "basis": "Lossless motion test keyframe in project coordinates.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "02_Workspace/T07/Layer_Rules.json"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      2580,
+      536
+    ]
+  },
+  "02_Workspace/T07/Renders/Keyframes/Head_Minus.png": {
+    "status": "historical",
+    "basis": "Lossless motion test keyframe in project coordinates.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "02_Workspace/T07/Layer_Rules.json"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ]
+  },
+  "02_Workspace/T07/Renders/Keyframes/Head_Plus.png": {
+    "status": "historical",
+    "basis": "Lossless motion test keyframe in project coordinates.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "02_Workspace/T07/Layer_Rules.json"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ]
+  },
+  "02_Workspace/T07/Renders/Keyframes/Head_Rest.png": {
+    "status": "historical",
+    "basis": "Lossless motion test keyframe in project coordinates.",
+    "reviews": [
+      "05_Review/T07_report.md"
+    ],
+    "dependencies": [
+      "02_Workspace/T07/Candidates/base_animation_clean.png",
+      "02_Workspace/T07/Layer_Rules.json"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ]
   }
 }
