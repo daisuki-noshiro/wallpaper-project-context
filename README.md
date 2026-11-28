@@ -25,4 +25,6 @@ python -B scripts/sync_context.py --publish
 
 `--publish` 只更新生成文件，要求干净工作树并仅接受快进。提交后以普通 push 发布，远端已发生并行变更时由 Git 拒绝推送。人工审阅已暂存内容通过后，也可以用常规 Git 提交。公开仓库只提交索引、去敏说明、脚本和测试夹具。日常 ZIP 和基准 ZIP 保留原文件字节，包外附带摘要和逐成员校验清单。完整包可能需要用户分次传递，按实际读取能力决定。
 
+日常导出可以追加 `--include-list`，参数文件包含必须入包的原始工程相对路径 JSON 数组。用于收录上轮真实候选、当前实际蒙版与原尺寸帧，清单未收录或实际文件缺失时中止。
+
 读取测试从 [纯文本](tests/README.txt) 和 [RGBA 测试图](tests/rgba_probe.png) 开始，按 [参考数据](tests/rgba_probe.json) 对照。ChatGPT 端的 PNG 解码由 ChatGPT 实测。

@@ -10,7 +10,7 @@ INDEXES = ("assets/ASSET_REGISTRY.json","assets/LAYER_COORDINATES.json",
            "assets/ASSET_DEPENDENCIES.json","reviews/REVIEW_INDEX.json",
            "context/CURRENT_STATE.md","context/LAYER_RELATIONS.md","context/SYNC_STATE.json")
 
-def choices(records,m,task,baseline):
+def choices(records,m,task,baseline,required=()):
     rows=[r for r in records if r["present"] and not r["path"].startswith("@engine/")]
     if baseline:
         picked={r["path"] for r in rows if r["path"].startswith(("00_Source/","01_Assets/"))
@@ -34,6 +34,10 @@ def choices(records,m,task,baseline):
     if not baseline and not picked:
         raise ValueError("No files found for this task")
     table={r["path"]:r for r in rows}
+    for name in required:
+        if name not in table or Path(name).suffix.lower()==".zip":
+            raise ValueError("Required original must be indexed, present and a non-ZIP project file: "+name)
+        picked.add(name)
     if baseline:
         todo=list(picked)
         while todo:
@@ -43,9 +47,9 @@ def choices(records,m,task,baseline):
                     todo.append(dep)
     return {name:table[name] for name in sorted(picked)}
 
-def run(root,engine,m,task,out,baseline):
+def run(root,engine,m,task,out,baseline,required=()):
     registry=read(REG)
-    members=choices(registry["files"],m,task,baseline)
+    members=choices(registry["files"],m,task,baseline,required)
     if out.resolve().is_relative_to(REPO) or out.resolve().is_relative_to(root):
         raise ValueError("Choose a separate local delivery folder outside the knowledge base and art project")
     if out.suffix.lower()!=".zip": raise ValueError("Expected a .zip destination")
@@ -58,7 +62,10 @@ def run(root,engine,m,task,out,baseline):
             f=from_ref(root,engine,name)
             if digest(f)!=record["sha256"]: raise ValueError("Asset changed since snapshot: "+name)
             key="project/"+name
-            inventory[key]={"bytes":record["file_bytes"],"sha256":record["sha256"]}
+            inventory[key]={"bytes":record["file_bytes"],"sha256":record["sha256"],
+                "asset_id":record["asset_id"],"version":record["version"],"path":name,
+                **{field:record[field] for field in ("canvas","dimensions","offset","crop","has_alpha")
+                   if field in record}}
             archive.write(f,key)
         for name in INDEXES:
             f=REPO/name
@@ -85,8 +92,12 @@ if __name__=="__main__":
     p.add_argument("mode",choices=["daily","baseline"])
     p.add_argument("--task",help="Task such as T06_3 or T06.3")
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--include-list",type=Path,help="JSON array of required project-relative original files")
     a=p.parse_args()
     root,engine,m=configuration(a.config)
     task=(a.task or m["stage"]).replace(".","_")
     if not TASK.fullmatch(task): p.error("invalid task number")
-    run(root,engine,m,task,a.output,a.mode=="baseline")
+    required=read(a.include_list) if a.include_list else []
+    if not isinstance(required,list) or not all(isinstance(path,str) for path in required):
+        p.error("--include-list must contain a JSON array of project-relative file paths")
+    run(root,engine,m,task,a.output,a.mode=="baseline",required)

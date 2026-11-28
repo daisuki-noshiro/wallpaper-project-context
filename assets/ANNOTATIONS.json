@@ -476,5 +476,376 @@
       "02_Workspace/T06_4/Candidates/02_hair_main.png",
       "02_Workspace/T06_4/Candidates/02_hair_inner_e1.png"
     ]
+  },
+  "02_Workspace/T06_5/Candidates/base_animation_clean.png": {
+    "status": "candidate",
+    "basis": "本轮冻结前候选，待共同审核",
+    "dependencies": [
+      "02_Workspace/T06_4/Candidates/base_animation_clean.png"
+    ],
+    "reviews": [
+      "05_Review/T06_5_report.md"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_5/07_Static_Recomposition.png"
+    ]
+  },
+  "02_Workspace/T06_5/Candidates/02_hair_main.png": {
+    "status": "candidate",
+    "basis": "本轮冻结前候选，待共同审核",
+    "dependencies": [
+      "02_Workspace/T06_4/Candidates/02_hair_main.png",
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T06_5_report.md"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_5/04_Cheek_C1_C3.png"
+    ]
+  },
+  "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png": {
+    "status": "candidate",
+    "basis": "本轮冻结前候选，待共同审核",
+    "dependencies": [
+      "02_Workspace/T06_4/Candidates/02_hair_inner_e1.png"
+    ],
+    "reviews": [
+      "05_Review/T06_5_report.md"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_5/05_Ear_D1_D4.png"
+    ]
+  },
+  "02_Workspace/T06_5/Candidates/02_ear_accessory.png": {
+    "status": "candidate",
+    "basis": "本轮冻结前候选，待共同审核",
+    "dependencies": [
+      "01_Assets/Accessories/02_ear_accessory.png",
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T06_5_report.md"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_5/05_Ear_D1_D4.png"
+    ]
+  },
+  "02_Workspace/T06_5/Candidates/Patches/head_backing.png": {
+    "status": "candidate",
+    "basis": "本轮冻结前候选，待共同审核",
+    "dependencies": [
+      "02_Workspace/T06_2/Initial_B_Rebased.png"
+    ],
+    "reviews": [
+      "05_Review/T06_5_report.md"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_5/10_Pixel_Sources.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Head_Motion_Normal.gif": {
+    "status": "temporary",
+    "basis": "48帧源预览，等相及反相",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      2245,
+      204
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Ear_m3_Stress.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Ear_p3_Stress.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Far_m10_Stress.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Far_p10_Stress.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Group_negative.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Group_positive.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Inner_m10_Stress.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Inner_p10_Stress.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Main_m10_Stress.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Main_p10_Stress.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Nape_m10_Stress.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Nape_p10_Stress.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Opposed_negative.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Opposed_positive.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
+  },
+  "02_Workspace/T06_5/Renders/Keyframes/Zero.png": {
+    "status": "temporary",
+    "basis": "无损验收帧",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1850,
+      40
+    ],
+    "dependencies": [
+      "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "02_Workspace/T06_5/Candidates/Patches/head_backing.png"
+    ]
   }
 }

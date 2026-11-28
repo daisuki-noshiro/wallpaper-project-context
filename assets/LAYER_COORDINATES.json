@@ -4207,6 +4207,568 @@
       ],
       "alpha_bbox": null
     },
+    "Accessories-ear-T06_5": {
+      "path": "02_Workspace/T06_5/Candidates/02_ear_accessory.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2420,
+        617,
+        2518,
+        704
+      ]
+    },
+    "Hair-inner-E1-T06_5": {
+      "path": "02_Workspace/T06_5/Candidates/02_hair_inner_e1.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2378,
+        632,
+        2491,
+        706
+      ]
+    },
+    "Hair-main-T06_5": {
+      "path": "02_Workspace/T06_5/Candidates/02_hair_main.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        1921,
+        101,
+        2662,
+        870
+      ]
+    },
+    "Base-animation-T06_5": {
+      "path": "02_Workspace/T06_5/Candidates/base_animation_clean.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "Base-head-backing-T06_5": {
+      "path": "02_Workspace/T06_5/Candidates/Patches/head_backing.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        1904,
+        89,
+        2774,
+        883
+      ]
+    },
+    "local-1b5d080ee461f4de2421": {
+      "path": "02_Workspace/T06_5/Renders/Head_Motion_Normal.gif",
+      "dimensions": [
+        537,
+        573
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        2245,
+        204
+      ],
+      "crop": [
+        2245,
+        204,
+        2782,
+        777
+      ],
+      "alpha_bbox": null
+    },
+    "local-6d3a165bdfceded7dd05": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Ear_m3_Stress.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-2a28fac506e1b8122fd5": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Ear_p3_Stress.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-411b5efe0f65e7cf4c23": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Far_m10_Stress.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-c76e69b5b63a28a063b5": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Far_p10_Stress.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-716cb8b1bca3ddd20eb8": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Group_negative.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-241af057fc7d92f27c44": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Group_positive.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-bf0b0981cc576c86766c": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Inner_m10_Stress.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-0305545e54a57f958abe": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Inner_p10_Stress.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-f9b41ff19045724b87f6": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Main_m10_Stress.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-519d30ebc3bf020b33f0": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Main_p10_Stress.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-d1183c74cb9179051c0b": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Nape_m10_Stress.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-0ce2bd3bcba3e4cb99c6": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Nape_p10_Stress.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-66f098ff9fd1a336abba": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Opposed_negative.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-12798c6e091c220e8e3a": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Opposed_positive.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
+    "local-b5823ab0a8fe67f63553": {
+      "path": "02_Workspace/T06_5/Renders/Keyframes/Zero.png",
+      "dimensions": [
+        970,
+        900
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1850,
+        40
+      ],
+      "crop": [
+        1850,
+        40,
+        2820,
+        940
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        970,
+        900
+      ]
+    },
     "Clothing-03_upper_front_cloth": {
       "path": "06_Archive/T04_history/Retired_Existing/03_upper_front_cloth.png",
       "dimensions": [
