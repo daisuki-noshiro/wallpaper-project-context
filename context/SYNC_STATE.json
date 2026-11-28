@@ -1,0 +1,5 @@
+{
+  "snapshot_commit": "237c981417ef4132c05b6fc4aa5ae17e4e599bf4",
+  "snapshot_commit_time": "2026-11-28T17:02:44+08:00",
+  "notes": "Points to the context data commit. The following Git commit records this pointer."
+}
