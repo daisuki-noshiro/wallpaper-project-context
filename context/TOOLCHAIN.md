@@ -1,0 +1,15 @@
+# 工具链
+
+P00 已本地加载 Python 3.13.5、Pillow 12.1.0、OpenCV 5.1.0、NumPy 2.4.1。既有 PSD 与 AE AEP 保存在制作工程，Photoshop 的历史 PSD/蒙版工作及本机 Wallpaper Engine 4K 场景有文件证据。P00 未启动 Photoshop 或 AE，也未复测引擎播放。引擎场景和资产链的版本以路径与哈希验证。既有文档记录 Wallpaper Engine 2.8.42 的原生编译工具。
+
+| WaveSpeed ID | 已有实际证据 | 输入、限制与注意点 |
+|---|---|---|
+| wavespeed-ai/sam3-image-rle | T04/T05 等。T05 成功计费项每次 $0.005，也有退款 | 输入图、局部正负点、提示与框，回传 RLE。前景点 1，背景点 0。不能生成连续 Alpha |
+| wavespeed-ai/flux-fill-dev | T04.1 局部细茎、T06 小缺口。T06 记录每笔 $0.035 | image、mask_image 白区编辑黑区保护，逐次核实。既有流程限制局部最长边 1536 |
+| google/nano-banana-2.1/edit | T03、T04、T06.2 等。T06.2 三次 2K 扣款 $0.0648、$0.0648、$0.0630 | 多图参考，历史接口无精确独立蒙版，PNG， T06.2 使用 2K 1:1，关闭图像及网页搜索。对齐后由本地蒙版回贴 |
+| bria/fibo-2.0/edit | T00–T01 对照试验 | 单图 images 加 mask_image，白编辑黑保护，PNG。历史效果需逐区验证 |
+| openai/gpt-image-2/edit | T03 局部采用，T04 未采用且该笔 $0.4465 | 历史接口多参考图，无独立精确蒙版。尺寸、质量和费用逐次核实 |
+
+这些金额是历史实扣。调用前从当前接口查询参数、分辨率、价格和蒙版定义。既有调用和 schema 位置为本地 `02_Workspace/<任务>/Model`，保留原始记录在本地。
+
+本地入口包括 `07_Tools/rebuild_preview.py`、`07_Tools/t063_head.py`、`07_Tools/t063_review.py`、`07_Tools/t063_publish.py`、`Tools/compile_foam.py`、`Tools/verify_compiled_foam.py`、`Tools/compile_static_texture.py`、`Tools/render_shore_preview.py`。

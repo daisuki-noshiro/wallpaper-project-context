@@ -1,0 +1,421 @@
+{
+  "00_Source/master_C.png": {
+    "status": "source",
+    "basis": "C版唯一一级像素来源",
+    "version": "C 5120×2884",
+    "reviews": [
+      "05_Review/T00_T01_report.md"
+    ]
+  },
+  "01_Assets/Base/base_no_bottle.png": {
+    "status": "frozen",
+    "basis": "T06.2 共同审核后冻结 T06.1 A",
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T06_2_report.md"
+    ]
+  },
+  "01_Assets/Base/foreground_working_plate.png": {
+    "status": "historical",
+    "basis": "第11轮工作图，保留参考和兼容引用",
+    "dependencies": [
+      "00_Source/master_C.png"
+    ]
+  },
+  "02_Workspace/T06/Candidates/Patches/ribbons_local_backing.png": {
+    "status": "historical",
+    "basis": "已核对且被后续 B 继承的局部制作依据",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "reviews": [
+      "05_Review/T06_report.md"
+    ],
+    "dependencies": [
+      "01_Assets/Base/base_no_bottle.png"
+    ]
+  },
+  "02_Workspace/T06/Candidates/Patches/skirt_under_visible_grip.png": {
+    "status": "historical",
+    "basis": "已核对且被后续 B 继承的局部制作依据",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "reviews": [
+      "05_Review/T06_report.md"
+    ],
+    "dependencies": [
+      "01_Assets/Base/base_no_bottle.png"
+    ]
+  },
+  "02_Workspace/T06_2/Candidates/Patches/head_backing.png": {
+    "status": "historical",
+    "basis": "已核对且被后续 B 继承的局部制作依据",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "reviews": [
+      "05_Review/T06_2_report.md"
+    ],
+    "dependencies": [
+      "01_Assets/Base/base_no_bottle.png"
+    ]
+  },
+  "02_Workspace/T06_2/Initial_B_Rebased.png": {
+    "status": "historical",
+    "basis": "已核对且被后续 B 继承的局部制作依据",
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "reviews": [
+      "05_Review/T06_2_report.md"
+    ],
+    "dependencies": [
+      "01_Assets/Base/base_no_bottle.png"
+    ]
+  },
+  "02_Workspace/T06_2/Candidates/base_animation_clean.png": {
+    "status": "adopted",
+    "basis": "T06.3 实际制作基准，历史承接，B 未整体验收",
+    "dependencies": [
+      "02_Workspace/T06_2/Initial_B_Rebased.png",
+      "02_Workspace/T06_2/Candidates/Patches/head_backing.png"
+    ],
+    "reviews": [
+      "05_Review/T06_2_report.md",
+      "05_Review/T06_3_report.md"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_2/Head_Static_Native.png"
+    ]
+  },
+  "02_Workspace/T06_3/Candidates/base_animation_clean.png": {
+    "status": "candidate",
+    "basis": "T06.3 报告候选",
+    "dependencies": [
+      "02_Workspace/T06_2/Candidates/base_animation_clean.png",
+      "02_Workspace/T06_3/Candidates/Patches/head_backing.png"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_3/02_Full_Head_Comparison.png"
+    ]
+  },
+  "02_Workspace/T06_3/Candidates/Patches/head_backing.png": {
+    "status": "candidate",
+    "basis": "T06.3 局部候选",
+    "dependencies": [
+      "02_Workspace/T06_2/Initial_B_Rebased.png",
+      "02_Workspace/T06_2/Candidates/Patches/head_backing.png",
+      "02_Workspace/T06_2/Model/Core_Registered.png"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_3/11_Pixel_Sources.png"
+    ]
+  },
+  "02_Workspace/T06_3/Candidates/02_hair_main.png": {
+    "status": "candidate",
+    "basis": "T06.3 主发待共同审核",
+    "dependencies": [
+      "00_Source/master_C.png",
+      "01_Assets/Hair/02_hair_main.png"
+    ],
+    "previews": [
+      "03_Preview/Details/T06_3/06_Asset_Alpha_Comparison.png"
+    ]
+  },
+  "02_Workspace/T06_2/Model/Core_Original.png": {
+    "status": "historical",
+    "basis": "T06.2 报告记录的局部补绘来源",
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T06_2_report.md"
+    ]
+  },
+  "02_Workspace/T06_2/Model/Core_Registered.png": {
+    "status": "historical",
+    "basis": "T06.2 报告记录的局部补绘来源",
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T06_2_report.md"
+    ]
+  },
+  "02_Workspace/T06_2/Model/Face_Original.png": {
+    "status": "historical",
+    "basis": "T06.2 报告记录的局部补绘来源",
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T06_2_report.md"
+    ]
+  },
+  "02_Workspace/T06_2/Model/Face_Registered.png": {
+    "status": "historical",
+    "basis": "T06.2 报告记录的局部补绘来源",
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T06_2_report.md"
+    ]
+  },
+  "02_Workspace/T06_2/Model/Contour_Original.png": {
+    "status": "historical",
+    "basis": "T06.2 报告记录的局部补绘来源",
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T06_2_report.md"
+    ]
+  },
+  "02_Workspace/T06_2/Model/Contour_Registered.png": {
+    "status": "historical",
+    "basis": "T06.2 报告记录的局部补绘来源",
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T06_2_report.md"
+    ]
+  },
+  "01_Assets/Eyes/01_eye_left.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T00_T01_report.md"
+    ]
+  },
+  "01_Assets/Eyes/01_eye_right.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T00_T01_report.md"
+    ]
+  },
+  "01_Assets/Hair/02_hair_far.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T00_T01_report.md"
+    ]
+  },
+  "01_Assets/Hair/02_hair_nape.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T00_T01_report.md"
+    ]
+  },
+  "01_Assets/Hair/02_hair_main.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T00_T01_report.md"
+    ]
+  },
+  "01_Assets/Accessories/02_ear_accessory.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T00_T01_report.md"
+    ]
+  },
+  "01_Assets/Accessories/bouquet_hand_visible.png": {
+    "status": "historical",
+    "basis": "T04.1 联合层采用后为已验收备用子素材",
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T03_report.md",
+      "05_Review/T05_report.md"
+    ]
+  },
+  "01_Assets/Accessories/arm_bouquet_group.png": {
+    "dependencies": [
+      "00_Source/master_C.png",
+      "01_Assets/Accessories/bouquet_hand_visible.png"
+    ],
+    "reviews": [
+      "05_Review/T04_1_report.md"
+    ]
+  },
+  "01_Assets/Clothing/03_upper_front_cloth.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T04_report.md"
+    ]
+  },
+  "01_Assets/Clothing/03_skirt_main.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T03_report.md"
+    ]
+  },
+  "01_Assets/Clothing/03_waist_ribbon.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T04_report.md"
+    ]
+  },
+  "01_Assets/Clothing/04_ribbon_long_main.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T04_report.md"
+    ]
+  },
+  "01_Assets/Clothing/05_ribbon_loop_main.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T04_report.md"
+    ]
+  },
+  "01_Assets/Clothing/05_ribbon_sub_01.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T04_report.md"
+    ]
+  },
+  "01_Assets/Bottle/foreground_hand.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T05_report.md"
+    ]
+  },
+  "01_Assets/Bottle/foreground_empty_bottle.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T05_report.md"
+    ]
+  },
+  "01_Assets/Bottle/foreground_water_surface.png": {
+    "dependencies": [
+      "00_Source/master_C.png"
+    ],
+    "reviews": [
+      "05_Review/T05_report.md"
+    ]
+  },
+  "01_Assets/Environment/water_ripple_mask.png": {
+    "canvas": [
+      3840,
+      2160
+    ],
+    "coordinate_space": "scaled_mask",
+    "mask_texture_extent": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "coverage_4k": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "dependencies": [
+      "01_Assets/Base/background_clean_4k.png"
+    ]
+  },
+  "01_Assets/Environment/leg_motion_gate_reference_4k.png": {
+    "dependencies": [
+      "01_Assets/Base/background_clean_4k.png"
+    ]
+  },
+  "01_Assets/Environment/leg_protection_reference_4k.png": {
+    "dependencies": [
+      "01_Assets/Base/background_clean_4k.png"
+    ]
+  },
+  "01_Assets/Environment/shore_repair_mask.png": {
+    "dependencies": [
+      "01_Assets/Base/background_clean_4k.png"
+    ]
+  },
+  "02_Workspace/T06_3/Renders/Static_T06_3_5K.png": {
+    "status": "temporary",
+    "basis": "T06.3 原位／运动试片，非正式动画",
+    "dependencies": [
+      "02_Workspace/T06_3/Candidates/base_animation_clean.png",
+      "01_Assets/Hair/02_hair_far.png",
+      "01_Assets/Hair/02_hair_nape.png",
+      "01_Assets/Accessories/02_ear_accessory.png",
+      "02_Workspace/T06_3/Candidates/02_hair_main.png"
+    ],
+    "reviews": [
+      "05_Review/T06_3_report.md"
+    ]
+  },
+  "02_Workspace/T06_3/Renders/Head_Motion_Normal.gif": {
+    "status": "temporary",
+    "basis": "T06.3 原位／运动试片，非正式动画",
+    "dependencies": [
+      "02_Workspace/T06_3/Candidates/base_animation_clean.png",
+      "01_Assets/Hair/02_hair_far.png",
+      "01_Assets/Hair/02_hair_nape.png",
+      "01_Assets/Accessories/02_ear_accessory.png",
+      "02_Workspace/T06_3/Candidates/02_hair_main.png"
+    ],
+    "reviews": [
+      "05_Review/T06_3_report.md"
+    ],
+    "canvas": [
+      5120,
+      2884
+    ],
+    "offset": [
+      1919,
+      186
+    ]
+  }
+}

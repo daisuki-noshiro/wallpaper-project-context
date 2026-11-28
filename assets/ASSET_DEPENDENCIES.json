@@ -1,0 +1,1084 @@
+{
+  "back_to_front": [
+    "02_hair_far",
+    "02_hair_nape",
+    "02_ear_accessory",
+    "02_hair_main"
+  ],
+  "items": {
+    "Source-master_C": {
+      "path": "00_Source/master_C.png",
+      "dependencies": [],
+      "stack": "坐标与画面参考"
+    },
+    "Accessories-02_ear_accessory": {
+      "path": "01_Assets/Accessories/02_ear_accessory.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "主体交叉束下方、颈后发束上方"
+    },
+    "Accessories-arm_bouquet_group-Official": {
+      "path": "01_Assets/Accessories/arm_bouquet_group.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Accessories/bouquet_hand_visible.png"
+      ],
+      "stack": "裙摆上方。持花手臂、手指与植物在同一 PNG 中。"
+    },
+    "Accessories-bouquet_hand_visible-Official": {
+      "path": "01_Assets/Accessories/bouquet_hand_visible.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "独立备用。已包含于正式持花联合层。"
+    },
+    "Base-04_ribbon_long_clean_patch": {
+      "path": "01_Assets/Base/04_ribbon_long_clean_patch.png",
+      "dependencies": [],
+      "stack": "长飘带下方"
+    },
+    "Base-background_clean_4k": {
+      "path": "01_Assets/Base/background_clean_4k.png",
+      "dependencies": [],
+      "stack": "近岸浪花下方"
+    },
+    "Base-base_no_bottle-T06_1": {
+      "path": "01_Assets/Base/base_no_bottle.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "完整去瓶人物底图。已合成完整人物，原位回代只叠放 T05 正式前景三层。"
+    },
+    "Base-foreground_working_plate": {
+      "path": "01_Assets/Base/foreground_working_plate.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "空瓶、水面及手下方"
+    },
+    "Bottle-foreground_empty_bottle": {
+      "path": "01_Assets/Bottle/foreground_empty_bottle.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "水面及持瓶手下方、工作底图上方"
+    },
+    "Bottle-foreground_hand": {
+      "path": "01_Assets/Bottle/foreground_hand.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "水面和空瓶上方"
+    },
+    "Bottle-foreground_water_surface": {
+      "path": "01_Assets/Bottle/foreground_water_surface.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "空瓶上、手下"
+    },
+    "Clothing-03_skirt_main-Official": {
+      "path": "01_Assets/Clothing/03_skirt_main.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "握持手指及花束后方"
+    },
+    "Clothing-03_upper_front_cloth-Official": {
+      "path": "01_Assets/Clothing/03_upper_front_cloth.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "原位服装下层；腰结、前臂和花束前置"
+    },
+    "Clothing-03_waist_ribbon-Official": {
+      "path": "01_Assets/Clothing/03_waist_ribbon.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "腰结与独立飘带上方，前臂及花束下方"
+    },
+    "Clothing-04_ribbon_long_main": {
+      "path": "01_Assets/Clothing/04_ribbon_long_main.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "腰侧布料上方"
+    },
+    "Clothing-05_ribbon_loop_main": {
+      "path": "01_Assets/Clothing/05_ribbon_loop_main.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "腰结外侧"
+    },
+    "Clothing-05_ribbon_sub_01": {
+      "path": "01_Assets/Clothing/05_ribbon_sub_01.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "腰侧衣料上方"
+    },
+    "Environment-leg_motion_gate_reference_4k": {
+      "path": "01_Assets/Environment/leg_motion_gate_reference_4k.png",
+      "dependencies": [
+        "01_Assets/Base/background_clean_4k.png"
+      ],
+      "stack": "浪花与腿部交界"
+    },
+    "Environment-leg_protection_reference_4k": {
+      "path": "01_Assets/Environment/leg_protection_reference_4k.png",
+      "dependencies": [
+        "01_Assets/Base/background_clean_4k.png"
+      ],
+      "stack": "浪花与腿部交界"
+    },
+    "Environment-shore_repair_mask": {
+      "path": "01_Assets/Environment/shore_repair_mask.png",
+      "dependencies": [
+        "01_Assets/Base/background_clean_4k.png"
+      ],
+      "stack": "4K 引擎背景处理用"
+    },
+    "Environment-frame_0001": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0001.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0002": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0002.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0003": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0003.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0004": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0004.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0005": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0005.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0006": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0006.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0007": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0007.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0008": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0008.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0009": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0009.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0010": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0010.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0011": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0011.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0012": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0012.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0013": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0013.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0014": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0014.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0015": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0015.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0016": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0016.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0017": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0017.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0018": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0018.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0019": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0019.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0020": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0020.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0021": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0021.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0022": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0022.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0023": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0023.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0024": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0024.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0025": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0025.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0026": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0026.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0027": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0027.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0028": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0028.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0029": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0029.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0030": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0030.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0031": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0031.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0032": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0032.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0033": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0033.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0034": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0034.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0035": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0035.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0036": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0036.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0037": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0037.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0038": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0038.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0039": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0039.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0040": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0040.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0041": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0041.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0042": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0042.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0043": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0043.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0044": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0044.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0045": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0045.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0046": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0046.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0047": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0047.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0048": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0048.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0049": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0049.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0050": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0050.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0051": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0051.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0052": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0052.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0053": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0053.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0054": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0054.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0055": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0055.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0056": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0056.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0057": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0057.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0058": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0058.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0059": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0059.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0060": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0060.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0061": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0061.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0062": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0062.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0063": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0063.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0064": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0064.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0065": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0065.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0066": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0066.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0067": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0067.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0068": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0068.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0069": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0069.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0070": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0070.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0071": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0071.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0072": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0072.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0073": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0073.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0074": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0074.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0075": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0075.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0076": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0076.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0077": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0077.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0078": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0078.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0079": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0079.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0080": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0080.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0081": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0081.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0082": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0082.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0083": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0083.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0084": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0084.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0085": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0085.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0086": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0086.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0087": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0087.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0088": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0088.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0089": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0089.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0090": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0090.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0091": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0091.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0092": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0092.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0093": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0093.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0094": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0094.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0095": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0095.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0096": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0096.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0097": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0097.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0098": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0098.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0099": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0099.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0100": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0100.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0101": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0101.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0102": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0102.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0103": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0103.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0104": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0104.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0105": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0105.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0106": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0106.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0107": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0107.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0108": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0108.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0109": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0109.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0110": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0110.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0111": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0111.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0112": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0112.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0113": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0113.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-frame_0114": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0114.png",
+      "dependencies": [],
+      "stack": "引擎背景上方"
+    },
+    "Environment-water_ripple_mask": {
+      "path": "01_Assets/Environment/water_ripple_mask.png",
+      "dependencies": [
+        "01_Assets/Base/background_clean_4k.png"
+      ],
+      "stack": "背景 Water Ripple 效果输入"
+    },
+    "Eyes-01_eye_left": {
+      "path": "01_Assets/Eyes/01_eye_left.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "刘海后方"
+    },
+    "Eyes-01_eye_right": {
+      "path": "01_Assets/Eyes/01_eye_right.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "刘海后方"
+    },
+    "Hair-02_hair_far": {
+      "path": "01_Assets/Hair/02_hair_far.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "远侧，位于头颈轮廓后方；仅含可见段"
+    },
+    "Hair-02_hair_main": {
+      "path": "01_Assets/Hair/02_hair_main.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "耳饰及眼睛上方"
+    },
+    "Hair-02_hair_nape": {
+      "path": "01_Assets/Hair/02_hair_nape.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": "主体与耳饰下方"
+    },
+    "Accessories-04_bouquet_main": {
+      "path": "02_Workspace/Existing/04_bouquet_main.png",
+      "dependencies": [],
+      "stack": "旧结构参考与 AEP 历史路径。"
+    },
+    "Accessories-clothing_v4_1_bouquet_visible": {
+      "path": "02_Workspace/Existing/clothing_v4_1_bouquet_visible.png",
+      "dependencies": [],
+      "stack": "旧结构参考与 AEP 历史路径。"
+    },
+    "Base-foreground_inspection_plate": {
+      "path": "02_Workspace/Existing/foreground_inspection_plate.png",
+      "dependencies": [],
+      "stack": "关闭前景后查看"
+    },
+    "Base-base_animation_clean-T06": {
+      "path": "02_Workspace/T06/Candidates/base_animation_clean.png",
+      "dependencies": [],
+      "stack": "原位最底层。A 内保留人物。B 只在已完成区回贴对应正式层。"
+    },
+    "local-ca78a50af87699d43caa": {
+      "path": "02_Workspace/T06/Candidates/Patches/ribbons_local_backing.png",
+      "dependencies": [
+        "01_Assets/Base/base_no_bottle.png"
+      ],
+      "stack": null
+    },
+    "local-5fc0eb3420cf3738b595": {
+      "path": "02_Workspace/T06/Candidates/Patches/skirt_under_visible_grip.png",
+      "dependencies": [
+        "01_Assets/Base/base_no_bottle.png"
+      ],
+      "stack": null
+    },
+    "Base-base_animation_clean-T06_2": {
+      "path": "02_Workspace/T06_2/Candidates/base_animation_clean.png",
+      "dependencies": [
+        "02_Workspace/T06_2/Initial_B_Rebased.png",
+        "02_Workspace/T06_2/Candidates/Patches/head_backing.png"
+      ],
+      "stack": "原位固定承接；回代时远侧发束、颈后发束、耳饰、主体头发依序各叠一次。"
+    },
+    "Base-head_backing-T06_2": {
+      "path": "02_Workspace/T06_2/Candidates/Patches/head_backing.png",
+      "dependencies": [
+        "01_Assets/Base/base_no_bottle.png"
+      ],
+      "stack": "原位固定承接；回代时远侧发束、颈后发束、耳饰、主体头发依序各叠一次。"
+    },
+    "local-79f4d40fd9373f359b6a": {
+      "path": "02_Workspace/T06_2/Initial_B_Rebased.png",
+      "dependencies": [
+        "01_Assets/Base/base_no_bottle.png"
+      ],
+      "stack": null
+    },
+    "local-e6e1c83561c32dcfcd7c": {
+      "path": "02_Workspace/T06_2/Model/Contour_Original.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": null
+    },
+    "local-a16bd724d44847ebea1f": {
+      "path": "02_Workspace/T06_2/Model/Contour_Registered.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": null
+    },
+    "local-0902b2eb843888fc9431": {
+      "path": "02_Workspace/T06_2/Model/Core_Original.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": null
+    },
+    "local-b6bd8c15ab1098687992": {
+      "path": "02_Workspace/T06_2/Model/Core_Registered.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": null
+    },
+    "local-a29af8360bccb159622b": {
+      "path": "02_Workspace/T06_2/Model/Face_Original.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": null
+    },
+    "local-87206a377ef28c17630e": {
+      "path": "02_Workspace/T06_2/Model/Face_Registered.png",
+      "dependencies": [
+        "00_Source/master_C.png"
+      ],
+      "stack": null
+    },
+    "Hair-main-T06_3": {
+      "path": "02_Workspace/T06_3/Candidates/02_hair_main.png",
+      "dependencies": [
+        "00_Source/master_C.png",
+        "01_Assets/Hair/02_hair_main.png"
+      ],
+      "stack": "远侧 → 颈后 → 耳饰 → 主体。主发候选使用时只叠一次。"
+    },
+    "Base-base_animation_clean-T06_3": {
+      "path": "02_Workspace/T06_3/Candidates/base_animation_clean.png",
+      "dependencies": [
+        "02_Workspace/T06_2/Candidates/base_animation_clean.png",
+        "02_Workspace/T06_3/Candidates/Patches/head_backing.png"
+      ],
+      "stack": "远侧 → 颈后 → 耳饰 → 主体。主发候选使用时只叠一次。"
+    },
+    "Base-head_backing-T06_3": {
+      "path": "02_Workspace/T06_3/Candidates/Patches/head_backing.png",
+      "dependencies": [
+        "02_Workspace/T06_2/Initial_B_Rebased.png",
+        "02_Workspace/T06_2/Candidates/Patches/head_backing.png",
+        "02_Workspace/T06_2/Model/Core_Registered.png"
+      ],
+      "stack": "远侧 → 颈后 → 耳饰 → 主体。主发候选使用时只叠一次。"
+    },
+    "local-5028aa01899058283751": {
+      "path": "02_Workspace/T06_3/Renders/Head_Motion_Normal.gif",
+      "dependencies": [
+        "02_Workspace/T06_3/Candidates/base_animation_clean.png",
+        "01_Assets/Hair/02_hair_far.png",
+        "01_Assets/Hair/02_hair_nape.png",
+        "01_Assets/Accessories/02_ear_accessory.png",
+        "02_Workspace/T06_3/Candidates/02_hair_main.png"
+      ],
+      "stack": null
+    },
+    "local-a71405aaa747704e3170": {
+      "path": "02_Workspace/T06_3/Renders/Static_T06_3_5K.png",
+      "dependencies": [
+        "02_Workspace/T06_3/Candidates/base_animation_clean.png",
+        "01_Assets/Hair/02_hair_far.png",
+        "01_Assets/Hair/02_hair_nape.png",
+        "01_Assets/Accessories/02_ear_accessory.png",
+        "02_Workspace/T06_3/Candidates/02_hair_main.png"
+      ],
+      "stack": null
+    },
+    "Clothing-03_upper_front_cloth": {
+      "path": "06_Archive/T04_history/Retired_Existing/03_upper_front_cloth.png",
+      "dependencies": [],
+      "stack": "系带后方"
+    },
+    "Clothing-03_waist_ribbon": {
+      "path": "06_Archive/T04_history/Retired_Existing/03_waist_ribbon.png",
+      "dependencies": [],
+      "stack": "胸前衣料及裙摆上方"
+    },
+    "Clothing-03_skirt_main-T02": {
+      "path": "06_Archive/T04_history/Retired_T02/03_skirt_main.png",
+      "dependencies": [],
+      "stack": "原位服装下层；腰结、前臂和花束前置"
+    },
+    "Accessories-arm_bouquet_group-T04": {
+      "path": "06_Archive/T05_joint_layer/T04/Candidates/arm_bouquet_group.png",
+      "dependencies": [],
+      "stack": "在裙摆前方，手指和叶片内部遮挡合并；候选合成中取代独立手指和旧花束。"
+    },
+    "Base-base_no_bottle-T06": {
+      "path": "06_Archive/T06_2_base_history/Prior_T06/base_no_bottle.png",
+      "dependencies": [],
+      "stack": "原位最底层。A 内保留人物。B 只在已完成区回贴对应正式层。"
+    },
+    "Bottle-foreground_hand-Before-T05": {
+      "path": "06_Archive/T06_foreground_history/Prior_Official/foreground_hand.png",
+      "dependencies": [],
+      "stack": "水面和空瓶上方"
+    },
+    "Bottle-foreground_water_surface-Before-T05": {
+      "path": "06_Archive/T06_foreground_history/Prior_Official/foreground_water_surface.png",
+      "dependencies": [],
+      "stack": "空瓶上、手下"
+    },
+    "Clothing-03_skirt_main": {
+      "path": "06_Archive/V4.2/03_skirt_main.png",
+      "dependencies": [],
+      "stack": "系带、前臂及花束后方"
+    },
+    "Clothing-clothing_v4_1_arm_holdout": {
+      "path": "06_Archive/V4.2/clothing_v4_1_arm_holdout.png",
+      "dependencies": [],
+      "stack": "裙摆前、随手臂遮挡"
+    },
+    "Base-foreground_working_plate_clothing_v4_1": {
+      "path": "06_Archive/V4.2/foreground_working_plate_clothing_v4_1.png",
+      "dependencies": [],
+      "stack": "服装测试组底层"
+    },
+    "local-f95e50a6f964b00d8128": {
+      "path": "Assets/Background/04_ribbon_long_clean_patch.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Base-04_ribbon_long_clean_patch"
+    },
+    "local-fce83fb3a69e6e5f9158": {
+      "path": "Assets/Background/background_clean_4k.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Base-background_clean_4k"
+    },
+    "local-c57b23c19f25743bdaf9": {
+      "path": "Assets/Background/foreground_working_plate.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Base-foreground_working_plate"
+    },
+    "local-c4a0684578b34f88b386": {
+      "path": "Assets/Background/shore_repair_mask.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Environment-shore_repair_mask"
+    },
+    "local-a23d8f469839f1f01c6e": {
+      "path": "Assets/Exports/01_eye_left.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Eyes-01_eye_left"
+    },
+    "local-aa7ebcdd4177d8fef330": {
+      "path": "Assets/Exports/01_eye_right.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Eyes-01_eye_right"
+    },
+    "local-3c0b3ce09468fbd8a627": {
+      "path": "Assets/Exports/02_ear_accessory.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Accessories-02_ear_accessory"
+    },
+    "local-5afc333bce60c626f591": {
+      "path": "Assets/Exports/02_hair_far.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Hair-02_hair_far"
+    },
+    "local-e675948e8e2dc09cce0f": {
+      "path": "Assets/Exports/02_hair_main.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Hair-02_hair_main"
+    },
+    "local-8cd3655cf84e682715dc": {
+      "path": "Assets/Exports/02_hair_nape.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Hair-02_hair_nape"
+    },
+    "local-3a68a7c33e8a29de42fb": {
+      "path": "Assets/Exports/03_skirt_main.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Clothing-03_skirt_main-Official"
+    },
+    "local-90d0fc2112d35d1def2c": {
+      "path": "Assets/Exports/03_upper_front_cloth.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Clothing-03_upper_front_cloth-Official"
+    },
+    "local-5018e8d8cbbd20d96ade": {
+      "path": "Assets/Exports/03_waist_ribbon.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Clothing-03_waist_ribbon-Official"
+    },
+    "local-ac434f4520726ffacc15": {
+      "path": "Assets/Exports/04_ribbon_long_main.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Clothing-04_ribbon_long_main"
+    },
+    "local-f5324e91a8f898c13f9d": {
+      "path": "Assets/Exports/05_ribbon_loop_main.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Clothing-05_ribbon_loop_main"
+    },
+    "local-243992430f6467d72389": {
+      "path": "Assets/Exports/05_ribbon_sub_01.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Clothing-05_ribbon_sub_01"
+    },
+    "local-1fe3b6c290f4e2858e42": {
+      "path": "Assets/Exports/foreground_empty_bottle.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Bottle-foreground_empty_bottle"
+    },
+    "local-853c21274fb065204691": {
+      "path": "Assets/Exports/foreground_hand.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Bottle-foreground_hand"
+    },
+    "local-81c698859b49e4f394e5": {
+      "path": "Assets/Exports/foreground_water_surface.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Bottle-foreground_water_surface"
+    },
+    "local-fdc5765794d028dec6ea": {
+      "path": "Assets/Ocean/leg_motion_gate_reference_4k.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Environment-leg_motion_gate_reference_4k"
+    },
+    "local-97e5cb0041550ec4a250": {
+      "path": "Assets/Ocean/leg_protection_reference_4k.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Environment-leg_protection_reference_4k"
+    },
+    "local-34f8258838705e728817": {
+      "path": "Assets/Ocean/water_ripple_mask.png",
+      "dependencies": [],
+      "stack": null,
+      "compatibility_for": "Environment-water_ripple_mask"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+config.local.json
+__pycache__/
+*.py[cod]
+*.pending
+*.zip
+*.aep
+*.psd
+*.mp4
+*.gif
+*.jpg
+*.jpeg
+*.png
+!tests/rgba_probe.png
+.env*
+*.key
+*.pem

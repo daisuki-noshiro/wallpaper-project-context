@@ -1,0 +1,29 @@
+{
+  "project_stage": "T06_3",
+  "statuses": {
+    "adopted": 34,
+    "candidate": 3,
+    "frozen": 137,
+    "historical": 332,
+    "retired": 6,
+    "source": 1,
+    "temporary": 427,
+    "unknown": 1731
+  },
+  "files_present": 2671,
+  "images_present": 1823,
+  "verified": true,
+  "manifest_sha256": "c21c26a065f5a715953222c5297851d6da1008a21acc0c414ea0ff6fc3356d63",
+  "coordination_task": "P00",
+  "latest_review_indexes": [
+    "05_Review/review_T06_3_GPT.zip",
+    "05_Review/T06_3_package_verification.json",
+    "05_Review/T06_3_report.md",
+    "05_Review/T06_3_verification.json"
+  ],
+  "last_nonempty_diff": {
+    "added": [],
+    "removed": [],
+    "modified": []
+  }
+}

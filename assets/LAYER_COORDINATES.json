@@ -1,0 +1,4373 @@
+{
+  "origin": "top-left; right/bottom excluded",
+  "items": {
+    "Source-master_C": {
+      "path": "00_Source/master_C.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "Accessories-02_ear_accessory": {
+      "path": "01_Assets/Accessories/02_ear_accessory.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2420,
+        617,
+        2518,
+        704
+      ]
+    },
+    "Accessories-arm_bouquet_group-Official": {
+      "path": "01_Assets/Accessories/arm_bouquet_group.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2784,
+        1650,
+        3981,
+        2884
+      ]
+    },
+    "Accessories-bouquet_hand_visible-Official": {
+      "path": "01_Assets/Accessories/bouquet_hand_visible.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3117,
+        2440,
+        3295,
+        2536
+      ]
+    },
+    "Base-04_ribbon_long_clean_patch": {
+      "path": "01_Assets/Base/04_ribbon_long_clean_patch.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3488,
+        1337,
+        3974,
+        1439
+      ]
+    },
+    "Base-background_clean_4k": {
+      "path": "01_Assets/Base/background_clean_4k.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "alpha_bbox": null
+    },
+    "Base-base_no_bottle-T06_1": {
+      "path": "01_Assets/Base/base_no_bottle.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "Base-foreground_working_plate": {
+      "path": "01_Assets/Base/foreground_working_plate.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "Bottle-foreground_empty_bottle": {
+      "path": "01_Assets/Bottle/foreground_empty_bottle.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        4748,
+        1470
+      ]
+    },
+    "Bottle-foreground_hand": {
+      "path": "01_Assets/Bottle/foreground_hand.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1866,
+        2884
+      ]
+    },
+    "Bottle-foreground_water_surface": {
+      "path": "01_Assets/Bottle/foreground_water_surface.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2387,
+        1175,
+        4593,
+        2388
+      ]
+    },
+    "Clothing-03_skirt_main-Official": {
+      "path": "01_Assets/Clothing/03_skirt_main.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2686,
+        1258,
+        4154,
+        2575
+      ]
+    },
+    "Clothing-03_upper_front_cloth-Official": {
+      "path": "01_Assets/Clothing/03_upper_front_cloth.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2709,
+        649,
+        3433,
+        1409
+      ]
+    },
+    "Clothing-03_waist_ribbon-Official": {
+      "path": "01_Assets/Clothing/03_waist_ribbon.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3238,
+        1208,
+        3730,
+        1682
+      ]
+    },
+    "Clothing-04_ribbon_long_main": {
+      "path": "01_Assets/Clothing/04_ribbon_long_main.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3461,
+        1340,
+        3970,
+        1433
+      ]
+    },
+    "Clothing-05_ribbon_loop_main": {
+      "path": "01_Assets/Clothing/05_ribbon_loop_main.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3302,
+        1176,
+        3574,
+        1297
+      ]
+    },
+    "Clothing-05_ribbon_sub_01": {
+      "path": "01_Assets/Clothing/05_ribbon_sub_01.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3273,
+        1265,
+        3526,
+        1422
+      ]
+    },
+    "Environment-leg_motion_gate_reference_4k": {
+      "path": "01_Assets/Environment/leg_motion_gate_reference_4k.png",
+      "dimensions": [
+        360,
+        300
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        2946,
+        1836
+      ],
+      "crop": [
+        2946,
+        1836,
+        3306,
+        2136
+      ],
+      "alpha_bbox": null
+    },
+    "Environment-leg_protection_reference_4k": {
+      "path": "01_Assets/Environment/leg_protection_reference_4k.png",
+      "dimensions": [
+        360,
+        300
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        2946,
+        1836
+      ],
+      "crop": [
+        2946,
+        1836,
+        3306,
+        2136
+      ],
+      "alpha_bbox": null
+    },
+    "Environment-shore_repair_mask": {
+      "path": "01_Assets/Environment/shore_repair_mask.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "alpha_bbox": null
+    },
+    "Environment-frame_0001": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0001.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0002": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0002.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0003": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0003.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0004": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0004.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0005": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0005.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0006": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0006.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0007": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0007.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0008": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0008.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0009": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0009.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0010": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0010.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        25,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0011": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0011.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        19,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0012": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0012.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        16,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0013": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0013.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        15,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0014": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0014.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        14,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0015": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0015.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        13,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0016": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0016.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        13,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0017": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0017.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        13,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0018": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0018.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        13,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0019": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0019.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        12,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0020": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0020.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        12,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0021": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0021.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        12,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0022": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0022.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        12,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0023": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0023.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        12,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0024": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0024.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        12,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0025": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0025.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        13,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0026": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0026.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        12,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0027": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0027.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0028": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0028.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0029": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0029.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0030": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0030.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0031": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0031.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0032": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0032.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0033": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0033.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0034": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0034.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0035": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0035.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0036": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0036.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0037": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0037.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0038": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0038.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0039": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0039.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0040": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0040.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0041": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0041.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0042": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0042.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0043": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0043.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0044": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0044.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0045": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0045.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0046": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0046.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0047": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0047.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0048": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0048.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0049": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0049.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0050": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0050.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0051": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0051.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0052": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0052.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0053": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0053.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0054": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0054.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0055": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0055.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0056": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0056.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0057": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0057.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0058": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0058.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0059": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0059.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0060": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0060.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0061": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0061.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0062": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0062.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0063": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0063.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0064": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0064.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0065": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0065.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0066": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0066.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0067": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0067.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0068": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0068.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0069": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0069.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0070": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0070.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0071": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0071.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0072": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0072.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0073": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0073.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0074": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0074.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0075": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0075.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0076": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0076.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0077": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0077.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0078": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0078.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0079": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0079.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0080": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0080.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0081": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0081.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0082": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0082.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        8,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0083": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0083.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0084": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0084.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0085": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0085.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        9,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0086": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0086.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0087": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0087.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        10,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0088": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0088.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        11,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0089": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0089.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        13,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0090": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0090.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        17,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0091": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0091.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        21,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0092": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0092.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        22,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0093": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0093.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        22,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0094": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0094.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        24,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0095": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0095.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        26,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0096": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0096.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0097": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0097.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0098": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0098.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0099": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0099.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0100": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0100.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0101": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0101.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0102": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0102.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0103": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0103.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0104": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0104.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0105": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0105.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0106": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0106.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0107": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0107.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0108": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0108.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0109": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0109.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0110": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0110.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0111": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0111.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0112": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0112.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0113": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0113.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-frame_0114": {
+      "path": "01_Assets/Environment/shore_wave_animation/frame_0114.png",
+      "dimensions": [
+        830,
+        554
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        3010,
+        1524
+      ],
+      "crop": [
+        3010,
+        1524,
+        3840,
+        2078
+      ],
+      "alpha_bbox": [
+        9,
+        27,
+        830,
+        545
+      ]
+    },
+    "Environment-water_ripple_mask": {
+      "path": "01_Assets/Environment/water_ripple_mask.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "canvas": [
+        3840,
+        2160
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": null,
+      "alpha_bbox": null,
+      "coordinate_space": "scaled_mask",
+      "coverage_4k": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    "Eyes-01_eye_left": {
+      "path": "01_Assets/Eyes/01_eye_left.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2330,
+        413,
+        2407,
+        504
+      ]
+    },
+    "Eyes-01_eye_right": {
+      "path": "01_Assets/Eyes/01_eye_right.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2426,
+        246,
+        2506,
+        330
+      ]
+    },
+    "Hair-02_hair_far": {
+      "path": "01_Assets/Hair/02_hair_far.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2635,
+        421,
+        2765,
+        498
+      ]
+    },
+    "Hair-02_hair_main": {
+      "path": "01_Assets/Hair/02_hair_main.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        1921,
+        101,
+        2662,
+        870
+      ]
+    },
+    "Hair-02_hair_nape": {
+      "path": "01_Assets/Hair/02_hair_nape.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2434,
+        571,
+        2582,
+        666
+      ]
+    },
+    "Accessories-04_bouquet_main": {
+      "path": "02_Workspace/Existing/04_bouquet_main.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2818,
+        1947,
+        3981,
+        2884
+      ]
+    },
+    "Accessories-clothing_v4_1_bouquet_visible": {
+      "path": "02_Workspace/Existing/clothing_v4_1_bouquet_visible.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2818,
+        1947,
+        3981,
+        2884
+      ]
+    },
+    "Base-foreground_inspection_plate": {
+      "path": "02_Workspace/Existing/foreground_inspection_plate.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "Base-base_animation_clean-T06": {
+      "path": "02_Workspace/T06/Candidates/base_animation_clean.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "local-ca78a50af87699d43caa": {
+      "path": "02_Workspace/T06/Candidates/Patches/ribbons_local_backing.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3339,
+        1172,
+        3974,
+        1438
+      ]
+    },
+    "local-5fc0eb3420cf3738b595": {
+      "path": "02_Workspace/T06/Candidates/Patches/skirt_under_visible_grip.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3114,
+        2437,
+        3297,
+        2538
+      ]
+    },
+    "Base-base_animation_clean-T06_2": {
+      "path": "02_Workspace/T06_2/Candidates/base_animation_clean.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "Base-head_backing-T06_2": {
+      "path": "02_Workspace/T06_2/Candidates/Patches/head_backing.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        1906,
+        89,
+        2774,
+        883
+      ]
+    },
+    "local-79f4d40fd9373f359b6a": {
+      "path": "02_Workspace/T06_2/Initial_B_Rebased.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "Hair-main-T06_3": {
+      "path": "02_Workspace/T06_3/Candidates/02_hair_main.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        1921,
+        101,
+        2662,
+        870
+      ]
+    },
+    "Base-base_animation_clean-T06_3": {
+      "path": "02_Workspace/T06_3/Candidates/base_animation_clean.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "Base-head_backing-T06_3": {
+      "path": "02_Workspace/T06_3/Candidates/Patches/head_backing.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        1904,
+        89,
+        2774,
+        883
+      ]
+    },
+    "local-5028aa01899058283751": {
+      "path": "02_Workspace/T06_3/Renders/Head_Motion_Normal.gif",
+      "dimensions": [
+        856,
+        614
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        1919,
+        186
+      ],
+      "crop": [
+        1919,
+        186,
+        2775,
+        800
+      ],
+      "alpha_bbox": null
+    },
+    "Clothing-03_upper_front_cloth": {
+      "path": "06_Archive/T04_history/Retired_Existing/03_upper_front_cloth.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2709,
+        649,
+        3433,
+        1409
+      ]
+    },
+    "Clothing-03_waist_ribbon": {
+      "path": "06_Archive/T04_history/Retired_Existing/03_waist_ribbon.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        3238,
+        1176,
+        3970,
+        1682
+      ]
+    },
+    "Clothing-03_skirt_main-T02": {
+      "path": "06_Archive/T04_history/Retired_T02/03_skirt_main.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2686,
+        1258,
+        4154,
+        2575
+      ]
+    },
+    "Accessories-arm_bouquet_group-T04": {
+      "path": "06_Archive/T05_joint_layer/T04/Candidates/arm_bouquet_group.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2784,
+        1650,
+        3981,
+        2884
+      ]
+    },
+    "Base-base_no_bottle-T06": {
+      "path": "06_Archive/T06_2_base_history/Prior_T06/base_no_bottle.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        5120,
+        2884
+      ]
+    },
+    "Bottle-foreground_hand-Before-T05": {
+      "path": "06_Archive/T06_foreground_history/Prior_Official/foreground_hand.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1866,
+        2884
+      ]
+    },
+    "Bottle-foreground_water_surface-Before-T05": {
+      "path": "06_Archive/T06_foreground_history/Prior_Official/foreground_water_surface.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2387,
+        1175,
+        4593,
+        2388
+      ]
+    },
+    "Clothing-03_skirt_main": {
+      "path": "06_Archive/V4.2/03_skirt_main.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2686,
+        1256,
+        4154,
+        2577
+      ]
+    },
+    "Clothing-clothing_v4_1_arm_holdout": {
+      "path": "06_Archive/V4.2/clothing_v4_1_arm_holdout.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": [
+        2939,
+        1656,
+        3135,
+        2063
+      ]
+    },
+    "Base-foreground_working_plate_clothing_v4_1": {
+      "path": "06_Archive/V4.2/foreground_working_plate_clothing_v4_1.png",
+      "dimensions": [
+        5120,
+        2884
+      ],
+      "canvas": [
+        5120,
+        2884
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "crop": [
+        0,
+        0,
+        5120,
+        2884
+      ],
+      "alpha_bbox": null
+    }
+  }
+}
